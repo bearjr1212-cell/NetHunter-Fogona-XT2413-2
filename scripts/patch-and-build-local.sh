@@ -25,7 +25,7 @@ cp "$ROOT/downloaded-web/config/stock-fogona.config" "$OUT/.config"
 make -C "$SOURCE" O="$OUT" ARCH=arm64 LLVM=1 LLVM_IAS=1 CC="$CC" olddefconfig
 
 release=$(make -s -C "$SOURCE" O="$OUT" ARCH=arm64 LLVM=1 LLVM_IAS=1 CC="$CC" kernelrelease)
-if [ "$release" != "5.15.185" ] && [ "$release" != "5.15.185-dirty" ]; then
+if [[ "$release" != "5.15.185" ]] && [[ "$release" != "5.15.185-dirty" ]] && [[ "$release" != "5.15.185-nethunter-fogona" ]] && [[ "$release" != "5.15.185-nethunter-fogona+" ]]; then
   echo "FAIL: source kernelrelease is '$release', expected 5.15.185"
   exit 3
 fi
