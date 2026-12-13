@@ -4,6 +4,7 @@ ROOT="$(cd -- "$(dirname -- "$0")/.." && pwd)"
 WORK="${Fogona_WORK:-$HOME/fogona-build}"
 KERNEL_SRC="${KERNEL_SRC:-$WORK/kernel-msm}"
 SOURCE_TAG="MMI-U1TFS34.100-35-14-1-2"
+SOURCE_COMMIT="27137600953280abe97f7ee5632ae17ffbfdd7a7"
 SOURCE_URL="https://github.com/MotorolaMobilityLLC/kernel-msm.git"
 TOOLCHAIN_DIR="${CLANG_BIN:-$HOME/android/toolchains/clang-r450784e/bin}"
 TOOLCHAIN_REPO="https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86"
@@ -14,10 +15,14 @@ mkdir -p "$WORK" "$(dirname "$TOOLCHAIN_DIR")"
 echo "== Installing Linux build dependencies =="
 sudo apt-get update
 sudo apt-get install -y bc bison build-essential ccache curl flex git libelf-dev libssl-dev lz4 pahole perl python3 rsync unzip zip zstd
-if [[ ! -f "$KERNEL_SRC/Makefile" ]]; then
+if [[ ! -d "$KERNEL_SRC/.git" ]]; then
+  if [[ -e "$KERNEL_SRC" ]]; then fail "Kernel source path exists but is not a Git checkout: $KERNEL_SRC"; fi
   echo "== Fetching Motorola source candidate $SOURCE_TAG =="
   git clone --depth 1 --branch "$SOURCE_TAG" "$SOURCE_URL" "$KERNEL_SRC"
 fi
+actual_source_commit="$(git -C "$KERNEL_SRC" rev-parse HEAD)"
+[[ "$actual_source_commit" == "$SOURCE_COMMIT" ]] || fail "wrong Motorola source commit: expected $SOURCE_COMMIT, got $actual_source_commit"
+[[ -f "$KERNEL_SRC/Makefile" ]] || fail "kernel Makefile missing from pinned source checkout"
 if [[ ! -x "$TOOLCHAIN_DIR/clang" ]]; then
   echo "== Fetching AOSP Clang r450784e =="
   TOOLCHAIN_CHECKOUT="$(dirname "$TOOLCHAIN_DIR")/clang-r450784e-checkout"

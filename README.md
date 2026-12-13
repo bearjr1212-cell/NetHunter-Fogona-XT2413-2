@@ -13,3 +13,7 @@ Use -Jobs 2 if the Shadow instance has limited RAM. The build needs at least 8 G
 Source caveat: Motorola's exact Android 14 -1-14 source tag was not found in the public tag list. The selected -1-2 tag is the closest published 5.15.167 candidate, not a proven exact source snapshot. Review BUILD-STATUS.md before using the output.
 
 These scripts do not assemble or flash a boot image, write phone partitions, or reboot the phone. They build the kernel/modules and package checksummed artifacts. Monitor mode and injection are not guaranteed by config options alone; chipset, firmware and driver support must be validated separately.
+
+## Build inputs and limitations
+
+See [BUILD-MANIFEST.md](BUILD-MANIFEST.md) for the pinned source commit, compiler source, archive checksum, build commands, and unresolved dependencies. The build is a kernel-candidate build only. It does not compile the external QCACLD WLAN module because the exact `qca-wifi-host-cmn` and `fw-api` revisions are still missing, and it does not establish WCN3990 packet injection support.
