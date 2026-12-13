@@ -1,0 +1,563 @@
+Using /data/data/com.termux/files/home/fogona-aosp-gki/out/nethunter-live-config-validation/.config as base
+Merging /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config
+Value of CONFIG_ARM64_AMU_EXTN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_ARM64_AMU_EXTN=y
+New value: # CONFIG_ARM64_AMU_EXTN is not set
+
+Value of CONFIG_ARM_QCOM_CPUFREQ_HW is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_ARM_QCOM_CPUFREQ_HW is not set
+New value: CONFIG_ARM_QCOM_CPUFREQ_HW=m
+
+Value of CONFIG_ARM_SMMU is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_ARM_SMMU is not set
+New value: CONFIG_ARM_SMMU=m
+
+Value of CONFIG_CFG80211 is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_CFG80211 is not set
+New value: CONFIG_CFG80211=m
+
+Value of CONFIG_CHR_DEV_SG is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_CHR_DEV_SG is not set
+New value: CONFIG_CHR_DEV_SG=m
+
+Value of CONFIG_COMMON_CLK_QCOM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_COMMON_CLK_QCOM is not set
+New value: CONFIG_COMMON_CLK_QCOM=m
+
+Value of CONFIG_CORESIGHT is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_CORESIGHT is not set
+New value: CONFIG_CORESIGHT=m
+
+Value of CONFIG_CPU_FREQ_GOV_ONDEMAND is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_CPU_FREQ_GOV_ONDEMAND is not set
+New value: CONFIG_CPU_FREQ_GOV_ONDEMAND=m
+
+Value of CONFIG_CPU_FREQ_GOV_USERSPACE is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_CPU_FREQ_GOV_USERSPACE is not set
+New value: CONFIG_CPU_FREQ_GOV_USERSPACE=m
+
+Value of CONFIG_HWSPINLOCK_QCOM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_HWSPINLOCK_QCOM is not set
+New value: CONFIG_HWSPINLOCK_QCOM=m
+
+Value of CONFIG_INTERCONNECT_QCOM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_INTERCONNECT_QCOM is not set
+New value: CONFIG_INTERCONNECT_QCOM=m
+
+Value of CONFIG_LOG_CPU_MAX_BUF_SHIFT is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_LOG_CPU_MAX_BUF_SHIFT=12
+New value: CONFIG_LOG_CPU_MAX_BUF_SHIFT=17
+
+Value of CONFIG_MFD_SPMI_PMIC is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_MFD_SPMI_PMIC is not set
+New value: CONFIG_MFD_SPMI_PMIC=m
+
+Value of CONFIG_MMC_BLOCK_MINORS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_MMC_BLOCK_MINORS=8
+New value: CONFIG_MMC_BLOCK_MINORS=32
+
+Value of CONFIG_MMC_SDHCI_MSM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_MMC_SDHCI_MSM is not set
+New value: CONFIG_MMC_SDHCI_MSM=m
+
+Value of CONFIG_MODULE_SIG_ALL is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_MODULE_SIG_ALL=y
+New value: # CONFIG_MODULE_SIG_ALL is not set
+
+Value of CONFIG_NETFILTER_XT_MATCH_L2TP is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_NETFILTER_XT_MATCH_L2TP=y
+New value: # CONFIG_NETFILTER_XT_MATCH_L2TP is not set
+
+Value of CONFIG_NETWORK_FILESYSTEMS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_NETWORK_FILESYSTEMS=y
+New value: # CONFIG_NETWORK_FILESYSTEMS is not set
+
+Value of CONFIG_NET_VENDOR_EZCHIP is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_NET_VENDOR_EZCHIP=y
+New value: # CONFIG_NET_VENDOR_EZCHIP is not set
+
+Value of CONFIG_NET_VENDOR_HISILICON is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_NET_VENDOR_HISILICON=y
+New value: # CONFIG_NET_VENDOR_HISILICON is not set
+
+Value of CONFIG_NET_VENDOR_MARVELL is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_NET_VENDOR_MARVELL=y
+New value: # CONFIG_NET_VENDOR_MARVELL is not set
+
+Value of CONFIG_NET_VENDOR_MELLANOX is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_NET_VENDOR_MELLANOX=y
+New value: # CONFIG_NET_VENDOR_MELLANOX is not set
+
+Value of CONFIG_NET_VENDOR_NETRONOME is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_NET_VENDOR_NETRONOME=y
+New value: # CONFIG_NET_VENDOR_NETRONOME is not set
+
+Value of CONFIG_NET_VENDOR_ROCKER is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_NET_VENDOR_ROCKER=y
+New value: # CONFIG_NET_VENDOR_ROCKER is not set
+
+Value of CONFIG_NET_VENDOR_SYNOPSYS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_NET_VENDOR_SYNOPSYS=y
+New value: # CONFIG_NET_VENDOR_SYNOPSYS is not set
+
+Value of CONFIG_NOP_USB_XCEIV is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_NOP_USB_XCEIV is not set
+New value: CONFIG_NOP_USB_XCEIV=m
+
+Value of CONFIG_NVMEM_SPMI_SDAM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_NVMEM_SPMI_SDAM is not set
+New value: CONFIG_NVMEM_SPMI_SDAM=m
+
+Value of CONFIG_NVMEM_SYSFS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_NVMEM_SYSFS=y
+New value: # CONFIG_NVMEM_SYSFS is not set
+
+Value of CONFIG_PHY_XGENE is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_PHY_XGENE is not set
+New value: CONFIG_PHY_XGENE=m
+
+Value of CONFIG_PINCTRL_QCOM_SPMI_PMIC is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_PINCTRL_QCOM_SPMI_PMIC is not set
+New value: CONFIG_PINCTRL_QCOM_SPMI_PMIC=m
+
+Value of CONFIG_POWER_RESET_MSM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_POWER_RESET_MSM is not set
+New value: CONFIG_POWER_RESET_MSM=m
+
+Value of CONFIG_QCOM_APCS_IPC is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_QCOM_APCS_IPC is not set
+New value: CONFIG_QCOM_APCS_IPC=m
+
+Value of CONFIG_QCOM_BAM_DMA is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_QCOM_BAM_DMA is not set
+New value: CONFIG_QCOM_BAM_DMA=m
+
+Value of CONFIG_QCOM_QFPROM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_QCOM_QFPROM is not set
+New value: CONFIG_QCOM_QFPROM=m
+
+Value of CONFIG_QCOM_SMEM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_QCOM_SMEM is not set
+New value: CONFIG_QCOM_SMEM=m
+
+Value of CONFIG_QCOM_SPMI_ADC5 is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_QCOM_SPMI_ADC5 is not set
+New value: CONFIG_QCOM_SPMI_ADC5=m
+
+Value of CONFIG_QCOM_SPMI_ADC_TM5 is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_QCOM_SPMI_ADC_TM5 is not set
+New value: CONFIG_QCOM_SPMI_ADC_TM5=m
+
+Value of CONFIG_QCOM_SPMI_TEMP_ALARM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_QCOM_SPMI_TEMP_ALARM is not set
+New value: CONFIG_QCOM_SPMI_TEMP_ALARM=m
+
+Value of CONFIG_QCOM_SYSMON is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_QCOM_SYSMON is not set
+New value: CONFIG_QCOM_SYSMON=m
+
+Value of CONFIG_QRTR is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_QRTR is not set
+New value: CONFIG_QRTR=m
+
+Value of CONFIG_REGMAP_SPMI is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_REGMAP_SPMI is not set
+New value: CONFIG_REGMAP_SPMI=m
+
+Value of CONFIG_RPMSG_QCOM_GLINK_RPM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_RPMSG_QCOM_GLINK_RPM is not set
+New value: CONFIG_RPMSG_QCOM_GLINK_RPM=m
+
+Value of CONFIG_SCSI_UFS_QCOM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_SCSI_UFS_QCOM is not set
+New value: CONFIG_SCSI_UFS_QCOM=m
+
+Value of CONFIG_SERIO_SERPORT is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_SERIO_SERPORT=y
+New value: # CONFIG_SERIO_SERPORT is not set
+
+Value of CONFIG_SLIMBUS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_SLIMBUS is not set
+New value: CONFIG_SLIMBUS=m
+
+Value of CONFIG_SPMI_MSM_PMIC_ARB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_SPMI_MSM_PMIC_ARB is not set
+New value: CONFIG_SPMI_MSM_PMIC_ARB=m
+
+Value of CONFIG_UNMAP_KERNEL_AT_EL0 is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_UNMAP_KERNEL_AT_EL0=y
+New value: # CONFIG_UNMAP_KERNEL_AT_EL0 is not set
+
+Value of CONFIG_USB_DWC3_OF_SIMPLE is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: CONFIG_USB_DWC3_OF_SIMPLE=y
+New value: # CONFIG_USB_DWC3_OF_SIMPLE is not set
+
+Value of CONFIG_USB_EHSET_TEST_FIXTURE is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/bengal_GKI.config:
+Previous value: # CONFIG_USB_EHSET_TEST_FIXTURE is not set
+New value: CONFIG_USB_EHSET_TEST_FIXTURE=m
+
+Merging /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/ext_config/moto-bengal-fogona.config
+Value of CONFIG_I2C_CHARDEV is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/arch/arm64/configs/vendor/ext_config/moto-bengal-fogona.config:
+Previous value: # CONFIG_I2C_CHARDEV is not set
+New value: CONFIG_I2C_CHARDEV=m
+
+Merging /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment
+Value of CONFIG_SYSVIPC is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_SYSVIPC is not set
+New value: CONFIG_SYSVIPC=y CONFIG_SYSVIPC=y
+
+Value of CONFIG_MODULE_FORCE_UNLOAD is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_MODULE_FORCE_UNLOAD is not set
+New value: CONFIG_MODULE_FORCE_UNLOAD=y
+
+Value of CONFIG_DEFAULT_HOSTNAME is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: CONFIG_DEFAULT_HOSTNAME="(none)"
+New value: CONFIG_DEFAULT_HOSTNAME="kali"
+
+Value of CONFIG_LOCALVERSION_AUTO is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: CONFIG_LOCALVERSION_AUTO=y
+New value: # CONFIG_LOCALVERSION_AUTO is not set
+
+Value of CONFIG_NETLINK_DIAG is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETLINK_DIAG is not set
+New value: CONFIG_NETLINK_DIAG=y
+
+Value of CONFIG_BT_HCIBFUSB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_BT_HCIBFUSB is not set
+New value: CONFIG_BT_HCIBFUSB=y
+
+Value of CONFIG_BT_HCIVHCI is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_BT_HCIVHCI is not set
+New value: CONFIG_BT_HCIVHCI=y
+
+Value of CONFIG_BT_HCIUART_INTEL is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_BT_HCIUART_INTEL is not set
+New value: CONFIG_BT_HCIUART_INTEL=y
+
+Value of CONFIG_BT_HCIUART_ATH3K is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_BT_HCIUART_ATH3K is not set
+New value: CONFIG_BT_HCIUART_ATH3K=y
+
+Value of CONFIG_BT_HCIUART_MRVL is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_BT_HCIUART_MRVL is not set
+New value: CONFIG_BT_HCIUART_MRVL=y
+
+Value of CONFIG_BT_MRVL is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_BT_MRVL is not set
+New value: CONFIG_BT_MRVL=y
+
+Value of CONFIG_BT_BNEP is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_BT_BNEP is not set
+New value: CONFIG_BT_BNEP=y
+
+Value of CONFIG_BT_HCIBTUSB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_BT_HCIBTUSB is not set
+New value: CONFIG_BT_HCIBTUSB=y
+
+Value of CONFIG_BT_HCIBCM203X is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_BT_HCIBCM203X is not set
+New value: CONFIG_BT_HCIBCM203X=y
+
+Value of CONFIG_BT_HCIBPA10X is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_BT_HCIBPA10X is not set
+New value: CONFIG_BT_HCIBPA10X=y
+
+Value of CONFIG_BT_HCIUART_3WIRE is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_BT_HCIUART_3WIRE is not set
+New value: CONFIG_BT_HCIUART_3WIRE=y
+
+Value of CONFIG_WLAN_VENDOR_RALINK is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_WLAN_VENDOR_RALINK is not set
+New value: CONFIG_WLAN_VENDOR_RALINK=y
+
+Value of CONFIG_WLAN_VENDOR_ATH is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_WLAN_VENDOR_ATH is not set
+New value: CONFIG_WLAN_VENDOR_ATH=y
+
+Value of CONFIG_WLAN_VENDOR_REALTEK is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_WLAN_VENDOR_REALTEK is not set
+New value: CONFIG_WLAN_VENDOR_REALTEK=y
+
+Value of CONFIG_WLAN_VENDOR_MEDIATEK is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_WLAN_VENDOR_MEDIATEK is not set
+New value: CONFIG_WLAN_VENDOR_MEDIATEK=y
+
+Value of CONFIG_WLAN_VENDOR_ZYDAS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_WLAN_VENDOR_ZYDAS is not set
+New value: CONFIG_WLAN_VENDOR_ZYDAS=y
+
+Value of CONFIG_MEDIA_DIGITAL_TV_SUPPORT is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_MEDIA_DIGITAL_TV_SUPPORT is not set
+New value: CONFIG_MEDIA_DIGITAL_TV_SUPPORT=y
+
+Value of CONFIG_MEDIA_SDR_SUPPORT is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_MEDIA_SDR_SUPPORT is not set
+New value: CONFIG_MEDIA_SDR_SUPPORT=y
+
+Value of CONFIG_USB_CONFIGFS_RNDIS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_USB_CONFIGFS_RNDIS is not set
+New value: CONFIG_USB_CONFIGFS_RNDIS=y
+
+Value of CONFIG_USB_CONFIGFS_OBEX is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_USB_CONFIGFS_OBEX is not set
+New value: CONFIG_USB_CONFIGFS_OBEX=y
+
+Value of CONFIG_USB_WDM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_USB_WDM is not set
+New value: CONFIG_USB_WDM=y
+
+Value of CONFIG_USB_MON is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_USB_MON is not set
+New value: CONFIG_USB_MON=y
+
+Value of CONFIG_USB_NET_RNDIS_HOST is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_USB_NET_RNDIS_HOST is not set
+New value: CONFIG_USB_NET_RNDIS_HOST=y
+
+Value of CONFIG_USB_NET_QMI_WWAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_USB_NET_QMI_WWAN is not set
+New value: CONFIG_USB_NET_QMI_WWAN=y
+
+Value of CONFIG_USB_NET_CDC_MBIM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_USB_NET_CDC_MBIM is not set
+New value: CONFIG_USB_NET_CDC_MBIM=y
+
+Value of CONFIG_USB_SERIAL is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_USB_SERIAL is not set
+New value: CONFIG_USB_SERIAL=y
+
+Value of CONFIG_CAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: CONFIG_CAN=y
+New value: CONFIG_CAN=m
+
+Value of CONFIG_CAN_RAW is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: CONFIG_CAN_RAW=y
+New value: CONFIG_CAN_RAW=m
+
+Value of CONFIG_CAN_BCM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: CONFIG_CAN_BCM=y
+New value: CONFIG_CAN_BCM=m
+
+Value of CONFIG_CAN_GW is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: CONFIG_CAN_GW=y
+New value: CONFIG_CAN_GW=m
+
+Value of CONFIG_CAN_VCAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_VCAN is not set
+New value: CONFIG_CAN_VCAN=m
+
+Value of CONFIG_CAN_SLCAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_SLCAN is not set
+New value: CONFIG_CAN_SLCAN=m
+
+Value of CONFIG_CAN_DEV is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: CONFIG_CAN_DEV=y
+New value: CONFIG_CAN_DEV=m
+
+Value of CONFIG_CAN_ISOTP is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_ISOTP is not set
+New value: CONFIG_CAN_ISOTP=m
+
+Value of CONFIG_NET_EMATCH_CANID is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NET_EMATCH_CANID is not set
+New value: CONFIG_NET_EMATCH_CANID=m
+
+Value of CONFIG_LEDS_TRIGGER_NETDEV is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_LEDS_TRIGGER_NETDEV is not set
+New value: CONFIG_LEDS_TRIGGER_NETDEV=y
+
+Value of CONFIG_CAN_8DEV_USB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_8DEV_USB is not set
+New value: CONFIG_CAN_8DEV_USB=m
+
+Value of CONFIG_CAN_EMS_USB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_EMS_USB is not set
+New value: CONFIG_CAN_EMS_USB=m
+
+Value of CONFIG_CAN_ESD_USB2 is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_ESD_USB2 is not set
+New value: CONFIG_CAN_ESD_USB2=m
+
+Value of CONFIG_CAN_GS_USB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_GS_USB is not set
+New value: CONFIG_CAN_GS_USB=m
+
+Value of CONFIG_CAN_KVASER_USB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_KVASER_USB is not set
+New value: CONFIG_CAN_KVASER_USB=m
+
+Value of CONFIG_CAN_PEAK_USB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_PEAK_USB is not set
+New value: CONFIG_CAN_PEAK_USB=m
+
+Value of CONFIG_CAN_MCBA_USB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_MCBA_USB is not set
+New value: CONFIG_CAN_MCBA_USB=m
+
+Value of CONFIG_CAN_UCAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_UCAN is not set
+New value: CONFIG_CAN_UCAN=m
+
+Value of CONFIG_CAN_GRCAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_GRCAN is not set
+New value: CONFIG_CAN_GRCAN=m
+
+Value of CONFIG_CAN_XILINXCAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_XILINXCAN is not set
+New value: CONFIG_CAN_XILINXCAN=m
+
+Value of CONFIG_CAN_C_CAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_C_CAN is not set
+New value: CONFIG_CAN_C_CAN=m
+
+Value of CONFIG_CAN_CC770 is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_CC770 is not set
+New value: CONFIG_CAN_CC770=m
+
+Value of CONFIG_CAN_M_CAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_M_CAN is not set
+New value: CONFIG_CAN_M_CAN=m
+
+Value of CONFIG_CAN_SJA1000 is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_SJA1000 is not set
+New value: CONFIG_CAN_SJA1000=m
+
+Value of CONFIG_CAN_IFI_CANFD is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_IFI_CANFD is not set
+New value: CONFIG_CAN_IFI_CANFD=m
+
+Value of CONFIG_CAN_SOFTING is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_SOFTING is not set
+New value: CONFIG_CAN_SOFTING=m
+
+Value of CONFIG_CAN_HI311X is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_HI311X is not set
+New value: CONFIG_CAN_HI311X=m
+
+Value of CONFIG_CAN_MCP251X is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_CAN_MCP251X is not set
+New value: CONFIG_CAN_MCP251X=m
+
+Value of CONFIG_IP_SET is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_IP_SET is not set
+New value: CONFIG_IP_SET=y
+
+Value of CONFIG_NETFILTER_XT_MATCH_RECENT is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_RECENT is not set
+New value: CONFIG_NETFILTER_XT_MATCH_RECENT=y
+
+Value of CONFIG_NETFILTER_XT_MATCH_ADDRTYPE is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_ADDRTYPE is not set
+New value: CONFIG_NETFILTER_XT_MATCH_ADDRTYPE=y
+
+Value of CONFIG_NETFILTER_XT_MATCH_CONNBYTES is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_CONNBYTES is not set
+New value: CONFIG_NETFILTER_XT_MATCH_CONNBYTES=y
+
+Value of CONFIG_NETFILTER_XT_MATCH_CPU is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_CPU is not set
+New value: CONFIG_NETFILTER_XT_MATCH_CPU=y
+
+Value of CONFIG_NETFILTER_XT_MATCH_DCCP is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_DCCP is not set
+New value: CONFIG_NETFILTER_XT_MATCH_DCCP=y
+
+Value of CONFIG_NETFILTER_XT_MATCH_DEVGROUP is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_DEVGROUP is not set
+New value: CONFIG_NETFILTER_XT_MATCH_DEVGROUP=y
+
+Value of CONFIG_NETFILTER_XT_MATCH_IPCOMP is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_IPCOMP is not set
+New value: CONFIG_NETFILTER_XT_MATCH_IPCOMP=y
+
+Value of CONFIG_NETFILTER_XT_MATCH_OSF is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_OSF is not set
+New value: CONFIG_NETFILTER_XT_MATCH_OSF=y
+
+Value of CONFIG_NETFILTER_XT_MATCH_RATEEST is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_RATEEST is not set
+New value: CONFIG_NETFILTER_XT_MATCH_RATEEST=y
+
+Value of CONFIG_NETFILTER_XT_MATCH_SCTP is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_SCTP is not set
+New value: CONFIG_NETFILTER_XT_MATCH_SCTP=y
+
+Value of CONFIG_NETFILTER_XT_MATCH_CLUSTER is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_CLUSTER is not set
+New value: CONFIG_NETFILTER_XT_MATCH_CLUSTER=y
+
+Value of CONFIG_NETFILTER_XT_TARGET_LOG is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_TARGET_LOG is not set
+New value: CONFIG_NETFILTER_XT_TARGET_LOG=y
+
+Value of CONFIG_NETFILTER_XT_TARGET_HL is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_TARGET_HL is not set
+New value: CONFIG_NETFILTER_XT_TARGET_HL=y
+
+Value of CONFIG_NETFILTER_XT_TARGET_AUDIT is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_TARGET_AUDIT is not set
+New value: CONFIG_NETFILTER_XT_TARGET_AUDIT=y
+
+Value of CONFIG_NETFILTER_XT_TARGET_CHECKSUM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_TARGET_CHECKSUM is not set
+New value: CONFIG_NETFILTER_XT_TARGET_CHECKSUM=y
+
+Value of CONFIG_NETFILTER_XT_TARGET_HMARK is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_TARGET_HMARK is not set
+New value: CONFIG_NETFILTER_XT_TARGET_HMARK=y
+
+Value of CONFIG_NETFILTER_XT_TARGET_RATEEST is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_TARGET_RATEEST is not set
+New value: CONFIG_NETFILTER_XT_TARGET_RATEEST=y
+
+Value of CONFIG_NETFILTER_XT_TARGET_TCPOPTSTRIP is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NETFILTER_XT_TARGET_TCPOPTSTRIP is not set
+New value: CONFIG_NETFILTER_XT_TARGET_TCPOPTSTRIP=y
+
+Value of CONFIG_NF_CONNTRACK_SIP is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_NF_CONNTRACK_SIP is not set
+New value: CONFIG_NF_CONNTRACK_SIP=y
+
+Value of CONFIG_BRIDGE_NETFILTER is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_BRIDGE_NETFILTER is not set
+New value: CONFIG_BRIDGE_NETFILTER=y
+
+Value of CONFIG_EXPORTFS_BLOCK_OPS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_EXPORTFS_BLOCK_OPS is not set
+New value: CONFIG_EXPORTFS_BLOCK_OPS=y
+
+Value of CONFIG_PPP_ASYNC is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_PPP_ASYNC is not set
+New value: CONFIG_PPP_ASYNC=y
+
+Value of CONFIG_PPP_SYNC_TTY is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_PPP_SYNC_TTY is not set
+New value: CONFIG_PPP_SYNC_TTY=y
+
+Value of CONFIG_PID_NS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_PID_NS is not set
+New value: CONFIG_PID_NS=y
+
+Value of CONFIG_USER_NS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_USER_NS is not set
+New value: CONFIG_USER_NS=y
+
+Value of CONFIG_POSIX_MQUEUE is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_POSIX_MQUEUE is not set
+New value: CONFIG_POSIX_MQUEUE=y
+
+Value of CONFIG_VXLAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: # CONFIG_VXLAN is not set
+New value: CONFIG_VXLAN=m
+
+Value of CONFIG_DEBUG_INFO_BTF is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: CONFIG_DEBUG_INFO_BTF=y
+New value: # CONFIG_DEBUG_INFO_BTF is not set
+
+Value of CONFIG_DEBUG_INFO_BTF_MODULES is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment:
+Previous value: CONFIG_DEBUG_INFO_BTF_MODULES=y
+New value: # CONFIG_DEBUG_INFO_BTF_MODULES is not set
+
+#
+# merged configuration written to /data/data/com.termux/files/home/fogona-aosp-gki/out/nethunter-live-config-validation/.config (needs make)
+#

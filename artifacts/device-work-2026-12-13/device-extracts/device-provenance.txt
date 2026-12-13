@@ -1,0 +1,229 @@
+=== MODULE HASH / METADATA ===
+5b32ce0cad16707eab744993f0b61971272bed5d6697930fe88c875b9bd42320  /vendor_dlkm/lib/modules/qca_cld3_wlan.ko
+filename:       /vendor_dlkm/lib/modules/qca_cld3_wlan.ko
+license:        Dual BSD/GPL
+author:         Qualcomm Atheros, Inc.
+description:    WLAN HOST DEVICE DRIVER
+depends:        icnss2,cfg80211,cnss_prealloc,cnss_nl,cnss_utils
+name:           wlan
+vermagic:       5.15.185-12424-gae34a7a07628 SMP preempt mod_unload modversions aarch64
+parmtype:       enable_dfs_chan_scan:int
+parmtype:       enable_11d:int
+parmtype:       country_code:charp
+parmtype:       prealloc_disabled:bool
+parmtype:       qdf_log_dump_at_kernel_enable:bool
+parmtype:       qdf_log_flush_timer_period:uint
+scmversion:     g1cf1a5c7cecc
+=== FIRMWARE / WLAN LOG MARKERS ===
+=== SYSFS WLAN ===
+/sys/module/wlan/initsize
+/sys/module/wlan/uevent
+/sys/module/wlan/notes/.note.Linux
+/sys/module/wlan/notes/.note.gnu.build-id
+/sys/module/wlan/notes/.note.gnu.property
+/sys/module/wlan/taint
+/sys/module/wlan/parameters/pcie_gen_speed
+/sys/module/wlan/parameters/sar_sta
+/sys/module/wlan/parameters/country_code
+/sys/module/wlan/parameters/con_mode
+/sys/module/wlan/parameters/qdf_log_dump_at_kernel_enable
+/sys/module/wlan/parameters/enable_11d
+/sys/module/wlan/parameters/enable_dfs_chan_scan
+/sys/module/wlan/parameters/fwpath
+/sys/module/wlan/parameters/qdf_log_flush_timer_period
+/sys/module/wlan/parameters/sar_mhs
+/sys/module/wlan/parameters/timer_multiplier
+/sys/module/wlan/parameters/con_mode_epping
+/sys/module/wlan/parameters/con_mode_ftm
+/sys/module/wlan/parameters/prealloc_disabled
+/sys/module/wlan/refcnt
+/sys/module/wlan/coresize
+/sys/module/wlan/initstate
+/sys/module/wlan/scmversion
+/sys/module/wlan/sections/.altinstructions
+/sys/module/wlan/sections/__param
+/sys/module/wlan/sections/__jump_table
+/sys/module/wlan/sections/.plt
+/sys/module/wlan/sections/.text.ftrace_trampoline
+/sys/module/wlan/sections/.note.Linux
+/sys/module/wlan/sections/.strtab
+/sys/module/wlan/sections/.exit.text
+/sys/module/wlan/sections/.exit.data
+/sys/module/wlan/sections/.bss
+/sys/module/wlan/sections/.gnu.linkonce.this_module
+/sys/module/wlan/sections/.symtab
+/sys/module/wlan/sections/.rodata
+/sys/module/wlan/sections/.note.gnu.build-id
+/sys/module/wlan/sections/.text
+/sys/module/wlan/sections/.fixup
+/sys/module/wlan/sections/.init.data
+/sys/module/wlan/sections/.init.plt
+/sys/module/wlan/sections/.data
+/sys/module/wlan/sections/__bug_table
+/sys/module/wlan/sections/.note.gnu.property
+/sys/module/wlan/sections/__ex_table
+=== FIRMWARE HASHES ===
+962b5a6829190ba8b64c84d41c29248571e8bf7ec778d5f162cc5cfaba86a686  /vendor/firmware_mnt/image/bdwlan_fogona_ipa.bin
+411677bd19a34eb9baba36ee5a70ac4b2192cad422defeb912bfae5422c87b8d  /vendor/firmware_mnt/image/bdwlan_fogona_epa.bin
+5f4144b03741c7b2d06af47e4de458feaea732c43220576c38c8b945efb537df  /vendor/firmware_mnt/image/wlanmdsp.mbn
+=== WLAN MODULE SYMBOL STRINGS ===
+MGMT_TXRX
+pkt_capture
+%s: monitor mode vdev up timed out
+%s: Release wakelock for monitor mode!
+wlan_mgmt_txrx_mgmt_frame_tx
+wlan_mgmt_txrx_pdev_close
+wlan_mgmt_txrx_vdev_drain
+wlan_mgmt_txrx_create_rx_handler
+tgt_mgmt_txrx_rx_frame_handler
+wlan_psoc_get_mgmt_txrx_txops
+3QDF BUG in %s Line %d: Failed assertion 'QDF_STATUS_SUCCESS == wlan_mgmt_txrx_pdev_close(pdev)'
+%s: Concurrency not allowed with standalone monitor mode
+cdp_reset_monitor_mode
+tgt_mgmt_txrx_get_vdev_id_from_desc_id
+/localrepo/hudson/jenkins-master/tmp_ws_bld_dirs/fc5ef2810a83/bound_build_dir/kernel_platform/msm-kernel/../../vendor/qcom/opensource/wlan/qcacld-3.0/cmn/wmi/src/wmi_unified_fwol_api.c
+hdd_disable_monitor_mode
+wlan_mgmt_txrx_deinit
+p2p_process_mgmt_tx_ack_cnf
+%s: WMI_PDEV_FRAME_INJECT_CMDID send returned Error %d
+MGMT_TXRX_FORWARD_TO_HOST
+%s: monitor_mode_cb is not registered
+wlan_mgmt_txrx_psoc_obj_create_notification
+wlan_mgmt_txrx_rx_handler_list_copy
+WMI_MGMT_TX_COMP_TYPE_COMPLETE_OK
+%s: Status: %d Failed to set sme_roam Channel for monitor mode
+hdd_sysfs_monitor_mode_channel_create
+wlan_mgmt_txrx_deregister_rx_cb
+WMI_MGMT_TX_COMP_TYPE_DISCARD
+WMI_MGMT_TX_COMP_TYPE_INSPECT
+hdd_enable_monitor_mode
+sme_process_monitor_mode_vdev_up_evt
+Ignoring HTT_T2H_MSG_TYPE_MGMT_TX_COMPL_IND indication
+%s: Register monitor mode callback failed
+monitor_mode_channel
+wlan_mgmt_txrx_register_rx_cb
+WMI_MGMT_TX_CMDID
+Invalid msg_word length in HTT_T2H_MSG_TYPE_MGMT_TX_COMPL_IND
+wlan_mgmt_txrx_desc_put
+wlan_mgmt_txrx_beacon_frame_tx
+wlan_mgmt_txrx_pdev_obj_destroy_notification
+%s: cannot add monitor mode, due to P2P CLIENT concurrency
+%s: Firmware supports management TX over WMI,use WMI interface instead of HTT for management Tx
+wlan_mgmt_txrx_psoc_obj_destroy_notification
+wlan_pdev_get_mgmt_txrx_txops
+%s: Rejecting mgmt_tx for channel:%d as DNSC is set
+%s: cannot add monitor mode, due to P2P GO concurrency
+WCN3990_V1
+wma_mgmt_tx_dload_comp_hldr
+%s: Failed monitor mode vdev up(status-%d)
+%s: monitor mode vdev up event time out vdev id: %d
+%s: Command not allowed in FTM/MONITOR mode
+Firmware Version: %d.%d.%d.%d.%d.%d
+wlan_mgmt_txrx_desc_pool_init
+tgt_mgmt_txrx_get_nbuf_from_desc_id
+p2p_mgmt_tx
+/localrepo/hudson/jenkins-master/tmp_ws_bld_dirs/fc5ef2810a83/bound_build_dir/kernel_platform/msm-kernel/../../vendor/qcom/opensource/wlan/qcacld-3.0/components/fw_offload/dispatcher/src/wlan_fwol_ucfg_api.c
+tdls_send_mgmt_tx_completion
+wlan/qca_cld/WCNSS_qcom_cfg.ini
+WLAN_MGMT_TX_ID
+%s: Descriptor freelist empty for mgmt_txrx_ctx %pK
+tgt_mgmt_txrx_tx_completion_handler
+%s: monitor mode vdev up in progress
+%s: Command not allowed in FTM / Monitor mode
+%s: RTT is supported by firmware and driver: %x
+%s: Not supported, adapter is not in monitor mode
+%s: cannot add monitor mode, Connection in progress
+hdd_sme_monitor_mode_callback
+%s: could not create monitor_mode_channel sysfs file
+lim_send_sme_mgmt_tx_completion
+wlan_mgmt_txrx_desc_get
+wma_process_mgmt_tx_completion
+%s: Failed to set sme_RoamChannel for monitor mode status: %d
+%s: Acquire wakelock for monitor mode
+wma_mgmt_tx_bundle_completion_handler
+%s: Acquire wakelock for STA + monitor mode
+rrm_cache_mgmt_tx_power
+wlan_mgmt_txrx_desc_pool_deinit
+tgt_tdls_send_mgmt_tx_completion
+WMI_MGMT_TX_COMP_TYPE_COMPLETE_NO_ACK
+%s: Set monitor mode frequency %d
+__wlan_hdd_mgmt_tx
+TRACE_CODE_HDD_MGMT_TX_CANCEL_WAIT
+wlan_mgmt_txrx_init
+/localrepo/hudson/jenkins-master/tmp_ws_bld_dirs/fc5ef2810a83/bound_build_dir/kernel_platform/msm-kernel/../../vendor/qcom/opensource/wlan/qcacld-3.0/cmn/umac/cmn_services/mgmt_txrx/dispatcher/src/wlan_mgmt_txrx_utils_api.c
+3QDF BUG in %s Line %d: Failed assertion 'QDF_STATUS_SUCCESS == wlan_mgmt_txrx_deinit()'
+ucfg_p2p_mgmt_tx_cancel
+cdp_mgmt_tx_cb_set
+%s: monitor mode vdev up completed
+TRACE_CODE_HDD_SEND_MGMT_TX
+mgmt_txrx tx_cmp
+wlan_mgmt_txrx_delete_rx_handler
+tgt_mgmt_txrx_process_rx_frame
+wlan_cfg80211_mgmt_tx
+WMI_MGMT_TX_SEND_CMDID
+MGMT_TXRX_DBGID_DEFINITION_END
+wlan_lmac_if_get_mgmt_txrx_rx_ops
+%s: failed to reinit monitor mode vdev up event
+wlan_hdd_mgmt_tx
+cdp_set_monitor_mode
+rrm_get_mgmt_tx_power
+%s: Firmware has already initiated recovery
+%s : %d Monitor mode is enabled
+wma_mgmt_tx_completion_handler
+%s: %s: set monitor mode freq %d
+WMI_PDEV_FRAME_INJECT_CMDID
+WCN3990_V2
+%s: Invalid chan freq received for monitor mode aborting
+hdd_monitor_mode_vdev_status
+tgt_mgmt_txrx_get_free_desc_pool_count
+p2p_process_mgmt_tx
+%s: mgmt_txrx ctx: %pK pdev: %pK mgmt desc pool size %d
+%s: cannot add monitor mode, due to SAP concurrency
+WCN3990_V2.1
+%s: Not supported, device is not in monitor mode
+wlan_hdd_cfg80211_mgmt_tx_cancel_wait
+hdd_sysfs_monitor_mode_channel_store
+WCN3990
+WMI_MGMT_TX_COMP_TYPE_MAX
+/localrepo/hudson/jenkins-master/tmp_ws_bld_dirs/fc5ef2810a83/bound_build_dir/kernel_platform/msm-kernel/../../vendor/qcom/opensource/wlan/qcacld-3.0/cmn/umac/cmn_services/mgmt_txrx/dispatcher/src/wlan_mgmt_txrx_tgt_api.c
+%s: monitor mode already exists, only one is possible
+tgt_mgmt_txrx_register_ev_handler
+ucfg_p2p_mgmt_tx
+MGMT_TXRX_DBGID_DEFINITION_START
+WAL_DBGID_MGMT_TX_FAIL
+%s: monitor mode vdev up event forcefully set
+__hdd_sysfs_monitor_mode_channel_store
+%s: Monitor mode: Session Can not be created
+monitor_mode_concurrency
+WLAN_PKT_CAPTURE_ID
+wlan_mgmt_txrx_pdev_obj_create_notification
+/localrepo/hudson/jenkins-master/tmp_ws_bld_dirs/fc5ef2810a83/bound_build_dir/kernel_platform/msm-kernel/../../vendor/qcom/opensource/wlan/qcacld-3.0/components/fw_offload/dispatcher/src/wlan_fwol_tgt_api.c
+p2p_process_mgmt_tx_cancel
+3QDF BUG in %s Line %d: Failed assertion 'QDF_STATUS_SUCCESS == wlan_mgmt_txrx_psoc_disable(psoc)'
+monitor_mode_wakelock
+__wlan_hdd_cfg80211_mgmt_tx_cancel_wait
+lim_diag_mgmt_tx_event_report
+../../vendor/qcom/opensource/wlan/qcacld-3.0/cmn/umac/cmn_services/mgmt_txrx/core/src/wlan_mgmt_txrx_main.c
+tgt_mgmt_txrx_unregister_ev_handler
+%s: Failed to set WMI_VDEV_PARAM_PER_BAND_MGMT_TX_RATE
+%s: cannot add monitor mode, due to %u sta interfaces
+%s: Set channel failed for monitor mode vdev substate %d
+sme_set_monitor_mode_cb
+%s: Monitor mode:channel freq:%d (SMM->DBS)
+tgt_mgmt_txrx_get_peer_from_desc_id
+wlan_cfg80211_mgmt_tx_cancel
+%s: Firmware build version : %08x
+%s: FW doesnot support WMI_SERVICE_MGMT_TX_WMI, Use HTT interface for Management Tx
+%s: Release wakelock for STA + monitor mode!
+%s: Command not allowed in FTM/Monitor mode
+sme_prepare_mgmt_tx
+%s: cannot add monitor mode, due to NAN concurrency
+%s: Failed to set WMI_VDEV_PARAM_MGMT_TX_RATE
+cfg80211_mgmt_tx_status_ext
+wmi_mgmt_tx_log_max_entry
+wmi_mgmt_tx_cmpl_log_max_entry
+tgt_mgmt_txrx_rx_frame_entry
+wlan_mgmt_txrx_rx_handler_list_copy
+hdd_sysfs_monitor_mode_channel_destroy
+p2p_process_mgmt_tx
+ucfg_p2p_mgmt_tx

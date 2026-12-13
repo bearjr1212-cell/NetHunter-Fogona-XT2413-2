@@ -1,0 +1,4 @@
+7195c5cfe428a544784223331e3cfcedb7e2fd4495bbed60011c312a1325fdf8  /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment
+322890065033fcb9fdd364867b95da7d1e15167827edf597c8418a414be985a7  /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core-effective.config
+1d18871fb03c19c089b7e12097623004eb111eafdc1948aac3a25da3247028e1  /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core-review.md
+3511e658cad7a7286f420d375719c753c2188676bed848dac5ac83a7cacb9152  /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-stage2-status.md

@@ -1,0 +1,40 @@
+Fragment settings: 210
+Effective config settings: 6555
+Fragment requests not honored after Kconfig resolution: 36
+
+CONFIG_RT2X00: requested=y, effective=m
+CONFIG_RT2800USB: requested=y, effective=m
+CONFIG_RT2500USB: requested=y, effective=m
+CONFIG_RT73USB: requested=y, effective=m
+CONFIG_ATH9K_HTC: requested=y, effective=m
+CONFIG_CARL9170: requested=y, effective=m
+CONFIG_ATH6KL: requested=y, effective=m
+CONFIG_ATH6KL_USB: requested=y, effective=m
+CONFIG_RTL8187: requested=y, effective=m
+CONFIG_RTL8192CU: requested=y, effective=m
+CONFIG_RTL8XXXU: requested=y, effective=m
+CONFIG_MT76_CORE: requested=y, effective=m
+CONFIG_MT76_USB: requested=y, effective=m
+CONFIG_MT7601U: requested=y, effective=m
+CONFIG_USB_ZD1201: requested=y, effective=m
+CONFIG_ZD1211RW: requested=y, effective=m
+CONFIG_USB_NET_RNDIS_WLAN: requested=y, effective=m
+CONFIG_DVB_RTL2830: requested=y, effective=<absent>
+CONFIG_DVB_RTL2832: requested=y, effective=<absent>
+CONFIG_DVB_RTL2832_SDR: requested=y, effective=<absent>
+CONFIG_DVB_SI2168: requested=y, effective=<absent>
+CONFIG_DVB_USB_RTL28XXU: requested=y, effective=<absent>
+CONFIG_NFS_FS: requested=y, effective=<absent>
+CONFIG_NFS_V2: requested=y, effective=<absent>
+CONFIG_NFS_V3: requested=y, effective=<absent>
+CONFIG_NFS_V3_ACL: requested=y, effective=<absent>
+CONFIG_NFS_V4: requested=y, effective=<absent>
+CONFIG_NFS_V4_1: requested=y, effective=<absent>
+CONFIG_NFS_V4_2: requested=y, effective=<absent>
+CONFIG_NFSD: requested=y, effective=<absent>
+CONFIG_NFSD_V3: requested=y, effective=<absent>
+CONFIG_NFSD_V3_ACL: requested=y, effective=<absent>
+CONFIG_NFSD_V4: requested=y, effective=<absent>
+CONFIG_NFSD_V4_SECURITY_LABEL: requested=y, effective=<absent>
+CONFIG_CIFS: requested=m, effective=<absent>
+CONFIG_DEBUG_INFO_BTF_MODULES: requested=n, effective=<absent>

@@ -1,0 +1,63 @@
+{
+  "name": "main",
+  "commit": {
+    "sha": "d610018448f25641bbcc61ee74c0e851e5bc05d6",
+    "node_id": "C_kwDOWQJYddoAKGQ2MTAwMTg0NDhmMjU2NDFiYmNjNjFlZTc0YzBlODUxZTViYzA1ZDY",
+    "commit": {
+      "author": {
+        "name": "builder",
+        "email": "builder@local",
+        "date": "2026-12-12T02:46:03Z"
+      },
+      "committer": {
+        "name": "builder",
+        "email": "builder@local",
+        "date": "2026-12-12T02:46:03Z"
+      },
+      "message": "**Motorola Moto G Play 2024 (XT2413-2)**\n\n- [x] Set up Linux development environment.\n- [x] Set up Android kernel source.\n- [x] Set up Bazel/Kleaf build system.\n- [x] Identified target phone and firmware.\n- [x] Created custom NetHunter configuration.\n- [x] Integrated configuration into Bazel.\n- [x] Identified USB and Wi-Fi drivers needed.\n- [x] Created GitHub project.\n- [x] Started troubleshooting kernel build errors.\n- [x] Researched existing NetHunter kernel projects for reusable code.\n\n- [ ] Fix kernel configuration errors.\n- [ ] Get a successful kernel build.\n- [ ] Enable USB HID / BadUSB.\n- [ ] Enable USB RNDIS.\n- [ ] Enable USB mass storage.\n- [ ] Integrate external Wi-Fi drivers.\n- [ ] Enable monitor mode and packet injection where supported.\n- [ ] Configure Bluetooth support.\n- [ ] Finish networking features.\n- [ ] Configure kernel modules.\n\n- [ ] Build flashable Magisk/NetHunter package.\n- [ ] Adapt boot and vendor_boot installation.\n- [ ] Flash onto the phone.\n- [ ] Test hardware compatibility.\n- [ ] Test NetHunter tools and features.\n- [ ] Finalize and publish the project.\n\n**Current stage:** Kernel configuration and build troubleshooting.",
+      "tree": {
+        "sha": "938e70c4009abfd6eed8da446c6ef88bc62d9e60",
+        "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/trees/938e70c4009abfd6eed8da446c6ef88bc62d9e60"
+      },
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/commits/d610018448f25641bbcc61ee74c0e851e5bc05d6",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/commits/d610018448f25641bbcc61ee74c0e851e5bc05d6",
+    "html_url": "https://github.com/bearjr1212-cell/NetHunter-Fogona-XT2413-2/commit/d610018448f25641bbcc61ee74c0e851e5bc05d6",
+    "comments_url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/commits/d610018448f25641bbcc61ee74c0e851e5bc05d6/comments",
+    "author": null,
+    "committer": null,
+    "parents": [
+      {
+        "sha": "7bc8348c43ceedd1065ddfd108ece4fc7b885d63",
+        "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/commits/7bc8348c43ceedd1065ddfd108ece4fc7b885d63",
+        "html_url": "https://github.com/bearjr1212-cell/NetHunter-Fogona-XT2413-2/commit/7bc8348c43ceedd1065ddfd108ece4fc7b885d63"
+      }
+    ]
+  },
+  "_links": {
+    "self": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/branches/main",
+    "html": "https://github.com/bearjr1212-cell/NetHunter-Fogona-XT2413-2/tree/main"
+  },
+  "protected": false,
+  "protection": {
+    "enabled": false,
+    "required_status_checks": {
+      "enforcement_level": "off",
+      "contexts": [
+
+      ],
+      "checks": [
+
+      ]
+    }
+  },
+  "protection_url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/branches/main/protection"
+}

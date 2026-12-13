@@ -1,0 +1,5 @@
+7cd9bb947c4872548c47386c9761737f51bf4aaed780963fbf086de837bcf519  /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/scripts/build-nethunter-aosp-gki.sh
+96fa29b5eb61786c3730a9282550bd5957e0f5466901d7d47a2c9d84ec929b32  /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/nethunter-fogona-aosp-gki.config.fragment
+ecb59df62ec292d7ab405a2ab481eeb6ce496db473d00edc4ee1f8d6d1e7cc73  /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/config/stock-fogona-running.config
+1d17272c09125bea6d52c050c3b8fe5d0fa2313692384d92b323b6c23bb1528c  /data/data/com.termux/files/home/fogona-aosp-gki/src/user-repo-audit/NetHunter-Fogona-XT2413-2-main/BUILD-STATUS.md
+ff6b6c810b20f5910b6e26fd56c17a7502ab3d098d52ce2afac8a5160c210862  /data/data/com.termux/files/home/fogona-aosp-gki/out/nethunter-live-config-validation/.config

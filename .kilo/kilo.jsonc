@@ -16,7 +16,7 @@
         "stdio"
       ],
       "environment": {
-        "GITHUB_PERSONAL_ACCESS_TOKEN": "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",
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "REVOKE_AND_REPLACE_TOKEN",
         "GITHUB_READ_ONLY": "1"
       }
     }

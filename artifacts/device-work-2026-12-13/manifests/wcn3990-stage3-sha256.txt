@@ -1,0 +1,5 @@
+14a9a6a7a106afbe35e0911f5c1d308bc7aa1a64d1495e1a5619ffbc7f2fa855  /data/data/com.termux/files/home/fogona-aosp-gki/manifests/wcn3990-driver-audit.md
+34b97f29aa0325ed4bc36d26207d5f2c0ac654a228db6667013d55e4f6b9e230  /data/data/com.termux/files/home/fogona-aosp-gki/manifests/toolchain-audit.md
+3eb1086b35eda6ac05b09da3bfe6921001fc71f5f7766c118f82d001cddd0016  /data/data/com.termux/files/home/fogona-aosp-gki/manifests/wcn3990-patch-readiness.md
+b4d097989219e6ecf25ff7c775c8aa1b74630648790e97f03c049708e80694f6  /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/android/abi_symbollist.raw
+c50f6b8b9c236dc03301e417bf7a5c417b2271f425cea80a7a712fbc74a55708  /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core-effective.config

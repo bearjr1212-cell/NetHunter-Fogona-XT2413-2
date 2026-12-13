@@ -1,0 +1,3 @@
+4c8afd3ebd330f9896c6bde9f850ec18c25136bb6b1aa845f5b6fe80dd6279ff  /data/data/com.termux/files/home/fogona-aosp-gki/manifests/wcn3990-driver-audit.md
+c9196f8223a276a3146d7cff948ab43fac5f571954a1724f02413c7fc4228091  /data/data/com.termux/files/home/fogona-aosp-gki/manifests/toolchain-audit.md
+b2e9d3b53266920b6a9e8d3cdee18ff4aa7b15399ae044d5ea812d4ed41d55b4  /data/data/com.termux/files/home/fogona-aosp-gki/manifests/wcn3990-patch-readiness.md

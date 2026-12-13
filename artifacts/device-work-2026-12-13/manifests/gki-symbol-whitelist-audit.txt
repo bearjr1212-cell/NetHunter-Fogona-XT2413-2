@@ -1,0 +1,10 @@
+GKI ABI-derived unused-symbol whitelist reconstruction
+
+Output: /data/data/com.termux/files/home/fogona-aosp-gki/src/motorola-u1tfs34-1-2/tree/android/abi_symbollist.raw
+Unique symbols: 2799
+abi_gki_aarch64: 138
+abi_gki_aarch64_qcom: 2785
+abi_gki_aarch64_moto: 2
+
+Source lists: android/abi_gki_aarch64, android/abi_gki_aarch64_qcom, android/abi_gki_aarch64_moto
+This is a conservative reconstruction from source ABI lists, not a byte-identical recovery of the missing build output file.

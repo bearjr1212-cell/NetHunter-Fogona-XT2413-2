@@ -1,0 +1,962 @@
+[
+  {
+    "name": "MMI-LXI22.50-32",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXI22.50-32",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXI22.50-32",
+    "commit": {
+      "sha": "0123e516d63ba6e2b7a78621b3bf57761642152e",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/0123e516d63ba6e2b7a78621b3bf57761642152e"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEkyMi41MC0zMg=="
+  },
+  {
+    "name": "MMI-LXI22.50-24.1",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXI22.50-24.1",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXI22.50-24.1",
+    "commit": {
+      "sha": "afbf4ca1a388e5950da44c30436a4224806be7df",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/afbf4ca1a388e5950da44c30436a4224806be7df"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEkyMi41MC0yNC4x"
+  },
+  {
+    "name": "MMI-LXG22.67-7.1",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXG22.67-7.1",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXG22.67-7.1",
+    "commit": {
+      "sha": "fd76ff20fa9ca25e5a4acf694253c7122124a027",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/fd76ff20fa9ca25e5a4acf694253c7122124a027"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEcyMi42Ny03LjE="
+  },
+  {
+    "name": "MMI-LXG22.67-7",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXG22.67-7",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXG22.67-7",
+    "commit": {
+      "sha": "fd76ff20fa9ca25e5a4acf694253c7122124a027",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/fd76ff20fa9ca25e5a4acf694253c7122124a027"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEcyMi42Ny03"
+  },
+  {
+    "name": "MMI-LXG22.33-12.16",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXG22.33-12.16",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXG22.33-12.16",
+    "commit": {
+      "sha": "4e8a825defca56985ec7201e79f153479633f846",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/4e8a825defca56985ec7201e79f153479633f846"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEcyMi4zMy0xMi4xNg=="
+  },
+  {
+    "name": "MMI-LXG22.33-12.15",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXG22.33-12.15",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXG22.33-12.15",
+    "commit": {
+      "sha": "4e8a825defca56985ec7201e79f153479633f846",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/4e8a825defca56985ec7201e79f153479633f846"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEcyMi4zMy0xMi4xNQ=="
+  },
+  {
+    "name": "MMI-LXE22.92-30",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXE22.92-30",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXE22.92-30",
+    "commit": {
+      "sha": "c54e52be23b6ec3ea6b87cced1cb73655de46270",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/c54e52be23b6ec3ea6b87cced1cb73655de46270"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEUyMi45Mi0zMA=="
+  },
+  {
+    "name": "MMI-LXE22.46-34",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXE22.46-34",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXE22.46-34",
+    "commit": {
+      "sha": "ffb971bda63cc41256726f35c05fc501be07e0a7",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/ffb971bda63cc41256726f35c05fc501be07e0a7"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEUyMi40Ni0zNA=="
+  },
+  {
+    "name": "MMI-LXE22.46-25",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXE22.46-25",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXE22.46-25",
+    "commit": {
+      "sha": "5166299025ad40a7cc2941bc518dc68cce25fd4b",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/5166299025ad40a7cc2941bc518dc68cce25fd4b"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEUyMi40Ni0yNQ=="
+  },
+  {
+    "name": "MMI-LXC22.99-13",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXC22.99-13",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXC22.99-13",
+    "commit": {
+      "sha": "2e3600369ddc7acb37362df2fc3c00bc5fa21e1e",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/2e3600369ddc7acb37362df2fc3c00bc5fa21e1e"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEMyMi45OS0xMw=="
+  },
+  {
+    "name": "MMI-LXB22.99-36",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXB22.99-36",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXB22.99-36",
+    "commit": {
+      "sha": "67fe31431303f24c652700269f0e6b4c759f7bd4",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/67fe31431303f24c652700269f0e6b4c759f7bd4"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEIyMi45OS0zNg=="
+  },
+  {
+    "name": "MMI-LXB22.99-24.12",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXB22.99-24.12",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXB22.99-24.12",
+    "commit": {
+      "sha": "4c32dbfcc462dc0eb68fcb74db54648611b1c3a1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/4c32dbfcc462dc0eb68fcb74db54648611b1c3a1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEIyMi45OS0yNC4xMg=="
+  },
+  {
+    "name": "MMI-LXB22.99-24",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXB22.99-24",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXB22.99-24",
+    "commit": {
+      "sha": "8c715323f6cfb5ac3bbe6b760fc3a1d32aef64eb",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/8c715323f6cfb5ac3bbe6b760fc3a1d32aef64eb"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEIyMi45OS0yNA=="
+  },
+  {
+    "name": "MMI-LXB22.46-35",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXB22.46-35",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXB22.46-35",
+    "commit": {
+      "sha": "6c6c262956279fc0e7f0962caf929d767ddcb0fc",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/6c6c262956279fc0e7f0962caf929d767ddcb0fc"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEIyMi40Ni0zNQ=="
+  },
+  {
+    "name": "MMI-LXB22.46-33",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXB22.46-33",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXB22.46-33",
+    "commit": {
+      "sha": "67356856f01101baa41b08a8a4a3dde65bbdd13a",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/67356856f01101baa41b08a8a4a3dde65bbdd13a"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEIyMi40Ni0zMw=="
+  },
+  {
+    "name": "MMI-LXB22.46-28",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LXB22.46-28",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LXB22.46-28",
+    "commit": {
+      "sha": "f992dc1208affbba277efbcfb63fc0270c1b1700",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/f992dc1208affbba277efbcfb63fc0270c1b1700"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MWEIyMi40Ni0yOA=="
+  },
+  {
+    "name": "MMI-LRX21Z.M002",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LRX21Z.M002",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LRX21Z.M002",
+    "commit": {
+      "sha": "77ef800191a5729f16eaa0c433f749e6c493095e",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/77ef800191a5729f16eaa0c433f749e6c493095e"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUlgyMVouTTAwMg=="
+  },
+  {
+    "name": "MMI-LPK23.229",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPK23.229",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPK23.229",
+    "commit": {
+      "sha": "6f4aec63242d9e879e49a6ff3f48cfb237fbe296",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/6f4aec63242d9e879e49a6ff3f48cfb237fbe296"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEsyMy4yMjk="
+  },
+  {
+    "name": "MMI-LPI23.72-47.5",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPI23.72-47.5",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPI23.72-47.5",
+    "commit": {
+      "sha": "349b4acdd561b9114ce332c448b435115ac8cd0e",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/349b4acdd561b9114ce332c448b435115ac8cd0e"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEkyMy43Mi00Ny41"
+  },
+  {
+    "name": "MMI-LPI23.72-47.4",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPI23.72-47.4",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPI23.72-47.4",
+    "commit": {
+      "sha": "559d44d6ebb0e0fbfd6f43d7db7475d9216321c1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/559d44d6ebb0e0fbfd6f43d7db7475d9216321c1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEkyMy43Mi00Ny40"
+  },
+  {
+    "name": "MMI-LPI23.72-23",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPI23.72-23",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPI23.72-23",
+    "commit": {
+      "sha": "1723fee1445a302fd05de8922b9feaaa4e408658",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1723fee1445a302fd05de8922b9feaaa4e408658"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEkyMy43Mi0yMw=="
+  },
+  {
+    "name": "MMI-LPI23.72-22",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPI23.72-22",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPI23.72-22",
+    "commit": {
+      "sha": "1723fee1445a302fd05de8922b9feaaa4e408658",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1723fee1445a302fd05de8922b9feaaa4e408658"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEkyMy43Mi0yMg=="
+  },
+  {
+    "name": "MMI-LPI23.72-16.4",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPI23.72-16.4",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPI23.72-16.4",
+    "commit": {
+      "sha": "48d846ab9cddae55741d51edfd7ca51bd5db1780",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/48d846ab9cddae55741d51edfd7ca51bd5db1780"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEkyMy43Mi0xNi40"
+  },
+  {
+    "name": "MMI-LPI23.72-9",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPI23.72-9",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPI23.72-9",
+    "commit": {
+      "sha": "383d53476e37a1b6901176d19508dbd37c9de37f",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/383d53476e37a1b6901176d19508dbd37c9de37f"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEkyMy43Mi05"
+  },
+  {
+    "name": "MMI-LPI23.29-23",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPI23.29-23",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPI23.29-23",
+    "commit": {
+      "sha": "fcd3ba540434987fa5615aeaf4f5ae1dc620db06",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/fcd3ba540434987fa5615aeaf4f5ae1dc620db06"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEkyMy4yOS0yMw=="
+  },
+  {
+    "name": "MMI-LPH23.145-7",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPH23.145-7",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPH23.145-7",
+    "commit": {
+      "sha": "b42c49f11fdfb1dbc9886d6602980b73185c4243",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/b42c49f11fdfb1dbc9886d6602980b73185c4243"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEgyMy4xNDUtNw=="
+  },
+  {
+    "name": "MMI-LPH23.116-18.1",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPH23.116-18.1",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPH23.116-18.1",
+    "commit": {
+      "sha": "253b207621aa43f24f71e9fbede6921243271eb1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/253b207621aa43f24f71e9fbede6921243271eb1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEgyMy4xMTYtMTguMQ=="
+  },
+  {
+    "name": "MMI-LPE23.32-53",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPE23.32-53",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPE23.32-53",
+    "commit": {
+      "sha": "5286fa4a8a373ccbcbf01b7b5419637a80a8be81",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/5286fa4a8a373ccbcbf01b7b5419637a80a8be81"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEUyMy4zMi01Mw=="
+  },
+  {
+    "name": "MMI-LPE23.32-51",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPE23.32-51",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPE23.32-51",
+    "commit": {
+      "sha": "5286fa4a8a373ccbcbf01b7b5419637a80a8be81",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/5286fa4a8a373ccbcbf01b7b5419637a80a8be81"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEUyMy4zMi01MQ=="
+  },
+  {
+    "name": "MMI-LPD23.118-22",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPD23.118-22",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPD23.118-22",
+    "commit": {
+      "sha": "675ac42d7536dea7565bfc252379c02dc399d257",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/675ac42d7536dea7565bfc252379c02dc399d257"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEQyMy4xMTgtMjI="
+  },
+  {
+    "name": "MMI-LPD23.118-12",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPD23.118-12",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPD23.118-12",
+    "commit": {
+      "sha": "3dd02ad5ce95af2f2b0e37d37cb8c0a0ee0e13ed",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/3dd02ad5ce95af2f2b0e37d37cb8c0a0ee0e13ed"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEQyMy4xMTgtMTI="
+  },
+  {
+    "name": "MMI-LPC23.13-34.8",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPC23.13-34.8",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPC23.13-34.8",
+    "commit": {
+      "sha": "1171fc0b94043c41a4c19cf8bd9c6593169baf8d",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1171fc0b94043c41a4c19cf8bd9c6593169baf8d"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEMyMy4xMy0zNC44"
+  },
+  {
+    "name": "MMI-LPB23.13-61",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPB23.13-61",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPB23.13-61",
+    "commit": {
+      "sha": "1171fc0b94043c41a4c19cf8bd9c6593169baf8d",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1171fc0b94043c41a4c19cf8bd9c6593169baf8d"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEIyMy4xMy02MQ=="
+  },
+  {
+    "name": "MMI-LPB23.13-58",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPB23.13-58",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPB23.13-58",
+    "commit": {
+      "sha": "1171fc0b94043c41a4c19cf8bd9c6593169baf8d",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1171fc0b94043c41a4c19cf8bd9c6593169baf8d"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEIyMy4xMy01OA=="
+  },
+  {
+    "name": "MMI-LPB23.13-57",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPB23.13-57",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPB23.13-57",
+    "commit": {
+      "sha": "1171fc0b94043c41a4c19cf8bd9c6593169baf8d",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1171fc0b94043c41a4c19cf8bd9c6593169baf8d"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEIyMy4xMy01Nw=="
+  },
+  {
+    "name": "MMI-LPB23.13-56",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPB23.13-56",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPB23.13-56",
+    "commit": {
+      "sha": "1171fc0b94043c41a4c19cf8bd9c6593169baf8d",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1171fc0b94043c41a4c19cf8bd9c6593169baf8d"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEIyMy4xMy01Ng=="
+  },
+  {
+    "name": "MMI-LPB23.13-35",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPB23.13-35",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPB23.13-35",
+    "commit": {
+      "sha": "89daf19fa9c540b4aed844a9109697951bd0f3e9",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/89daf19fa9c540b4aed844a9109697951bd0f3e9"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEIyMy4xMy0zNQ=="
+  },
+  {
+    "name": "MMI-LPB23.13-17.3",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPB23.13-17.3",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPB23.13-17.3",
+    "commit": {
+      "sha": "559d44d6ebb0e0fbfd6f43d7db7475d9216321c1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/559d44d6ebb0e0fbfd6f43d7db7475d9216321c1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEIyMy4xMy0xNy4z"
+  },
+  {
+    "name": "MMI-LPA23.12-39.8",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPA23.12-39.8",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPA23.12-39.8",
+    "commit": {
+      "sha": "9b58d85b1133aca8d33e7b94c8487484720bf4fd",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/9b58d85b1133aca8d33e7b94c8487484720bf4fd"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEEyMy4xMi0zOS44"
+  },
+  {
+    "name": "MMI-LPA23.12-39.7",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LPA23.12-39.7",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LPA23.12-39.7",
+    "commit": {
+      "sha": "9b58d85b1133aca8d33e7b94c8487484720bf4fd",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/9b58d85b1133aca8d33e7b94c8487484720bf4fd"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MUEEyMy4xMi0zOS43"
+  },
+  {
+    "name": "MMI-LMY47M.M005",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LMY47M.M005",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LMY47M.M005",
+    "commit": {
+      "sha": "f603742705bfd7e9c4320cdd323cfd866eeae3a5",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/f603742705bfd7e9c4320cdd323cfd866eeae3a5"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MTVk0N00uTTAwNQ=="
+  },
+  {
+    "name": "MMI-LMY47M.M004",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LMY47M.M004",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LMY47M.M004",
+    "commit": {
+      "sha": "f603742705bfd7e9c4320cdd323cfd866eeae3a5",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/f603742705bfd7e9c4320cdd323cfd866eeae3a5"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MTVk0N00uTTAwNA=="
+  },
+  {
+    "name": "MMI-LMY47M.M001",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LMY47M.M001",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LMY47M.M001",
+    "commit": {
+      "sha": "841467a7c83ddb176fe2dfd13f6f7555e7180334",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/841467a7c83ddb176fe2dfd13f6f7555e7180334"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MTVk0N00uTTAwMQ=="
+  },
+  {
+    "name": "MMI-LLA44S",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LLA44S",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LLA44S",
+    "commit": {
+      "sha": "888a36217966fb4a110352863b4265210bb439a2",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/888a36217966fb4a110352863b4265210bb439a2"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MTEE0NFM="
+  },
+  {
+    "name": "MMI-LLA38E",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LLA38E",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LLA38E",
+    "commit": {
+      "sha": "f1a5d3aa4373f069811370a439758cee915e2624",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/f1a5d3aa4373f069811370a439758cee915e2624"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MTEEzOEU="
+  },
+  {
+    "name": "MMI-LHB57",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LHB57",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LHB57",
+    "commit": {
+      "sha": "b911b05b52a7edde7bfd352cf21b4b264a102e4c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/b911b05b52a7edde7bfd352cf21b4b264a102e4c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MSEI1Nw=="
+  },
+  {
+    "name": "MMI-LHA72H",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LHA72H",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LHA72H",
+    "commit": {
+      "sha": "668d7d7696807f5d84e3fbf65c1ee35fa66febf5",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/668d7d7696807f5d84e3fbf65c1ee35fa66febf5"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MSEE3Mkg="
+  },
+  {
+    "name": "MMI-LHA64D",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LHA64D",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LHA64D",
+    "commit": {
+      "sha": "c995061b28a88e406a6c3dce7196985bd6c21ad3",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/c995061b28a88e406a6c3dce7196985bd6c21ad3"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MSEE2NEQ="
+  },
+  {
+    "name": "MMI-LCK23.130-23",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LCK23.130-23",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LCK23.130-23",
+    "commit": {
+      "sha": "f95a22f6420da29dc3adfdda2d5326d8e9afab1c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/f95a22f6420da29dc3adfdda2d5326d8e9afab1c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MQ0syMy4xMzAtMjM="
+  },
+  {
+    "name": "MMI-LCD23.118-21.2",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LCD23.118-21.2",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LCD23.118-21.2",
+    "commit": {
+      "sha": "675ac42d7536dea7565bfc252379c02dc399d257",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/675ac42d7536dea7565bfc252379c02dc399d257"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MQ0QyMy4xMTgtMjEuMg=="
+  },
+  {
+    "name": "MMI-LCB43C",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LCB43C",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LCB43C",
+    "commit": {
+      "sha": "b911b05b52a7edde7bfd352cf21b4b264a102e4c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/b911b05b52a7edde7bfd352cf21b4b264a102e4c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MQ0I0M0M="
+  },
+  {
+    "name": "MMI-LCB27",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-LCB27",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-LCB27",
+    "commit": {
+      "sha": "c6b1b7ea11099f9ad4bd6ae7ce08c64a17c9b63b",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/c6b1b7ea11099f9ad4bd6ae7ce08c64a17c9b63b"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1MQ0IyNw=="
+  },
+  {
+    "name": "MMI-KXG21.50-9",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXG21.50-9",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXG21.50-9",
+    "commit": {
+      "sha": "62d53a85c0509ffdf29750ebd0063db935021b9f",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/62d53a85c0509ffdf29750ebd0063db935021b9f"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEcyMS41MC05"
+  },
+  {
+    "name": "MMI-KXE21.187-L2.24",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXE21.187-L2.24",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXE21.187-L2.24",
+    "commit": {
+      "sha": "7f0480bd158fd5216a5ae5c5a749fc7422743699",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/7f0480bd158fd5216a5ae5c5a749fc7422743699"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEUyMS4xODctTDIuMjQ="
+  },
+  {
+    "name": "MMI-KXE21.187-57",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXE21.187-57",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXE21.187-57",
+    "commit": {
+      "sha": "7f0480bd158fd5216a5ae5c5a749fc7422743699",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/7f0480bd158fd5216a5ae5c5a749fc7422743699"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEUyMS4xODctNTc="
+  },
+  {
+    "name": "MMI-KXE21.187-47",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXE21.187-47",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXE21.187-47",
+    "commit": {
+      "sha": "61c2e8190231d4fac305943c2b4f37c706158b8a",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/61c2e8190231d4fac305943c2b4f37c706158b8a"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEUyMS4xODctNDc="
+  },
+  {
+    "name": "MMI-KXC21.5-L2.29",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXC21.5-L2.29",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXC21.5-L2.29",
+    "commit": {
+      "sha": "956e87d2a9ce61a8efa008edc0980aa64bdc0e6b",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/956e87d2a9ce61a8efa008edc0980aa64bdc0e6b"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEMyMS41LUwyLjI5"
+  },
+  {
+    "name": "MMI-KXC21.5-40",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXC21.5-40",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXC21.5-40",
+    "commit": {
+      "sha": "27b1ece76d1f234079d7016cae50a6422b72beb1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/27b1ece76d1f234079d7016cae50a6422b72beb1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEMyMS41LTQw"
+  },
+  {
+    "name": "MMI-KXC21.5-34",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXC21.5-34",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXC21.5-34",
+    "commit": {
+      "sha": "052a0cd0a11a24d45989fb5f971bbec0902ca764",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/052a0cd0a11a24d45989fb5f971bbec0902ca764"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEMyMS41LTM0"
+  },
+  {
+    "name": "MMI-KXC20.82-16",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXC20.82-16",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXC20.82-16",
+    "commit": {
+      "sha": "1194dcced30136ea59939ea33d79eac90569ac43",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1194dcced30136ea59939ea33d79eac90569ac43"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEMyMC44Mi0xNg=="
+  },
+  {
+    "name": "MMI-KXC20.82-13",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXC20.82-13",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXC20.82-13",
+    "commit": {
+      "sha": "1194dcced30136ea59939ea33d79eac90569ac43",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1194dcced30136ea59939ea33d79eac90569ac43"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEMyMC44Mi0xMw=="
+  },
+  {
+    "name": "MMI-KXB21.85-24",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXB21.85-24",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXB21.85-24",
+    "commit": {
+      "sha": "ef1f13f8329202a9256e091191aed5b2f96d593b",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/ef1f13f8329202a9256e091191aed5b2f96d593b"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEIyMS44NS0yNA=="
+  },
+  {
+    "name": "MMI-KXB21.14-L2.4",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXB21.14-L2.4",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXB21.14-L2.4",
+    "commit": {
+      "sha": "956e87d2a9ce61a8efa008edc0980aa64bdc0e6b",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/956e87d2a9ce61a8efa008edc0980aa64bdc0e6b"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEIyMS4xNC1MMi40"
+  },
+  {
+    "name": "MMI-KXB21.14-L1.61",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXB21.14-L1.61",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXB21.14-L1.61",
+    "commit": {
+      "sha": "1fbc4e3801eff5e117c4e074e7eca1ccc17b8ce1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1fbc4e3801eff5e117c4e074e7eca1ccc17b8ce1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEIyMS4xNC1MMS42MQ=="
+  },
+  {
+    "name": "MMI-KXB21.14-L1.57",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXB21.14-L1.57",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXB21.14-L1.57",
+    "commit": {
+      "sha": "b133a8349d47b53fbc27ea17e0743c491adf4f57",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/b133a8349d47b53fbc27ea17e0743c491adf4f57"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEIyMS4xNC1MMS41Nw=="
+  },
+  {
+    "name": "MMI-KXB21.14-L1.45",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXB21.14-L1.45",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXB21.14-L1.45",
+    "commit": {
+      "sha": "4185babe5273bb1bbfb92c2739871eb9d1c46cf4",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/4185babe5273bb1bbfb92c2739871eb9d1c46cf4"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEIyMS4xNC1MMS40NQ=="
+  },
+  {
+    "name": "MMI-KXB21.14-L1.40",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXB21.14-L1.40",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXB21.14-L1.40",
+    "commit": {
+      "sha": "27b1ece76d1f234079d7016cae50a6422b72beb1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/27b1ece76d1f234079d7016cae50a6422b72beb1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEIyMS4xNC1MMS40MA=="
+  },
+  {
+    "name": "MMI-KXB20.25-1.37",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXB20.25-1.37",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXB20.25-1.37",
+    "commit": {
+      "sha": "fea2d8332564a762771f24d6d376699f7d6a1e84",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/fea2d8332564a762771f24d6d376699f7d6a1e84"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEIyMC4yNS0xLjM3"
+  },
+  {
+    "name": "MMI-KXB20.9-1.10-1.43",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXB20.9-1.10-1.43",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXB20.9-1.10-1.43",
+    "commit": {
+      "sha": "5dd0afbc9681e6c17f79f8db35e4797ae43f3a50",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/5dd0afbc9681e6c17f79f8db35e4797ae43f3a50"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEIyMC45LTEuMTAtMS40Mw=="
+  },
+  {
+    "name": "MMI-KXA21.12-L1.28",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXA21.12-L1.28",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXA21.12-L1.28",
+    "commit": {
+      "sha": "f72ceb6a0e7bab258f5db5839c5218a9eef9e5d0",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/f72ceb6a0e7bab258f5db5839c5218a9eef9e5d0"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEEyMS4xMi1MMS4yOA=="
+  },
+  {
+    "name": "MMI-KXA21.12-L1.26",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KXA21.12-L1.26",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KXA21.12-L1.26",
+    "commit": {
+      "sha": "f72ceb6a0e7bab258f5db5839c5218a9eef9e5d0",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/f72ceb6a0e7bab258f5db5839c5218a9eef9e5d0"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LWEEyMS4xMi1MMS4yNg=="
+  },
+  {
+    "name": "MMI-KTU84P.M003",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KTU84P.M003",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KTU84P.M003",
+    "commit": {
+      "sha": "cb7485bccfb7510a2ed773797012209c55f82de7",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/cb7485bccfb7510a2ed773797012209c55f82de7"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LVFU4NFAuTTAwMw=="
+  },
+  {
+    "name": "MMI-KDF21.196-8",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KDF21.196-8",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KDF21.196-8",
+    "commit": {
+      "sha": "e49d31c11c6eb2f055b6515fcc3de8653ef0afc5",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/e49d31c11c6eb2f055b6515fcc3de8653ef0afc5"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LREYyMS4xOTYtOA=="
+  },
+  {
+    "name": "MMI-KDF21.128-15",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KDF21.128-15",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KDF21.128-15",
+    "commit": {
+      "sha": "1dbde23f3e265a4bc85a20d80d1bf480a862aa69",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1dbde23f3e265a4bc85a20d80d1bf480a862aa69"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LREYyMS4xMjgtMTU="
+  },
+  {
+    "name": "MMI-KDA20.127",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KDA20.127",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KDA20.127",
+    "commit": {
+      "sha": "75638ec74528d108c817cd830108f7da21317112",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/75638ec74528d108c817cd830108f7da21317112"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LREEyMC4xMjc="
+  },
+  {
+    "name": "MMI-KDA20.62-15.1",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-KDA20.62-15.1",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-KDA20.62-15.1",
+    "commit": {
+      "sha": "14c19244cc8e380c798130dbe08b05306b6e0f17",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/14c19244cc8e380c798130dbe08b05306b6e0f17"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1LREEyMC42Mi0xNS4x"
+  },
+  {
+    "name": "MMI-A171WWH.42-35-16",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171WWH.42-35-16",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171WWH.42-35-16",
+    "commit": {
+      "sha": "78180de740a688d344ff51ff695a6048562325bd",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/78180de740a688d344ff51ff695a6048562325bd"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxV1dILjQyLTM1LTE2"
+  },
+  {
+    "name": "MMI-A171WWH.15-43",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171WWH.15-43",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171WWH.15-43",
+    "commit": {
+      "sha": "78180de740a688d344ff51ff695a6048562325bd",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/78180de740a688d344ff51ff695a6048562325bd"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxV1dILjE1LTQz"
+  },
+  {
+    "name": "MMI-A171WVH.21-16-16",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171WVH.21-16-16",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171WVH.21-16-16",
+    "commit": {
+      "sha": "8f0d07285083f5fd2da5f97ab25751ad4c486dd5",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/8f0d07285083f5fd2da5f97ab25751ad4c486dd5"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxV1ZILjIxLTE2LTE2"
+  },
+  {
+    "name": "MMI-A171WRH.35-24",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171WRH.35-24",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171WRH.35-24",
+    "commit": {
+      "sha": "4a573b139849ce7c1ff533814c137abe60d02fec",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/4a573b139849ce7c1ff533814c137abe60d02fec"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxV1JILjM1LTI0"
+  },
+  {
+    "name": "MMI-A171WRH.35-10",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171WRH.35-10",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171WRH.35-10",
+    "commit": {
+      "sha": "d38a989f574b2832737f0fbca9ed691612f80f1a",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/d38a989f574b2832737f0fbca9ed691612f80f1a"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxV1JILjM1LTEw"
+  },
+  {
+    "name": "MMI-A171WLH.38-19-5",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171WLH.38-19-5",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171WLH.38-19-5",
+    "commit": {
+      "sha": "959f870a210841cf8e9eb3b5d55683c87cec09fb",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/959f870a210841cf8e9eb3b5d55683c87cec09fb"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxV0xILjM4LTE5LTU="
+  },
+  {
+    "name": "MMI-A171WEH.36-18",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171WEH.36-18",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171WEH.36-18",
+    "commit": {
+      "sha": "52663e85b42ace2415fc92aa8012f4d3d1190f4c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/52663e85b42ace2415fc92aa8012f4d3d1190f4c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxV0VILjM2LTE4"
+  },
+  {
+    "name": "MMI-A171WAAH.31-9-17-1",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171WAAH.31-9-17-1",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171WAAH.31-9-17-1",
+    "commit": {
+      "sha": "b51ed36a9427c98d59eec120854b9c68611fdefe",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/b51ed36a9427c98d59eec120854b9c68611fdefe"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxV0FBSC4zMS05LTE3LTE="
+  },
+  {
+    "name": "MMI-A171WAAH.31-9-4",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171WAAH.31-9-4",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171WAAH.31-9-4",
+    "commit": {
+      "sha": "b51ed36a9427c98d59eec120854b9c68611fdefe",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/b51ed36a9427c98d59eec120854b9c68611fdefe"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxV0FBSC4zMS05LTQ="
+  },
+  {
+    "name": "MMI-A171UVH.42-28",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171UVH.42-28",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171UVH.42-28",
+    "commit": {
+      "sha": "73f9f49afa8efb77557d59814ad04061a8665af8",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/73f9f49afa8efb77557d59814ad04061a8665af8"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxVVZILjQyLTI4"
+  },
+  {
+    "name": "MMI-A171UVH.42-20",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171UVH.42-20",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171UVH.42-20",
+    "commit": {
+      "sha": "73f9f49afa8efb77557d59814ad04061a8665af8",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/73f9f49afa8efb77557d59814ad04061a8665af8"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxVVZILjQyLTIw"
+  },
+  {
+    "name": "MMI-A171SUVH.42-28-1",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171SUVH.42-28-1",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171SUVH.42-28-1",
+    "commit": {
+      "sha": "6d1a137c0dfcaf92a9236190da15461e6eb26438",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/6d1a137c0dfcaf92a9236190da15461e6eb26438"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxU1VWSC40Mi0yOC0x"
+  },
+  {
+    "name": "MMI-A171SUVH.42-20-1",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-A171SUVH.42-20-1",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-A171SUVH.42-20-1",
+    "commit": {
+      "sha": "6d1a137c0dfcaf92a9236190da15461e6eb26438",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/6d1a137c0dfcaf92a9236190da15461e6eb26438"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1BMTcxU1VWSC40Mi0yMC0x"
+  },
+  {
+    "name": "MM-KXB21.14-L1.32",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MM-KXB21.14-L1.32",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MM-KXB21.14-L1.32",
+    "commit": {
+      "sha": "052a0cd0a11a24d45989fb5f971bbec0902ca764",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/052a0cd0a11a24d45989fb5f971bbec0902ca764"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NLUtYQjIxLjE0LUwxLjMy"
+  },
+  {
+    "name": "MM-KXA21.12-L1.22",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MM-KXA21.12-L1.22",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MM-KXA21.12-L1.22",
+    "commit": {
+      "sha": "00a8beec18c977eedbf0efff0a31c256de3795f8",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/00a8beec18c977eedbf0efff0a31c256de3795f8"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NLUtYQTIxLjEyLUwxLjIy"
+  },
+  {
+    "name": "MM-KXA20.16-1.38",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MM-KXA20.16-1.38",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MM-KXA20.16-1.38",
+    "commit": {
+      "sha": "10bd972c0c07ef8d3800ba98fbbf018b04b2ea24",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/10bd972c0c07ef8d3800ba98fbbf018b04b2ea24"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NLUtYQTIwLjE2LTEuMzg="
+  },
+  {
+    "name": "MM-KXA20.16-1.32",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MM-KXA20.16-1.32",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MM-KXA20.16-1.32",
+    "commit": {
+      "sha": "10bd972c0c07ef8d3800ba98fbbf018b04b2ea24",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/10bd972c0c07ef8d3800ba98fbbf018b04b2ea24"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NLUtYQTIwLjE2LTEuMzI="
+  },
+  {
+    "name": "MM-KXA20.16-1.25",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MM-KXA20.16-1.25",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MM-KXA20.16-1.25",
+    "commit": {
+      "sha": "fea2d8332564a762771f24d6d376699f7d6a1e84",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/fea2d8332564a762771f24d6d376699f7d6a1e84"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NLUtYQTIwLjE2LTEuMjU="
+  },
+  {
+    "name": "MM-183.46.10.XT907",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MM-183.46.10.XT907",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MM-183.46.10.XT907",
+    "commit": {
+      "sha": "a133ee76958eba5dbf69c24259bac45883aef003",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/a133ee76958eba5dbf69c24259bac45883aef003"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NLTE4My40Ni4xMC5YVDkwNw=="
+  },
+  {
+    "name": "KOT49H.M004_5",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/KOT49H.M004_5",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/KOT49H.M004_5",
+    "commit": {
+      "sha": "23fe9315efa7e9132bb7ee6931ba7b7de8e9e3ac",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/23fe9315efa7e9132bb7ee6931ba7b7de8e9e3ac"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL0tPVDQ5SC5NMDA0XzU="
+  }
+]

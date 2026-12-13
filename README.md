@@ -1,1 +1,15 @@
 # NetHunter-Fogona-XT2413-2
+
+## Windows 11 / Shadow PC build
+
+Build inside Ubuntu on WSL2. From an elevated PowerShell window in this repository:
+
+1. Run: Set-ExecutionPolicy -Scope Process Bypass; .\windows\Install-FogonaBuildEnvironment.ps1
+2. Launch Ubuntu 22.04 once from the Start Menu and create its Linux user.
+3. Return to PowerShell in this repository and run: Set-ExecutionPolicy -Scope Process Bypass; .\windows\Build-Fogona.ps1 -Jobs 4
+
+Use -Jobs 2 if the Shadow instance has limited RAM. The build needs at least 8 GiB RAM and 20 GiB free disk. Outputs are written to dist/ and are visible from Windows.
+
+Source caveat: Motorola's exact Android 14 -1-14 source tag was not found in the public tag list. The selected -1-2 tag is the closest published 5.15.167 candidate, not a proven exact source snapshot. Review BUILD-STATUS.md before using the output.
+
+These scripts do not assemble or flash a boot image, write phone partitions, or reboot the phone. They build the kernel/modules and package checksummed artifacts. Monitor mode and injection are not guaranteed by config options alone; chipset, firmware and driver support must be validated separately.

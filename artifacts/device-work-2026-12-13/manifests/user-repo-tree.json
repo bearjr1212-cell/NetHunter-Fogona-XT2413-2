@@ -1,0 +1,137 @@
+{
+  "sha": "d610018448f25641bbcc61ee74c0e851e5bc05d6",
+  "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/trees/d610018448f25641bbcc61ee74c0e851e5bc05d6",
+  "tree": [
+    {
+      "path": ".kilo",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ac554850125997826544b8fd959323c693be9ac7",
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/trees/ac554850125997826544b8fd959323c693be9ac7"
+    },
+    {
+      "path": ".kilo/kilo.jsonc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bce5a1ab9a7580ca499ab5a819fe2b8efe3057a0",
+      "size": 630,
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/blobs/bce5a1ab9a7580ca499ab5a819fe2b8efe3057a0"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "93856dc92b99c15d2fb9dda6b382238244e5b385",
+      "size": 28,
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/blobs/93856dc92b99c15d2fb9dda6b382238244e5b385"
+    },
+    {
+      "path": "boot-nethunter-kernel-only.img",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f0f5b046d7ab91f62df7e0dda045ad0c3b56f2f",
+      "size": 38789120,
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/blobs/6f0f5b046d7ab91f62df7e0dda045ad0c3b56f2f"
+    },
+    {
+      "path": "boot-nethunter-v0.img",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "723f7ebb7fda4e669795f996f38a25b8820edac3",
+      "size": 70291456,
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/blobs/723f7ebb7fda4e669795f996f38a25b8820edac3"
+    },
+    {
+      "path": "boot-nethunter.img",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5088e010ef4e937eff1b66cda288475e8781ce24",
+      "size": 70291456,
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/blobs/5088e010ef4e937eff1b66cda288475e8781ce24"
+    },
+    {
+      "path": "config",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "80f08f47c71b1130c86aede75acc872440bb64fa",
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/trees/80f08f47c71b1130c86aede75acc872440bb64fa"
+    },
+    {
+      "path": "config/nethunter-fogona.config.fragment",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55fd653ec7763f50942ad6db969b5908e12ee879",
+      "size": 8571,
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/blobs/55fd653ec7763f50942ad6db969b5908e12ee879"
+    },
+    {
+      "path": "downloaded-web",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "21a635024a6e1aea8fbaff0087cd51849568e000",
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/trees/21a635024a6e1aea8fbaff0087cd51849568e000"
+    },
+    {
+      "path": "downloaded-web/config",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b3eacf69961f22b0696cf88d1fce9225a650b706",
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/trees/b3eacf69961f22b0696cf88d1fce9225a650b706"
+    },
+    {
+      "path": "downloaded-web/config/stock-fogona.config",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81adbe7dd094d980bd87249fd2387bd9ac6a44cc",
+      "size": 188527,
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/blobs/81adbe7dd094d980bd87249fd2387bd9ac6a44cc"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7fa1f7418d5d937b4d834c8ca8e29ac41bac183c",
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/trees/7fa1f7418d5d937b4d834c8ca8e29ac41bac183c"
+    },
+    {
+      "path": "scripts/patch-and-build-local.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "60d30767a416cd87e17ae39b1028b49a1c9fdf38",
+      "size": 3042,
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/blobs/60d30767a416cd87e17ae39b1028b49a1c9fdf38"
+    },
+    {
+      "path": "scripts/session-ses_d99c.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd9d497d7df8b85139b4e2386b4cc0bc5f336101",
+      "size": 645980,
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/blobs/fd9d497d7df8b85139b4e2386b4cc0bc5f336101"
+    },
+    {
+      "path": "unpacked",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "10e7b8a98095bc22d7f166f3c9d2ff3e6d86e23d",
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/trees/10e7b8a98095bc22d7f166f3c9d2ff3e6d86e23d"
+    },
+    {
+      "path": "unpacked/kernel",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56ccdef165abfe729fd0a24a5d7d58a0001d0eca",
+      "size": 47372800,
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/blobs/56ccdef165abfe729fd0a24a5d7d58a0001d0eca"
+    },
+    {
+      "path": "unpacked/ramdisk",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c22b4536c8f0d73cf4b7f5dbf5beaf121246046c",
+      "size": 31501184,
+      "url": "https://api.github.com/repos/bearjr1212-cell/NetHunter-Fogona-XT2413-2/git/blobs/c22b4536c8f0d73cf4b7f5dbf5beaf121246046c"
+    }
+  ],
+  "truncated": false
+}

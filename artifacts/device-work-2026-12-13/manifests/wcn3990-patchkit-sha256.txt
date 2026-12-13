@@ -1,0 +1,7 @@
+663e9b85b4f736832ae55da1147b55b091432923919daa4f479698b2da4a7ed5  /data/data/com.termux/files/home/fogona-aosp-gki/patches/wcn3990/0001-fogona-enable-pkt-capture-v1.patch
+6add8d68bb94ac69e264aedf3ec7396b2f3fe5796d08deb08a1a03102f8f6fa7  /data/data/com.termux/files/home/fogona-aosp-gki/patches/wcn3990/references/enable_monitor_mode.community.patch
+74053f36d25f770622062b6349517891ad5646ef1419c7c56f39dd8aa6b64ed0  /data/data/com.termux/files/home/fogona-aosp-gki/tools/wcn3990/monitor-off.sh
+05c8c0345285cff705d894445265c3eb337b4b151b2389837e88af48714147cb  /data/data/com.termux/files/home/fogona-aosp-gki/tools/wcn3990/monitor-on.sh
+470769b50ae0e4fcddb6a295820d2e310c1059d1d41e6bf4a9a372c06a467706  /data/data/com.termux/files/home/fogona-aosp-gki/tools/wcn3990/status.sh
+4a8543ea127cc9d7a910931342a6d4f155b4d812d31d0e669a2ba492a901bb3d  /data/data/com.termux/files/home/fogona-aosp-gki/logs/wcn3990/channel44-monitor-test.pcap
+99d4ed6e9cf8473ac7150f9d961529bda098ea3124b39a91f5b21147415dcc1b  /data/data/com.termux/files/home/fogona-aosp-gki/src/wcn3990-research/motorola-qcacld-u1tf/qcacld-u1tf.tar.gz

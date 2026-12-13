@@ -1,0 +1,10 @@
+{
+  "ref": "refs/tags/MMI-U1TFS34.100-35-14-1-21",
+  "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1VMVRGUzM0LjEwMC0zNS0xNC0xLTIx",
+  "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/git/refs/tags/MMI-U1TFS34.100-35-14-1-21",
+  "object": {
+    "sha": "e5ec0c1fc6956c4c1f33184a609c0300b040b987",
+    "type": "tag",
+    "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/git/tags/e5ec0c1fc6956c4c1f33184a609c0300b040b987"
+  }
+}

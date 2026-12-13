@@ -1,0 +1,41 @@
+Adjusted to resolved values:
+RT2X00: y -> m
+RT2800USB: y -> m
+RT2500USB: y -> m
+RT73USB: y -> m
+ATH9K_HTC: y -> m
+CARL9170: y -> m
+ATH6KL: y -> m
+ATH6KL_USB: y -> m
+RTL8187: y -> m
+RTL8192CU: y -> m
+RTL8XXXU: y -> m
+MT76_CORE: y -> m
+MT76_USB: y -> m
+MT76x0U: y -> m
+MT76x2U: y -> m
+MT7601U: y -> m
+USB_ZD1201: y -> m
+ZD1211RW: y -> m
+USB_NET_RNDIS_WLAN: y -> m
+
+Dropped because absent/disabled in this source/config:
+DVB_RTL2830: requested y, resolved <absent>
+DVB_RTL2832: requested y, resolved <absent>
+DVB_RTL2832_SDR: requested y, resolved <absent>
+DVB_SI2168: requested y, resolved <absent>
+DVB_USB_RTL28XXU: requested y, resolved <absent>
+NFS_FS: requested y, resolved <absent>
+NFS_V2: requested y, resolved <absent>
+NFS_V3: requested y, resolved <absent>
+NFS_V3_ACL: requested y, resolved <absent>
+NFS_V4: requested y, resolved <absent>
+NFS_V4_1: requested y, resolved <absent>
+NFS_V4_2: requested y, resolved <absent>
+NFSD: requested y, resolved <absent>
+NFSD_V3: requested y, resolved <absent>
+NFSD_V3_ACL: requested y, resolved <absent>
+NFSD_V4: requested y, resolved <absent>
+NFSD_V4_SECURITY_LABEL: requested y, resolved <absent>
+CGROUP_NS: requested y, resolved <absent>
+CIFS: requested m, resolved <absent>

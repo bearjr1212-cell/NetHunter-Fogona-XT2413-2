@@ -1,0 +1,132 @@
+# Fogona NetHunter core profile review
+
+- Device baseline config symbols: 5802
+- Candidate config symbols: 5989
+- Effective config changes: 104
+- Existing enabled options disabled: 0
+
+## Existing-feature regression check
+- PASS: no previously enabled baseline option was disabled.
+
+## Configuration changes
+- `CONFIG_ATH9K_BTCOEX_SUPPORT`: n -> y
+- `CONFIG_ATH9K_COMMON`: n -> m
+- `CONFIG_ATH9K_HTC`: n -> m
+- `CONFIG_ATH9K_HW`: n -> m
+- `CONFIG_ATH_COMMON`: n -> m
+- `CONFIG_BRIDGE_NETFILTER`: n -> m
+- `CONFIG_BT_BNEP`: n -> m
+- `CONFIG_BT_HCIBTUSB`: n -> m
+- `CONFIG_BT_HCIBTUSB_BCM`: n -> y
+- `CONFIG_BT_HCIBTUSB_RTL`: n -> y
+- `CONFIG_BT_HCIVHCI`: n -> m
+- `CONFIG_BT_INTEL`: n -> m
+- `CONFIG_BT_RTL`: n -> m
+- `CONFIG_CAN_8DEV_USB`: n -> m
+- `CONFIG_CAN_GS_USB`: n -> m
+- `CONFIG_CAN_ISOTP`: n -> m
+- `CONFIG_CAN_KVASER_USB`: n -> m
+- `CONFIG_CAN_PEAK_USB`: n -> m
+- `CONFIG_CAN_SLCAN`: n -> m
+- `CONFIG_CAN_UCAN`: n -> m
+- `CONFIG_CAN_VCAN`: n -> m
+- `CONFIG_CARL9170`: n -> m
+- `CONFIG_CARL9170_LEDS`: n -> y
+- `CONFIG_CARL9170_WPC`: n -> y
+- `CONFIG_CFG80211`: n -> m
+- `CONFIG_CFG80211_CRDA_SUPPORT`: n -> y
+- `CONFIG_CFG80211_DEFAULT_PS`: n -> y
+- `CONFIG_CFG80211_REQUIRE_SIGNED_REGDB`: n -> y
+- `CONFIG_CFG80211_USE_KERNEL_REGDB_KEYS`: n -> y
+- `CONFIG_CFG80211_WEXT`: n -> y
+- `CONFIG_CRC_ITU_T`: n -> m
+- `CONFIG_EEPROM_93CX6`: n -> m
+- `CONFIG_IP_SET`: n -> m
+- `CONFIG_IP_SET_BITMAP_IP`: n -> m
+- `CONFIG_IP_SET_BITMAP_IPMAC`: n -> m
+- `CONFIG_IP_SET_BITMAP_PORT`: n -> m
+- `CONFIG_IP_SET_HASH_IP`: n -> m
+- `CONFIG_IP_SET_HASH_IPPORT`: n -> m
+- `CONFIG_IP_SET_HASH_NET`: n -> m
+- `CONFIG_IP_SET_HASH_NETPORT`: n -> m
+- `CONFIG_IP_SET_MAX`: n -> 256
+- `CONFIG_MAC80211`: n -> m
+- `CONFIG_MAC80211_HAS_RC`: n -> y
+- `CONFIG_MAC80211_LEDS`: n -> y
+- `CONFIG_MAC80211_MESH`: n -> y
+- `CONFIG_MAC80211_RC_DEFAULT`: n -> "minstrel_ht"
+- `CONFIG_MAC80211_RC_DEFAULT_MINSTREL`: n -> y
+- `CONFIG_MAC80211_RC_MINSTREL`: n -> y
+- `CONFIG_MT7601U`: n -> m
+- `CONFIG_MT76_CORE`: n -> m
+- `CONFIG_MT76_LEDS`: n -> y
+- `CONFIG_MT76_USB`: n -> m
+- `CONFIG_NETFILTER_NETLINK_OSF`: n -> m
+- `CONFIG_NETFILTER_XT_MATCH_ADDRTYPE`: n -> m
+- `CONFIG_NETFILTER_XT_MATCH_CONNBYTES`: n -> m
+- `CONFIG_NETFILTER_XT_MATCH_CPU`: n -> m
+- `CONFIG_NETFILTER_XT_MATCH_OSF`: n -> m
+- `CONFIG_NETFILTER_XT_MATCH_RECENT`: n -> m
+- `CONFIG_PID_NS`: n -> y
+- `CONFIG_RT2500USB`: n -> m
+- `CONFIG_RT2800USB`: n -> m
+- `CONFIG_RT2800USB_RT33XX`: n -> y
+- `CONFIG_RT2800USB_RT35XX`: n -> y
+- `CONFIG_RT2800_LIB`: n -> m
+- `CONFIG_RT2X00`: n -> m
+- `CONFIG_RT2X00_LIB`: n -> m
+- `CONFIG_RT2X00_LIB_CRYPTO`: n -> y
+- `CONFIG_RT2X00_LIB_FIRMWARE`: n -> y
+- `CONFIG_RT2X00_LIB_LEDS`: n -> y
+- `CONFIG_RT2X00_LIB_USB`: n -> m
+- `CONFIG_RT73USB`: n -> m
+- `CONFIG_RTL8187`: n -> m
+- `CONFIG_RTL8187_LEDS`: n -> y
+- `CONFIG_RTL8192CU`: n -> m
+- `CONFIG_RTL8192C_COMMON`: n -> m
+- `CONFIG_RTL8XXXU`: n -> m
+- `CONFIG_RTLWIFI`: n -> m
+- `CONFIG_RTLWIFI_DEBUG`: n -> y
+- `CONFIG_RTLWIFI_USB`: n -> m
+- `CONFIG_RTL_CARDS`: n -> m
+- `CONFIG_USB_CONFIGFS_RNDIS`: n -> y
+- `CONFIG_USB_F_RNDIS`: n -> y
+- `CONFIG_USB_MON`: n -> m
+- `CONFIG_USB_NET_CDC_MBIM`: n -> m
+- `CONFIG_USB_NET_QMI_WWAN`: n -> m
+- `CONFIG_USB_NET_RNDIS_HOST`: n -> m
+- `CONFIG_USB_SERIAL`: n -> m
+- `CONFIG_USB_SERIAL_CH341`: n -> m
+- `CONFIG_USB_SERIAL_CP210X`: n -> m
+- `CONFIG_USB_SERIAL_FTDI_SIO`: n -> m
+- `CONFIG_USB_SERIAL_GENERIC`: n -> y
+- `CONFIG_USB_SERIAL_OPTION`: n -> m
+- `CONFIG_USB_SERIAL_PL2303`: n -> m
+- `CONFIG_USB_SERIAL_QUALCOMM`: n -> m
+- `CONFIG_USB_SERIAL_WWAN`: n -> m
+- `CONFIG_USB_WDM`: n -> m
+- `CONFIG_USB_ZD1201`: n -> m
+- `CONFIG_USER_NS`: n -> y
+- `CONFIG_WLAN_VENDOR_ATH`: n -> y
+- `CONFIG_WLAN_VENDOR_MEDIATEK`: n -> y
+- `CONFIG_WLAN_VENDOR_RALINK`: n -> y
+- `CONFIG_WLAN_VENDOR_REALTEK`: n -> y
+- `CONFIG_WLAN_VENDOR_ZYDAS`: n -> y
+- `CONFIG_ZD1211RW`: n -> m
+
+## Scope and caveats
+- This is a configuration candidate, not a compiled kernel or installable module set.
+- USB HID, ECM, NCM and mass-storage gadget functions were already enabled in the stock baseline; RNDIS is added.
+- External WLAN drivers are selected as modules. Runtime monitor/injection depends on the specific USB adapter, firmware and driver; not guaranteed for every chipset.
+- `cfg80211` and `mac80211` are newly selected as modules. Existing vendor `cfg80211.ko` must be reconciled with the new module package before installation.
+- Kernel support alone does not configure Android USB gadget userspace; a later service/configfs integration step is required.
+- No boot image or device partition has been modified.
+
+## Build gates before compilation
+- Toolchain: the candidate config was generated with Termux Clang 21.1.8 for Kconfig testing only. The Motorola source expects Clang r450784e / 14.0.7 for the target build.
+- Symbol trimming: `CONFIG_TRIM_UNUSED_KSYMS=y`; the inherited `CONFIG_UNUSED_KSYMS_WHITELIST` points to a missing path from Motorola's original build host. A correct local whitelist must be reconstructed from the target GKI symbol lists before compilation.
+- Module protection: `CONFIG_MODULE_SIG_PROTECT=y`, `CONFIG_MODULE_SIG_FORCE` is not set. Module load eligibility still needs validation against protected-symbol rules.
+- Vendor Wi-Fi: the phone currently has `cfg80211.ko` and Qualcomm `qca_cld3_wlan.ko`. The candidate adds in-tree `cfg80211.ko` and `mac80211.ko`; the resulting module set must be ABI-checked and packaged without duplicate/conflicting copies.
+- Firmware: no matching external-adapter firmware was found in the checked `/vendor/firmware` and `/system/vendor/firmware` locations. Firmware inventory and packaging are still required.
+- Userspace: `iw` and `airmon-ng` were not found in the root command PATH. Android USB gadget configfs integration is also a userspace task, not enabled automatically by the kernel option alone.
+- The original broad fragment remains preserved as historical input. This reviewed core fragment supersedes it for the Fogona profile; optional SDR/NFS features are deliberately excluded pending separate dependency review.

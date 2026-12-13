@@ -1,0 +1,113 @@
+Using /data/data/com.termux/files/home/fogona-aosp-gki/out/nethunter-core-profile/.config as base
+Merging /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment
+Value of CONFIG_USB_CONFIGFS_RNDIS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_USB_CONFIGFS_RNDIS is not set
+New value: CONFIG_USB_CONFIGFS_RNDIS=y
+
+Value of CONFIG_USB_MON is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_USB_MON is not set
+New value: CONFIG_USB_MON=m
+
+Value of CONFIG_USB_WDM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_USB_WDM is not set
+New value: CONFIG_USB_WDM=m
+
+Value of CONFIG_USB_SERIAL is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_USB_SERIAL is not set
+New value: CONFIG_USB_SERIAL=m
+
+Value of CONFIG_USB_NET_RNDIS_HOST is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_USB_NET_RNDIS_HOST is not set
+New value: CONFIG_USB_NET_RNDIS_HOST=m
+
+Value of CONFIG_USB_NET_QMI_WWAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_USB_NET_QMI_WWAN is not set
+New value: CONFIG_USB_NET_QMI_WWAN=m
+
+Value of CONFIG_USB_NET_CDC_MBIM is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_USB_NET_CDC_MBIM is not set
+New value: CONFIG_USB_NET_CDC_MBIM=m
+
+Value of CONFIG_BT_HCIBTUSB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_BT_HCIBTUSB is not set
+New value: CONFIG_BT_HCIBTUSB=m
+
+Value of CONFIG_BT_HCIVHCI is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_BT_HCIVHCI is not set
+New value: CONFIG_BT_HCIVHCI=m
+
+Value of CONFIG_BT_BNEP is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_BT_BNEP is not set
+New value: CONFIG_BT_BNEP=m
+
+Value of CONFIG_USER_NS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_USER_NS is not set
+New value: CONFIG_USER_NS=y
+
+Value of CONFIG_PID_NS is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_PID_NS is not set
+New value: CONFIG_PID_NS=y
+
+Value of CONFIG_IP_SET is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_IP_SET is not set
+New value: CONFIG_IP_SET=m
+
+Value of CONFIG_NETFILTER_XT_MATCH_RECENT is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_RECENT is not set
+New value: CONFIG_NETFILTER_XT_MATCH_RECENT=m
+
+Value of CONFIG_NETFILTER_XT_MATCH_ADDRTYPE is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_ADDRTYPE is not set
+New value: CONFIG_NETFILTER_XT_MATCH_ADDRTYPE=m
+
+Value of CONFIG_NETFILTER_XT_MATCH_CONNBYTES is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_CONNBYTES is not set
+New value: CONFIG_NETFILTER_XT_MATCH_CONNBYTES=m
+
+Value of CONFIG_NETFILTER_XT_MATCH_CPU is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_CPU is not set
+New value: CONFIG_NETFILTER_XT_MATCH_CPU=m
+
+Value of CONFIG_NETFILTER_XT_MATCH_OSF is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_NETFILTER_XT_MATCH_OSF is not set
+New value: CONFIG_NETFILTER_XT_MATCH_OSF=m
+
+Value of CONFIG_BRIDGE_NETFILTER is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_BRIDGE_NETFILTER is not set
+New value: CONFIG_BRIDGE_NETFILTER=m
+
+Value of CONFIG_CAN_VCAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_CAN_VCAN is not set
+New value: CONFIG_CAN_VCAN=m
+
+Value of CONFIG_CAN_SLCAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_CAN_SLCAN is not set
+New value: CONFIG_CAN_SLCAN=m
+
+Value of CONFIG_CAN_ISOTP is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_CAN_ISOTP is not set
+New value: CONFIG_CAN_ISOTP=m
+
+Value of CONFIG_CAN_GS_USB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_CAN_GS_USB is not set
+New value: CONFIG_CAN_GS_USB=m
+
+Value of CONFIG_CAN_PEAK_USB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_CAN_PEAK_USB is not set
+New value: CONFIG_CAN_PEAK_USB=m
+
+Value of CONFIG_CAN_KVASER_USB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_CAN_KVASER_USB is not set
+New value: CONFIG_CAN_KVASER_USB=m
+
+Value of CONFIG_CAN_8DEV_USB is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_CAN_8DEV_USB is not set
+New value: CONFIG_CAN_8DEV_USB=m
+
+Value of CONFIG_CAN_UCAN is redefined by fragment /data/data/com.termux/files/home/fogona-aosp-gki/manifests/nethunter-fogona-core.fragment:
+Previous value: # CONFIG_CAN_UCAN is not set
+New value: CONFIG_CAN_UCAN=m
+
+#
+# merged configuration written to /data/data/com.termux/files/home/fogona-aosp-gki/out/nethunter-core-profile/.config (needs make)
+#

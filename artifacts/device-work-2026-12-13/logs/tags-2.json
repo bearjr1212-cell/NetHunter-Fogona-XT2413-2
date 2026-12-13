@@ -1,0 +1,1002 @@
+[
+  {
+    "name": "android-6.0.1_r0.97",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.97",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.97",
+    "commit": {
+      "sha": "0e4eb55025e77a7984c7eca5473d4d76297d3feb",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/0e4eb55025e77a7984c7eca5473d4d76297d3feb"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuOTc="
+  },
+  {
+    "name": "android-6.0.1_r0.94",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.94",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.94",
+    "commit": {
+      "sha": "1fc765b172d54a2776c1eaaf86e28b4f8a9f451d",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1fc765b172d54a2776c1eaaf86e28b4f8a9f451d"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuOTQ="
+  },
+  {
+    "name": "android-6.0.1_r0.93",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.93",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.93",
+    "commit": {
+      "sha": "88882d220cf5b3d5a9a3d99fc98701f6b61f925f",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/88882d220cf5b3d5a9a3d99fc98701f6b61f925f"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuOTM="
+  },
+  {
+    "name": "android-6.0.1_r0.92",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.92",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.92",
+    "commit": {
+      "sha": "094303210a20c0fe6f00853ca313857312471668",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/094303210a20c0fe6f00853ca313857312471668"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuOTI="
+  },
+  {
+    "name": "android-6.0.1_r0.91",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.91",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.91",
+    "commit": {
+      "sha": "f2152040cb3c13fa846914df1ad44a8a7fd2e935",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/f2152040cb3c13fa846914df1ad44a8a7fd2e935"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuOTE="
+  },
+  {
+    "name": "android-6.0.1_r0.90",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.90",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.90",
+    "commit": {
+      "sha": "a5cec129e10812210c0cce3de93951cb577c6c51",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/a5cec129e10812210c0cce3de93951cb577c6c51"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuOTA="
+  },
+  {
+    "name": "android-6.0.1_r0.89",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.89",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.89",
+    "commit": {
+      "sha": "8a5d2914c3649e2a83be48957724fd181d00dc1e",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/8a5d2914c3649e2a83be48957724fd181d00dc1e"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuODk="
+  },
+  {
+    "name": "android-6.0.1_r0.88",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.88",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.88",
+    "commit": {
+      "sha": "c6f950157c1b8a55939301b4dc81c2c55a6c03ec",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/c6f950157c1b8a55939301b4dc81c2c55a6c03ec"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuODg="
+  },
+  {
+    "name": "android-6.0.1_r0.87",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.87",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.87",
+    "commit": {
+      "sha": "c28506a3622983e3f750a9dcc856904a82717b8a",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/c28506a3622983e3f750a9dcc856904a82717b8a"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuODc="
+  },
+  {
+    "name": "android-6.0.1_r0.85",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.85",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.85",
+    "commit": {
+      "sha": "eb6cc9d4af6791d4d34075e3fa08f0c858087a8c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/eb6cc9d4af6791d4d34075e3fa08f0c858087a8c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuODU="
+  },
+  {
+    "name": "android-6.0.1_r0.84",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.84",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.84",
+    "commit": {
+      "sha": "6a99a02ceb043ec80266046620273e2cbaf3aa95",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/6a99a02ceb043ec80266046620273e2cbaf3aa95"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuODQ="
+  },
+  {
+    "name": "android-6.0.1_r0.81",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.81",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.81",
+    "commit": {
+      "sha": "09a22c66ac761c2b33b46080a731bea47fd477fa",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/09a22c66ac761c2b33b46080a731bea47fd477fa"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuODE="
+  },
+  {
+    "name": "android-6.0.1_r0.80",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.80",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.80",
+    "commit": {
+      "sha": "8292fe595c99ccbcb5e73debdba21d5f1ad91ef6",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/8292fe595c99ccbcb5e73debdba21d5f1ad91ef6"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuODA="
+  },
+  {
+    "name": "android-6.0.1_r0.76",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.76",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.76",
+    "commit": {
+      "sha": "c03cbb2219e2da30404db3c599647c7687d7c7e9",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/c03cbb2219e2da30404db3c599647c7687d7c7e9"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNzY="
+  },
+  {
+    "name": "android-6.0.1_r0.74",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.74",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.74",
+    "commit": {
+      "sha": "34f16ee2e7621ae6af1f5be4b0c036724ae993f8",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/34f16ee2e7621ae6af1f5be4b0c036724ae993f8"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNzQ="
+  },
+  {
+    "name": "android-6.0.1_r0.73",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.73",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.73",
+    "commit": {
+      "sha": "d22e409d672101e837d95c944161f072f894e682",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/d22e409d672101e837d95c944161f072f894e682"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNzM="
+  },
+  {
+    "name": "android-6.0.1_r0.70",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.70",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.70",
+    "commit": {
+      "sha": "2ab75015a246fc29d55b44cf06b7a4b1c9cd6ec6",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/2ab75015a246fc29d55b44cf06b7a4b1c9cd6ec6"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNzA="
+  },
+  {
+    "name": "android-6.0.1_r0.63",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.63",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.63",
+    "commit": {
+      "sha": "a12dd8b7384ba7bb4b65121f313fc18a9ffa53f6",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/a12dd8b7384ba7bb4b65121f313fc18a9ffa53f6"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNjM="
+  },
+  {
+    "name": "android-6.0.1_r0.62",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.62",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.62",
+    "commit": {
+      "sha": "8eaa82aa55b3b6d67caabdb3622112d6ac6703e8",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/8eaa82aa55b3b6d67caabdb3622112d6ac6703e8"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNjI="
+  },
+  {
+    "name": "android-6.0.1_r0.61",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.61",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.61",
+    "commit": {
+      "sha": "ecd0dc21c587f3a448861977a84c941949b6382c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/ecd0dc21c587f3a448861977a84c941949b6382c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNjE="
+  },
+  {
+    "name": "android-6.0.1_r0.60",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.60",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.60",
+    "commit": {
+      "sha": "1683ab87bd6b54dee21a4c55cd3067f3513ac8cd",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/1683ab87bd6b54dee21a4c55cd3067f3513ac8cd"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNjA="
+  },
+  {
+    "name": "android-6.0.1_r0.59",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.59",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.59",
+    "commit": {
+      "sha": "28cf82cf2e644851225ddb9ec15dde1fada1a634",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/28cf82cf2e644851225ddb9ec15dde1fada1a634"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNTk="
+  },
+  {
+    "name": "android-6.0.1_r0.55",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.55",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.55",
+    "commit": {
+      "sha": "0af8521220230cff10019dea57be21eadd5491ff",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/0af8521220230cff10019dea57be21eadd5491ff"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNTU="
+  },
+  {
+    "name": "android-6.0.1_r0.54",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.54",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.54",
+    "commit": {
+      "sha": "953928838bb97d7ae4e15f38dbf14d8459bbbecd",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/953928838bb97d7ae4e15f38dbf14d8459bbbecd"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNTQ="
+  },
+  {
+    "name": "android-6.0.1_r0.51",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.51",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.51",
+    "commit": {
+      "sha": "2ab75015a246fc29d55b44cf06b7a4b1c9cd6ec6",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/2ab75015a246fc29d55b44cf06b7a4b1c9cd6ec6"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNTE="
+  },
+  {
+    "name": "android-6.0.1_r0.41",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.41",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.41",
+    "commit": {
+      "sha": "673810b5b743d561ee04c7cd82f9eac33187008c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/673810b5b743d561ee04c7cd82f9eac33187008c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNDE="
+  },
+  {
+    "name": "android-6.0.1_r0.40",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.40",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.40",
+    "commit": {
+      "sha": "8c0675fc267fb52822fb3e59e777b275804cc118",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/8c0675fc267fb52822fb3e59e777b275804cc118"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNDA="
+  },
+  {
+    "name": "android-6.0.1_r0.38",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.38",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.38",
+    "commit": {
+      "sha": "3b5cc289d21c206d67b0bb78bedfaa4e92ae7ea7",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/3b5cc289d21c206d67b0bb78bedfaa4e92ae7ea7"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMzg="
+  },
+  {
+    "name": "android-6.0.1_r0.37",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.37",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.37",
+    "commit": {
+      "sha": "3e127ab4bad318b412e2fc9fc43e77386effac25",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/3e127ab4bad318b412e2fc9fc43e77386effac25"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMzc="
+  },
+  {
+    "name": "android-6.0.1_r0.35",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.35",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.35",
+    "commit": {
+      "sha": "ae8e7adfc76546ce6f79f56a56fc133b5e0de043",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/ae8e7adfc76546ce6f79f56a56fc133b5e0de043"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMzU="
+  },
+  {
+    "name": "android-6.0.1_r0.34",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.34",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.34",
+    "commit": {
+      "sha": "953928838bb97d7ae4e15f38dbf14d8459bbbecd",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/953928838bb97d7ae4e15f38dbf14d8459bbbecd"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMzQ="
+  },
+  {
+    "name": "android-6.0.1_r0.31",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.31",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.31",
+    "commit": {
+      "sha": "2ab75015a246fc29d55b44cf06b7a4b1c9cd6ec6",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/2ab75015a246fc29d55b44cf06b7a4b1c9cd6ec6"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMzE="
+  },
+  {
+    "name": "android-6.0.1_r0.29",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.29",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.29",
+    "commit": {
+      "sha": "2d62d5ff3c5d0c07c85f4230bab3e1fa1b53a066",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/2d62d5ff3c5d0c07c85f4230bab3e1fa1b53a066"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMjk="
+  },
+  {
+    "name": "android-6.0.1_r0.28",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.28",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.28",
+    "commit": {
+      "sha": "3a7f5a4e9c0f5fd4f8ee7bc3f3a204bba9dab60a",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/3a7f5a4e9c0f5fd4f8ee7bc3f3a204bba9dab60a"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMjg="
+  },
+  {
+    "name": "android-6.0.1_r0.27",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.27",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.27",
+    "commit": {
+      "sha": "0c4d5383197f3e734726926d68dbb2718ddf5ab4",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/0c4d5383197f3e734726926d68dbb2718ddf5ab4"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMjc="
+  },
+  {
+    "name": "android-6.0.1_r0.25",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.25",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.25",
+    "commit": {
+      "sha": "9a3e9ef83e49cd98554ac830281dc566e0281cb7",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/9a3e9ef83e49cd98554ac830281dc566e0281cb7"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMjU="
+  },
+  {
+    "name": "android-6.0.1_r0.24",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.24",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.24",
+    "commit": {
+      "sha": "baedb01454deb32b3d7e0e96cdd895ae166bca42",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/baedb01454deb32b3d7e0e96cdd895ae166bca42"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMjQ="
+  },
+  {
+    "name": "android-6.0.1_r0.21",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.21",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.21",
+    "commit": {
+      "sha": "094b859def52db81d6bd075bb3ded0c479df8885",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/094b859def52db81d6bd075bb3ded0c479df8885"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMjE="
+  },
+  {
+    "name": "android-6.0.1_r0.18",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.18",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.18",
+    "commit": {
+      "sha": "da330d04139307d540e4de26e9f68800fa732652",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/da330d04139307d540e4de26e9f68800fa732652"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMTg="
+  },
+  {
+    "name": "android-6.0.1_r0.17",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.17",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.17",
+    "commit": {
+      "sha": "f97f123014805b482031b8daf40d2d4973c48a99",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/f97f123014805b482031b8daf40d2d4973c48a99"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMTc="
+  },
+  {
+    "name": "android-6.0.1_r0.15",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.15",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.15",
+    "commit": {
+      "sha": "557ba38da5e115f0f94bd65a66a8577a20e4f67c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/557ba38da5e115f0f94bd65a66a8577a20e4f67c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMTU="
+  },
+  {
+    "name": "android-6.0.1_r0.14",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.14",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.14",
+    "commit": {
+      "sha": "7717f769b2d0bf26db19598d8826a01b82ab6540",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/7717f769b2d0bf26db19598d8826a01b82ab6540"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMTQ="
+  },
+  {
+    "name": "android-6.0.1_r0.11",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.11",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.11",
+    "commit": {
+      "sha": "8ba26315f96649ecd4f1a716e922d20da885f413",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/8ba26315f96649ecd4f1a716e922d20da885f413"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMTE="
+  },
+  {
+    "name": "android-6.0.1_r0.9",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.9",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.9",
+    "commit": {
+      "sha": "2e34ea8b83141a6202cfc48b3a789ac39a2e56de",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/2e34ea8b83141a6202cfc48b3a789ac39a2e56de"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuOQ=="
+  },
+  {
+    "name": "android-6.0.1_r0.7",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.7",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.7",
+    "commit": {
+      "sha": "f97f123014805b482031b8daf40d2d4973c48a99",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/f97f123014805b482031b8daf40d2d4973c48a99"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNw=="
+  },
+  {
+    "name": "android-6.0.1_r0.5",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.5",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.5",
+    "commit": {
+      "sha": "557ba38da5e115f0f94bd65a66a8577a20e4f67c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/557ba38da5e115f0f94bd65a66a8577a20e4f67c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNQ=="
+  },
+  {
+    "name": "android-6.0.1_r0.4",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.4",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.4",
+    "commit": {
+      "sha": "7717f769b2d0bf26db19598d8826a01b82ab6540",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/7717f769b2d0bf26db19598d8826a01b82ab6540"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuNA=="
+  },
+  {
+    "name": "android-6.0.1_r0.1",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.1_r0.1",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.1_r0.1",
+    "commit": {
+      "sha": "8ba26315f96649ecd4f1a716e922d20da885f413",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/8ba26315f96649ecd4f1a716e922d20da885f413"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjFfcjAuMQ=="
+  },
+  {
+    "name": "android-6.0.0_r0.13",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.0_r0.13",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.0_r0.13",
+    "commit": {
+      "sha": "9741316071274429fb7f181aaa543fcef6f0cc8a",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/9741316071274429fb7f181aaa543fcef6f0cc8a"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjBfcjAuMTM="
+  },
+  {
+    "name": "android-6.0.0_r0.12",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.0_r0.12",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.0_r0.12",
+    "commit": {
+      "sha": "0acc96d867f93c50144ab8ae1b3eacccbca48212",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/0acc96d867f93c50144ab8ae1b3eacccbca48212"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjBfcjAuMTI="
+  },
+  {
+    "name": "android-6.0.0_r0.10",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.0_r0.10",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.0_r0.10",
+    "commit": {
+      "sha": "cf36678e608f955a93d61bca012ddd39d6d83511",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/cf36678e608f955a93d61bca012ddd39d6d83511"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjBfcjAuMTA="
+  },
+  {
+    "name": "android-6.0.0_r0.9",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.0_r0.9",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.0_r0.9",
+    "commit": {
+      "sha": "e5869a9f951314a036eac4f651cba915b255a07c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/e5869a9f951314a036eac4f651cba915b255a07c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjBfcjAuOQ=="
+  },
+  {
+    "name": "android-6.0.0_r0.8",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.0_r0.8",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.0_r0.8",
+    "commit": {
+      "sha": "ea58e700dc91389d9822cf53c5392a553a6f0cb7",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/ea58e700dc91389d9822cf53c5392a553a6f0cb7"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjBfcjAuOA=="
+  },
+  {
+    "name": "android-6.0.0_r0.7",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.0_r0.7",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.0_r0.7",
+    "commit": {
+      "sha": "60cf3141865a8e196efeaf3cd5c9e1b6c98ac219",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/60cf3141865a8e196efeaf3cd5c9e1b6c98ac219"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjBfcjAuNw=="
+  },
+  {
+    "name": "android-6.0.0_r0.5",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.0_r0.5",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.0_r0.5",
+    "commit": {
+      "sha": "e42477a8ea94e0c48d5e6987098d1f09e4ce854d",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/e42477a8ea94e0c48d5e6987098d1f09e4ce854d"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjBfcjAuNQ=="
+  },
+  {
+    "name": "android-6.0.0_r0.4",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.0_r0.4",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.0_r0.4",
+    "commit": {
+      "sha": "2aa165e5dfd29920b2b7a1b0f70b272858bce22e",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/2aa165e5dfd29920b2b7a1b0f70b272858bce22e"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjBfcjAuNA=="
+  },
+  {
+    "name": "android-6.0.0_r0.1",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-6.0.0_r0.1",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-6.0.0_r0.1",
+    "commit": {
+      "sha": "a5a413318ef546421b164ab4d126076f34250de3",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/a5a413318ef546421b164ab4d126076f34250de3"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNi4wLjBfcjAuMQ=="
+  },
+  {
+    "name": "android-5.1.1_r0.25",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.25",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.25",
+    "commit": {
+      "sha": "cb30e61a6d163e89a0fd44feb301028187052578",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/cb30e61a6d163e89a0fd44feb301028187052578"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuMjU="
+  },
+  {
+    "name": "android-5.1.1_r0.22",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.22",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.22",
+    "commit": {
+      "sha": "fe3bd6122588e0f99e1cb7034cfc89fa0faec754",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/fe3bd6122588e0f99e1cb7034cfc89fa0faec754"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuMjI="
+  },
+  {
+    "name": "android-5.1.1_r0.21",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.21",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.21",
+    "commit": {
+      "sha": "c16a3c626a7e04b099f341e4df3f2a0f1c869b9c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/c16a3c626a7e04b099f341e4df3f2a0f1c869b9c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuMjE="
+  },
+  {
+    "name": "android-5.1.1_r0.20",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.20",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.20",
+    "commit": {
+      "sha": "0315133ea8bc6f8126d1f86fd727d6964007351b",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/0315133ea8bc6f8126d1f86fd727d6964007351b"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuMjA="
+  },
+  {
+    "name": "android-5.1.1_r0.17",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.17",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.17",
+    "commit": {
+      "sha": "32e5fbc4e7642be6882beb120f33bd1058549b87",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/32e5fbc4e7642be6882beb120f33bd1058549b87"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuMTc="
+  },
+  {
+    "name": "android-5.1.1_r0.15",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.15",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.15",
+    "commit": {
+      "sha": "4cd731639dfb70782307f4827e4306ef1dc8e427",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/4cd731639dfb70782307f4827e4306ef1dc8e427"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuMTU="
+  },
+  {
+    "name": "android-5.1.1_r0.14",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.14",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.14",
+    "commit": {
+      "sha": "dffc2588a0d7504e4aef4fc8ce30f076bca8f1f8",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/dffc2588a0d7504e4aef4fc8ce30f076bca8f1f8"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuMTQ="
+  },
+  {
+    "name": "android-5.1.1_r0.13",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.13",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.13",
+    "commit": {
+      "sha": "fe3bd6122588e0f99e1cb7034cfc89fa0faec754",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/fe3bd6122588e0f99e1cb7034cfc89fa0faec754"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuMTM="
+  },
+  {
+    "name": "android-5.1.1_r0.12",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.12",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.12",
+    "commit": {
+      "sha": "8cf595b5136e958fb63c966fc7e71477b531a8af",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/8cf595b5136e958fb63c966fc7e71477b531a8af"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuMTI="
+  },
+  {
+    "name": "android-5.1.1_r0.11",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.11",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.11",
+    "commit": {
+      "sha": "02ff1ec4c800b043939409fa9233db35d7a068cd",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/02ff1ec4c800b043939409fa9233db35d7a068cd"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuMTE="
+  },
+  {
+    "name": "android-5.1.1_r0.10",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.10",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.10",
+    "commit": {
+      "sha": "0baf67b70346a2a1da67ec75cdfab8c92add2186",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/0baf67b70346a2a1da67ec75cdfab8c92add2186"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuMTA="
+  },
+  {
+    "name": "android-5.1.1_r0.9",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.9",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.9",
+    "commit": {
+      "sha": "99f5b2bda28d5e91dc10a1c17043ae0074fae81f",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/99f5b2bda28d5e91dc10a1c17043ae0074fae81f"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuOQ=="
+  },
+  {
+    "name": "android-5.1.1_r0.7",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.7",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.7",
+    "commit": {
+      "sha": "8887dbc8268265461fa55dd03b118c865f9364e9",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/8887dbc8268265461fa55dd03b118c865f9364e9"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuNw=="
+  },
+  {
+    "name": "android-5.1.1_r0.6",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.1_r0.6",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.1_r0.6",
+    "commit": {
+      "sha": "bebb36bd1e8b38e9be8c9d59e30fdfd230b16075",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/bebb36bd1e8b38e9be8c9d59e30fdfd230b16075"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjFfcjAuNg=="
+  },
+  {
+    "name": "android-5.1.0_r0.10",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.0_r0.10",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.0_r0.10",
+    "commit": {
+      "sha": "75977811169d779c039da38e63a1cac4e0cd1693",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/75977811169d779c039da38e63a1cac4e0cd1693"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjBfcjAuMTA="
+  },
+  {
+    "name": "android-5.1.0_r0.9",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.0_r0.9",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.0_r0.9",
+    "commit": {
+      "sha": "f75bb4f845e25ee682ef05b139e0d9c5a9d23c16",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/f75bb4f845e25ee682ef05b139e0d9c5a9d23c16"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjBfcjAuOQ=="
+  },
+  {
+    "name": "android-5.1.0_r0.7",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.0_r0.7",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.0_r0.7",
+    "commit": {
+      "sha": "eec2459384835d85318caddbd8245876afc1933b",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/eec2459384835d85318caddbd8245876afc1933b"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjBfcjAuNw=="
+  },
+  {
+    "name": "android-5.1.0_r0.6",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.1.0_r0.6",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.1.0_r0.6",
+    "commit": {
+      "sha": "8a80a0e074a9426995494a5fd7c60daafe5cbf91",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/8a80a0e074a9426995494a5fd7c60daafe5cbf91"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4xLjBfcjAuNg=="
+  },
+  {
+    "name": "android-5.0.2_r0.2",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.0.2_r0.2",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.0.2_r0.2",
+    "commit": {
+      "sha": "154bef423c71bb39da67e5512ff96cd71cb0dd57",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/154bef423c71bb39da67e5512ff96cd71cb0dd57"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4wLjJfcjAuMg=="
+  },
+  {
+    "name": "android-5.0.1_r0.6",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.0.1_r0.6",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.0.1_r0.6",
+    "commit": {
+      "sha": "88fbc66717d700d44a0ed5d76a5d2666e80fdd3c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/88fbc66717d700d44a0ed5d76a5d2666e80fdd3c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4wLjFfcjAuNg=="
+  },
+  {
+    "name": "android-5.0.1_r0.5",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.0.1_r0.5",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.0.1_r0.5",
+    "commit": {
+      "sha": "72dfced5523fb843f835a8db02d15fd9f15a5fb1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/72dfced5523fb843f835a8db02d15fd9f15a5fb1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4wLjFfcjAuNQ=="
+  },
+  {
+    "name": "android-5.0.1_r0.4",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.0.1_r0.4",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.0.1_r0.4",
+    "commit": {
+      "sha": "16e203df760f2cc385370ea681aedc2e4bb28c0c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/16e203df760f2cc385370ea681aedc2e4bb28c0c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4wLjFfcjAuNA=="
+  },
+  {
+    "name": "android-5.0.1_r0.1",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.0.1_r0.1",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.0.1_r0.1",
+    "commit": {
+      "sha": "154bef423c71bb39da67e5512ff96cd71cb0dd57",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/154bef423c71bb39da67e5512ff96cd71cb0dd57"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4wLjFfcjAuMQ=="
+  },
+  {
+    "name": "android-5.0.0_r0.15",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.0.0_r0.15",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.0.0_r0.15",
+    "commit": {
+      "sha": "72dfced5523fb843f835a8db02d15fd9f15a5fb1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/72dfced5523fb843f835a8db02d15fd9f15a5fb1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4wLjBfcjAuMTU="
+  },
+  {
+    "name": "android-5.0.0_r0.14",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.0.0_r0.14",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.0.0_r0.14",
+    "commit": {
+      "sha": "72dfced5523fb843f835a8db02d15fd9f15a5fb1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/72dfced5523fb843f835a8db02d15fd9f15a5fb1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4wLjBfcjAuMTQ="
+  },
+  {
+    "name": "android-5.0.0_r0.13",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.0.0_r0.13",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.0.0_r0.13",
+    "commit": {
+      "sha": "14c2bda494e47003739a36c16217bd34a3d9ef78",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/14c2bda494e47003739a36c16217bd34a3d9ef78"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4wLjBfcjAuMTM="
+  },
+  {
+    "name": "android-5.0.0_r0.12",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.0.0_r0.12",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.0.0_r0.12",
+    "commit": {
+      "sha": "18285c37db1d005ccc1a2f7be16730b0fa94cfec",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/18285c37db1d005ccc1a2f7be16730b0fa94cfec"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4wLjBfcjAuMTI="
+  },
+  {
+    "name": "android-5.0.0_r0.11",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.0.0_r0.11",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.0.0_r0.11",
+    "commit": {
+      "sha": "60eefcd09b42bec540a6af1c4900f957e4e23eb1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/60eefcd09b42bec540a6af1c4900f957e4e23eb1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4wLjBfcjAuMTE="
+  },
+  {
+    "name": "android-5.0.0_r0.7",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.0.0_r0.7",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.0.0_r0.7",
+    "commit": {
+      "sha": "fa842060088619d2de9986c5c5d588d0f40534e3",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/fa842060088619d2de9986c5c5d588d0f40534e3"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4wLjBfcjAuNw=="
+  },
+  {
+    "name": "android-5.0.0_r0.5",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-5.0.0_r0.5",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-5.0.0_r0.5",
+    "commit": {
+      "sha": "88fbc66717d700d44a0ed5d76a5d2666e80fdd3c",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/88fbc66717d700d44a0ed5d76a5d2666e80fdd3c"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNS4wLjBfcjAuNQ=="
+  },
+  {
+    "name": "android-4.4w_r10",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-4.4w_r10",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-4.4w_r10",
+    "commit": {
+      "sha": "04a77e80d63a6b792970c8567447f70d76ac7be4",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/04a77e80d63a6b792970c8567447f70d76ac7be4"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNC40d19yMTA="
+  },
+  {
+    "name": "android-4.4w_r9",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-4.4w_r9",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-4.4w_r9",
+    "commit": {
+      "sha": "9ddeb3b2491c4a28a623fe2e6878d40aeb955e6b",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/9ddeb3b2491c4a28a623fe2e6878d40aeb955e6b"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNC40d19yOQ=="
+  },
+  {
+    "name": "android-4.4w_r8",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-4.4w_r8",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-4.4w_r8",
+    "commit": {
+      "sha": "7326b80879651c935f1287e144354bce4f92bafe",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/7326b80879651c935f1287e144354bce4f92bafe"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNC40d19yOA=="
+  },
+  {
+    "name": "android-4.4w_r7",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/android-4.4w_r7",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/android-4.4w_r7",
+    "commit": {
+      "sha": "094721b1f58df846283d4097f26c156d471be458",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/094721b1f58df846283d4097f26c156d471be458"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL2FuZHJvaWQtNC40d19yNw=="
+  },
+  {
+    "name": "SU2-3.3",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/SU2-3.3",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/SU2-3.3",
+    "commit": {
+      "sha": "b1943f73616e79a4dd56af0bca124768b2d4ceed",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/b1943f73616e79a4dd56af0bca124768b2d4ceed"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL1NVMi0zLjM="
+  },
+  {
+    "name": "S1SUS32.73-13-4-3",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/S1SUS32.73-13-4-3",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/S1SUS32.73-13-4-3",
+    "commit": {
+      "sha": "891d538366e8722a2ee6442224df35f7e83c8054",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/891d538366e8722a2ee6442224df35f7e83c8054"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL1MxU1VTMzIuNzMtMTMtNC0z"
+  },
+  {
+    "name": "RRVS31.Q2-36-14-16-11",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/RRVS31.Q2-36-14-16-11",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/RRVS31.Q2-36-14-16-11",
+    "commit": {
+      "sha": "f9bd025b57437566471d09fa08281777a319954a",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/f9bd025b57437566471d09fa08281777a319954a"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL1JSVlMzMS5RMi0zNi0xNC0xNi0xMQ=="
+  },
+  {
+    "name": "RRUBS31.Q3-71-102-2-3",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/RRUBS31.Q3-71-102-2-3",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/RRUBS31.Q3-71-102-2-3",
+    "commit": {
+      "sha": "6939712feaecdbfbc17a4708d2dd553ce265227a",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/6939712feaecdbfbc17a4708d2dd553ce265227a"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL1JSVUJTMzEuUTMtNzEtMTAyLTItMw=="
+  },
+  {
+    "name": "RRUB31.Q3-71-102-2",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/RRUB31.Q3-71-102-2",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/RRUB31.Q3-71-102-2",
+    "commit": {
+      "sha": "b6c34e78f6b89d58d4ae6c18dc96908ea30672da",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/b6c34e78f6b89d58d4ae6c18dc96908ea30672da"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL1JSVUIzMS5RMy03MS0xMDItMg=="
+  },
+  {
+    "name": "RRTS31.Q1-84-24-1-12",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/RRTS31.Q1-84-24-1-12",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/RRTS31.Q1-84-24-1-12",
+    "commit": {
+      "sha": "96e6560e4a2a1851cd5105000b6f27f243d5d996",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/96e6560e4a2a1851cd5105000b6f27f243d5d996"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL1JSVFMzMS5RMS04NC0yNC0xLTEy"
+  },
+  {
+    "name": "RRIS31.Q1-42-51-12-4",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/RRIS31.Q1-42-51-12-4",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/RRIS31.Q1-42-51-12-4",
+    "commit": {
+      "sha": "248da8ff75af6daec51dce706ddbf522cf378291",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/248da8ff75af6daec51dce706ddbf522cf378291"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL1JSSVMzMS5RMS00Mi01MS0xMi00"
+  },
+  {
+    "name": "MMI-W3WWS36.65-64-4-1",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-W3WWS36.65-64-4-1",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-W3WWS36.65-64-4-1",
+    "commit": {
+      "sha": "037aa1c6c1a5f1e8017e7ce3c07ea870e8f344a1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/037aa1c6c1a5f1e8017e7ce3c07ea870e8f344a1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1XM1dXUzM2LjY1LTY0LTQtMQ=="
+  },
+  {
+    "name": "MMI-W3WWL36.65-11-18",
+    "zipball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/zipball/refs/tags/MMI-W3WWL36.65-11-18",
+    "tarball_url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/tarball/refs/tags/MMI-W3WWL36.65-11-18",
+    "commit": {
+      "sha": "037aa1c6c1a5f1e8017e7ce3c07ea870e8f344a1",
+      "url": "https://api.github.com/repos/MotorolaMobilityLLC/kernel-msm/commits/037aa1c6c1a5f1e8017e7ce3c07ea870e8f344a1"
+    },
+    "node_id": "MDM6UmVmMTU4NzgzOTM6cmVmcy90YWdzL01NSS1XM1dXTDM2LjY1LTExLTE4"
+  }
+]

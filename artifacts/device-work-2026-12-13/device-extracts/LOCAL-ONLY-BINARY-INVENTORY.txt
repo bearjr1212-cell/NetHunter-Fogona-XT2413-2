@@ -1,0 +1,17 @@
+# Local-only excluded artifact inventory
+
+These paths remain on the device; binaries are not copied to the public repository.
+d2f88c1fe9e9a3c1b9ff787faa81d565c3ff155c75d6e08ff465a9b9be1d07b9  100663296 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/device-backup/boot-partitions/boot_b.img
+f42b1a13b91e27e951527967e3e1da89471186ad6f23493c2300f8b445928b38  25165824 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/device-backup/boot-partitions/dtbo_b.img
+4540614f5454de2e50ed071ae6fd739348c8c28c4cf2b4e55407711319ceac9d  8388608 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/device-backup/boot-partitions/init_boot_b.img
+b556a65a59b61dcdabaa64c17b35991c5cb9a604441e6688643574d650460c89  65536 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/device-backup/boot-partitions/vbmeta_b.img
+fcae36992420fb5385c4ec61d9ca8f6eff387100ffabb22c9b2408d1d69b86ce  100663296 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/device-backup/boot-partitions/vendor_boot_b.img
+35e6a86981a02ed0a6cfdbb6f1dc8b71eba7650e5a099333881e9c5b989a1f43  74725366 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/device-backup/fogona-nethunter-source.tar.gz
+411677bd19a34eb9baba36ee5a70ac4b2192cad422defeb912bfae5422c87b8d  26328 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/device-backup/wifi-firmware/bdwlan_fogona_epa.bin
+962b5a6829190ba8b64c84d41c29248571e8bf7ec778d5f162cc5cfaba86a686  26328 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/device-backup/wifi-firmware/bdwlan_fogona_ipa.bin
+cb0eb41653dea5dd3766bc6766e666dfd3c15653ab596b8a5324056b36327b8e  19348 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/device-backup/wifi-firmware/regdb.bin
+5f4144b03741c7b2d06af47e4de458feaea732c43220576c38c8b945efb537df  3820064 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/device-backup/wifi-firmware/wlanmdsp.mbn
+4a8543ea127cc9d7a910931342a6d4f155b4d812d31d0e669a2ba492a901bb3d  2367 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/logs/wcn3990/channel44-monitor-test.pcap
+e4afb742c32c9a2d169413925b0b3bcb4bc54c291a0da7608ce797c0c75dd235  24 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/logs/wcn3990/passive-monitor-test.pcap
+1778225664f2c3d2a130623544e0799763809def580101af27f22998611747e2  47217 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/logs/wcn3990/probe-injection-test.pcap
+e4afb742c32c9a2d169413925b0b3bcb4bc54c291a0da7608ce797c0c75dd235  24 bytes  /data/data/com.termux/files/home/fogona-aosp-gki/logs/wcn3990/probe-tx-queue.pcap

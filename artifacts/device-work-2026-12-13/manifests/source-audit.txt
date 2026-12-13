@@ -1,0 +1,25 @@
+Fogona source audit — 2026-12-13
+Device build: U1TFS34.100-35-14-1-14
+Running kernel: 5.15.167-android13-8-00004-gc45ba1d7a722-ab13116688
+
+Official Motorola repository: https://github.com/MotorolaMobilityLLC/kernel-msm
+Official tags discovered through GitHub API:
+- MMI-U1TFS34.100-35-14-1-2: 27137600953280abe97f7ee5632ae17ffbfdd7a7
+- MMI-U1TFS34.100-35-14-1-21: cd4a5035baed9843154dc2b044bf81427f11bd04
+- No MMI-U1TFS34.100-35-14-1-14 tag exists in the complete tag pages queried.
+
+Decision:
+Do not build from -1-2 or -1-21 without matching KMI/symbol CRC validation against the installed vendor modules and kernel headers. The -1-21 source is known to be a later 5.15.185 kernel line; the installed device is 5.15.167. Exact matching source revision remains unresolved.
+
+Host toolchain currently present in Termux:
+- git 2.56.1
+- clang 21.1.8 (aarch64-unknown-linux-android24)
+- LLD 21.1.8
+- GNU Make 4.4.1
+- Python 3.14.10
+- bc, bison, flex, perl, rsync, zip, unzip
+- cmake, ninja, dtc not found in PATH
+
+Build host constraints: approximately 3.7 GiB RAM total, approximately 1.1 GiB available at audit time. Keep jobs <= 1 initially; use swap only if separately approved and available.
+
+No source checkout or kernel build has been started. No partition writes or reboot performed.
