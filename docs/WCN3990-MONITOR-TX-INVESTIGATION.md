@@ -81,3 +81,14 @@ grep -RniE 'Ic393d699a2|qca-wifi-host-cmn|fw-api|qcacld' .repo out 2>/dev/null
 
 ## Current conclusion
 The exact -14 host-common and fw-api revisions and the firmware raw-TX contract remain unverified. Do not treat a callback declaration, a successful compile, or monitor-mode RX as proof of raw monitor TX or packet injection. The next decisive step is recovering the original pinned manifest or equivalent CI/build metadata.
+
+## Final audit addendum — 2026-12-13
+- Current device fingerprint and kernel release were re-read from the phone: build U1TFS34.100-35-14-1-14, kernel 5.15.167-android13-8-00004-gc45ba1d7a722-ab13116688.
+- Current runtime was confirmed normal station mode (con_mode=0, wlan0 type 1 and UP). This final audit did not change radio state.
+- Public Motorola WLAN-platform branch android-14-release-u1tf34.100-35-5-3-1 exists at 35b04fa7f9772b243c379ea6aa1b53c08d4be3b3.
+- Full public branch pagination of Motorola host-common and fw-api repositories found no U1TF/U1TFS/Fogona branch for this target. Exact CMN Change-Id Ic393d699a2 and FW-API revision remain unresolved.
+- The local QCACLD archive's tree/cmn and tree/api are symlinks to absent sibling directories. The archive therefore cannot provide the complete shared ABI or FW-API.
+- Reference components/pkt_capture DATA_TX/MGMT_TX/CTRL_TX filters are for selecting already-transmitted frames to mirror to the monitor capture interface. The data callback handles WDI_EVENT_PKT_CAPTURE_TX_DATA; management TX callbacks copy the transmitted management frame into capture output. These are TX observation features, not a raw injection path.
+- Firmware file hashes recorded from /vendor/firmware_mnt/image: wlanmdsp.mbn SHA-256 5f4144b03741c7b2d06af47e4de458feaea732c43220576c38c8b945efb537df; bdwlan_fogona_ipa.bin SHA-256 962b5a6829190ba8b64c84d41c29248571e8bf7ec778d5f162cc5cfaba86a686; bdwlan_fogona_epa.bin SHA-256 411677bd19a34eb9baba36ee5a70ac4b2192cad422defeb912bfae5422c87b8d.
+- Current Termux compiler is Clang 21.1.8 targeting aarch64-unknown-linux-android24; it is not the Android Clang 14.0.7 / r450784e Linux host toolchain used by the vendor build.
+- No kernel/module compilation, firmware command, RF transmit test, partition write, flash, or reboot was performed during this audit.
