@@ -8,7 +8,7 @@
 # (sorted), merges config/nethunter-fogona-aosp-gki.config.fragment
 # (USB/HID gadget, USB serial + usbmon, Bluetooth dongles, USB WiFi
 # adapters, SDR, CAN, CONFIG_QCA_CLD_WLAN=m), builds Image.gz/Image.lz4 +
-# modules with WLAN_PROFILE=blair_gki, and uploads
+# modules with WLAN_PROFILE=blair_gki_wlan, and uploads
 # dist/fogona-nethunter-<release>.tar.gz as an artifact.
 #
 # Manual runs: Actions tab -> "Build NetHunter Fogona Kernel" -> Run workflow.
