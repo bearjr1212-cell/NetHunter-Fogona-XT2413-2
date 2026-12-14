@@ -34,6 +34,7 @@ on:
       - "patches/**"
       - "config/**"
       - "scripts/build-nethunter-aosp-gki.sh"
+      - "scripts/package-anykernel3.sh"
       - ".github/workflows/build-nethunter-fogona.yml"
 
 permissions:
@@ -202,6 +203,11 @@ jobs:
           cat "$BUILD_LOG"
           exit "$BUILD_STATUS"
 
+      - name: Package AnyKernel3 installer
+        if: success()
+        run: |
+          bash scripts/package-anykernel3.sh
+
       - name: Verify NetHunter features in resolved config
         if: success()
         run: |
@@ -227,7 +233,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: fogona-nethunter-5.15.167-android13-8
-          path: dist/fogona-nethunter-*.tar.gz
+          path: |
+            dist/fogona-nethunter-*.tar.gz
+            dist/fogona-nethunter-*-anykernel3.zip
           retention-days: 14
           if-no-files-found: error
 
