@@ -22,6 +22,10 @@ command -v ping >/dev/null 2>&1 || fail "ping is required"
 
 # Choose the IPv4 default gateway specifically routed over the selected WLAN.
 ROUTE="$(ip -4 route show default dev "$IFACE" 2>/dev/null | head -n 1)"
+# Android keeps per-network routes in a table named after the interface.
+if [ -z "$ROUTE" ]; then
+    ROUTE="$(ip -4 route show table "$IFACE" default 2>/dev/null | head -n 1)"
+fi
 [ -n "$ROUTE" ] || fail "no IPv4 default route exists on ${IFACE}"
 TARGET="$(printf '%s\n' "$ROUTE" | awk '{for (i=1;i<=NF;i++) if ($i=="via") {print $(i+1); exit}}')"
 [ -n "$TARGET" ] || fail "default route on ${IFACE} has no gateway; refusing to guess a target"
