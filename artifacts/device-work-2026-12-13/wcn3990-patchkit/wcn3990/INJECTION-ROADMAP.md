@@ -34,6 +34,32 @@ The currently loaded vendor module contains `WMI_PDEV_FRAME_INJECT_CMDID` and ma
 6. Add per-frame validation, bounded rate limiting, TX completion/error accounting, and a runtime disable switch.
 7. Build and validate the module offline; compare imported/exported symbols and CRCs. Keep the stock vendor module and board calibration firmware for rollback.
 
+## Implementation status
+
+A WCN3990 raw 802.11 TX adapter has been implemented under
+`artifacts/device-work-2026-12-13/wcn3990-research/motorola-qcacld-u1tf/tree/core/dp/txrx/`
+(`ol_tx_raw.h`, `ol_tx_raw.c`) with a debugfs entry in `core/hdd/src/wlan_hdd_rx_monitor.c`
+and build/config wiring in `Kbuild` and `configs/blair_gki_wlan_defconfig`.
+
+Key design decisions (from roadmap safety constraints):
+- Route raw frames through a valid non-monitor vdev (wlan0 default), NOT the
+  monitor netdev. QCACLD source warns "No Tx in monitor mode, otherwise results
+  in target assert." `wlan_hdd_rx_monitor.c` does NOT attach `.ndo_start_xmit`
+  to the monitor netdev.
+- Use the legacy OL datapath `ol_tx_non_std_ll()` with `htt_pkt_type_raw`,
+  not DP 3.0 `dp_tx_non_std()`.
+- Safety controls: runtime enable/disable switch, fixed-window rate limiting
+  (50 frames/sec), 802.11 frame validation, WDS/4-address rejection, TX
+  completion/error accounting via stats.
+- Raw TX is disabled by default; must be explicitly enabled at runtime.
+
+This is reference code against the QCACLD U1TF source tree. It has NOT been
+built or installed against the live device. Exact CLD/CMN/FW-API revision
+matching is still required before deployment.
+
 ## Current decision
 
-Monitor mode and RX are proven. Injection remains unproven. No unsafe injection bypass patch has been applied. The one-shot probe test source is retained under `tests/` for later regression testing once a valid TX path exists.
+Monitor mode and RX are proven. Raw TX implementation exists as reference code
+but remains unvalidated. No unsafe injection bypass patch has been applied.
+The one-shot probe test source is retained under `tests/` for later regression
+testing once a valid TX path exists.

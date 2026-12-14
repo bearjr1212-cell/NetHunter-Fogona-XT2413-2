@@ -1,0 +1,182 @@
+# NetHunter Fogona (XT2413-2) kernel CI build.
+#
+# Mirrors scripts/wsl-bootstrap-and-build.sh + scripts/build-nethunter-aosp-gki.sh:
+# clones the pinned Motorola kernel-msm source (MMI-U1TFS34.100-35-14-1-2),
+# fetches AOSP Clang r450784e, applies the WCN3990 patches to the in-tree
+# QCACLD 3.0 driver (drivers/staging/qcacld-3.0), builds Image.gz/Image.lz4 +
+# modules, and uploads dist/fogona-nethunter-<release>.tar.gz as an artifact.
+#
+# Manual runs: Actions tab -> "Build NetHunter Fogona Kernel" -> Run workflow.
+# Pushes to main touching patches/, config/, the build script, or this file
+# also trigger it. No flashing/reboot is performed.
+
+name: Build NetHunter Fogona Kernel
+
+on:
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: "Parallel build jobs (0 = auto-detect)"
+        required: false
+        default: "0"
+        type: string
+      apply_htt_diag:
+        description: "Apply patch 0001 (HTT version diagnostic)"
+        type: boolean
+        default: true
+      apply_raw_tx:
+        description: "Apply patch 0002 (WCN3990 raw TX injection)"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths:
+      - "patches/**"
+      - "config/**"
+      - "scripts/build-nethunter-aosp-gki.sh"
+      - ".github/workflows/build-nethunter-fogona.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fogona-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Kernel 5.15.167 + modules (Fogona)
+    runs-on: ubuntu-22.04
+    timeout-minutes: 330
+    env:
+      KERNEL_SRC: ${{ runner.temp }}/fogona-build/kernel-msm
+      CLANG_BIN: ${{ runner.temp }}/android/toolchains/clang-r450784e/bin
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Free disk space (build requires >= 20 GiB)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
+                     /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          sudo apt-get clean || true
+          df -h .
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y bc bison build-essential ccache curl flex \
+            git libelf-dev libssl-dev lz4 pahole perl python3 rsync unzip zip zstd
+
+      - name: Cache AOSP Clang r450784e checkout
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/android/toolchains/clang-r450784e-checkout
+          key: clang-r450784e-android-13.0.0_r82-v1
+
+      - name: Fetch AOSP Clang r450784e
+        run: |
+          TOOLCHAIN_CHECKOUT="${{ runner.temp }}/android/toolchains/clang-r450784e-checkout"
+          mkdir -p "$(dirname "$TOOLCHAIN_CHECKOUT")"
+          if [ ! -x "$TOOLCHAIN_CHECKOUT/clang-r450784e/bin/clang" ] && \
+             [ ! -x "$TOOLCHAIN_CHECKOUT/bin/clang" ]; then
+            if [ ! -d "$TOOLCHAIN_CHECKOUT/.git" ]; then
+              git clone --filter=blob:none --no-checkout \
+                https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86 \
+                "$TOOLCHAIN_CHECKOUT"
+            fi
+            git -C "$TOOLCHAIN_CHECKOUT" fetch --depth 1 origin refs/tags/android-13.0.0_r82
+            git -C "$TOOLCHAIN_CHECKOUT" checkout --detach FETCH_HEAD
+          fi
+          if [ -x "$TOOLCHAIN_CHECKOUT/clang-r450784e/bin/clang" ]; then
+            ln -sfn "$TOOLCHAIN_CHECKOUT/clang-r450784e/bin" "$CLANG_BIN"
+          elif [ -x "$TOOLCHAIN_CHECKOUT/bin/clang" ]; then
+            ln -sfn "$TOOLCHAIN_CHECKOUT/bin" "$CLANG_BIN"
+          else
+            echo "ERROR: clang layout differs from expected; inspect $TOOLCHAIN_CHECKOUT" >&2
+            ls "$TOOLCHAIN_CHECKOUT" >&2 || true
+            exit 1
+          fi
+          "$CLANG_BIN/clang" --version | head -n 1
+
+      - name: Fetch Motorola kernel source (pinned tag)
+        run: |
+          mkdir -p "$(dirname "$KERNEL_SRC")"
+          git clone --depth 1 --branch MMI-U1TFS34.100-35-14-1-2 \
+            https://github.com/MotorolaMobilityLLC/kernel-msm.git "$KERNEL_SRC"
+          actual="$(git -C "$KERNEL_SRC" rev-parse HEAD)"
+          echo "kernel-msm commit: $actual"
+          [ "$actual" = "27137600953280abe97f7ee5632ae17ffbfdd7a7" ] || \
+            { echo "ERROR: wrong kernel source commit: $actual"; exit 1; }
+          test -f "$KERNEL_SRC/Makefile"
+          test -f "$KERNEL_SRC/arch/arm64/configs/vendor/bengal_GKI.config"
+          test -f "$KERNEL_SRC/arch/arm64/configs/vendor/ext_config/moto-bengal-fogona.config"
+          echo "WLAN driver: $KERNEL_SRC/drivers/staging/qcacld-3.0"
+          test -d "$KERNEL_SRC/drivers/staging/qcacld-3.0/core/dp/txrx"
+
+      - name: Apply patches to WLAN driver
+        env:
+          APPLY_HTT_DIAG: ${{ inputs.apply_htt_diag }}
+          APPLY_RAW_TX: ${{ inputs.apply_raw_tx }}
+        run: |
+          cd "$KERNEL_SRC/drivers/staging/qcacld-3.0"
+          if [ "$APPLY_HTT_DIAG" != "false" ]; then
+            echo "== Applying 0001 HTT diagnostic =="
+            patch -p1 --forward --batch < "$GITHUB_WORKSPACE/patches/0001-htt-version-confirmation-diagnostic.patch"
+          fi
+          if [ "$APPLY_RAW_TX" != "false" ]; then
+            echo "== Applying 0002 WCN3990 raw TX =="
+            patch -p1 --forward --batch < "$GITHUB_WORKSPACE/patches/0002-wcn3990-raw-tx-implementation.patch"
+          fi
+          git -C "$KERNEL_SRC" status --short -- drivers/staging/qcacld-3.0 | head -50
+          ls -l core/dp/txrx/ol_tx_raw.* || true
+
+      - name: Build kernel + modules
+        env:
+          JOBS_IN: ${{ inputs.jobs }}
+        run: |
+          if [ -z "$JOBS_IN" ] || [ "$JOBS_IN" = "0" ]; then
+            export JOBS="$(nproc)"
+          else
+            export JOBS="$JOBS_IN"
+          fi
+          echo "Building with JOBS=$JOBS"
+          uname -a; free -h; df -h .
+          bash scripts/build-nethunter-aosp-gki.sh "$KERNEL_SRC" "$GITHUB_WORKSPACE/out-fogona-aosp-gki" 2>&1 | tee build.log
+
+      - name: Verify raw TX object (if enabled)
+        if: success()
+        env:
+          APPLY_RAW_TX: ${{ inputs.apply_raw_tx }}
+        run: |
+          if [ "$APPLY_RAW_TX" != "false" ]; then
+            find out-fogona-aosp-gki -name 'ol_tx_raw.o' -print
+            find out-fogona-aosp-gki -name 'ol_tx_raw.o' | grep -q . || \
+              echo "::warning::ol_tx_raw.o not found - check WLAN profile/defconfig wiring in kernel-msm"
+          fi
+
+      - name: Upload build artifacts
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fogona-nethunter-5.15.167-android13-8
+          path: dist/fogona-nethunter-*.tar.gz
+          retention-days: 14
+          if-no-files-found: error
+
+      - name: Upload build log + config (on failure)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fogona-build-log
+          path: |
+            build.log
+            out-fogona-aosp-gki/.config
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Summary
+        if: success()
+        run: |
+          ls -lh dist/
+          sha256sum dist/fogona-nethunter-*.tar.gz

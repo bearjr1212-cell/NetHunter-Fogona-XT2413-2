@@ -2042,6 +2042,12 @@ endif
 ifeq ($(CONFIG_QCA_SUPPORT_TX_THROTTLE), y)
 TXRX_OBJS +=     $(TXRX_DIR)/ol_tx_throttle.o
 endif
+
+ifeq ($(CONFIG_WCN3990_RAW_TX), y)
+TXRX_OBJS +=     $(TXRX_DIR)/ol_tx_raw.o
+cppflags-y += -DCONFIG_WCN3990_RAW_TX
+endif
+
 endif #LITHIUM/BERYLLIUM
 
 $(call add-wlan-objs,txrx,$(TXRX_OBJS))

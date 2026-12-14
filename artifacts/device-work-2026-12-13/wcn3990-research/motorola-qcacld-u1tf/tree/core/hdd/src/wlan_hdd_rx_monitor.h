@@ -81,6 +81,9 @@ static inline int hdd_disable_monitor_mode(void)
 	return 0;
 }
 
+int hdd_wcn3990_raw_tx_init(void);
+void hdd_wcn3990_raw_tx_exit(void);
+
 #endif /* FEATURE_MONITOR_MODE_SUPPORT */
 
 #endif /* __WLAN_HDD_RX_MONITOR_H */

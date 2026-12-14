@@ -86,7 +86,11 @@ The documentation, source-artifact backup, device identity audit, QCACLD CLD bra
 The following cannot honestly be marked complete without new source evidence or hardware validation:
 1. Exact CMN/FW-API revision recovery.
 2. Exact WMI injection command schema and firmware capability proof.
-3. A safe WCN3990 raw-data TX implementation.
+3. A safe WCN3990 raw-data TX implementation — reference implementation complete
+   (ol_tx_raw.h/.c, debugfs entry, hdd_wcn3990_raw_tx_init/exit, Kbuild wiring,
+   CONFIG_WCN3990_RAW_TX). Code is reference-only against QCACLD U1TF source;
+   NOT built, installed, or validated against the live device. Exact CMN/FW-API
+   revision matching and over-the-air TX verification remain open.
 4. Independent over-the-air TX verification.
 5. Exact -1-14 reproducible kernel/WLAN build and load test.
 6. GitHub token revocation.
