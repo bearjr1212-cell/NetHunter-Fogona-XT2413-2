@@ -12,6 +12,9 @@
 # Manual runs: Actions tab -> "Build NetHunter Fogona Kernel" -> Run workflow.
 # Pushes to main touching patches/, config/, the build script, or this file
 # also trigger it. No flashing/reboot is performed.
+#
+# NOTE: the `runner` context is not available in job-level `env:`, so paths
+# below use $HOME inside step shells instead of ${{ runner.temp }}.
 
 name: Build NetHunter Fogona Kernel
 
@@ -43,9 +46,6 @@ jobs:
     name: Kernel 5.15.167 + modules (Fogona)
     runs-on: ubuntu-24.04
     timeout-minutes: 330
-    env:
-      KERNEL_SRC: ${{ runner.temp }}/fogona-build/kernel-msm
-      CLANG_BIN: ${{ runner.temp }}/android/toolchains/clang-r450784e/bin
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -66,13 +66,14 @@ jobs:
       - name: Cache AOSP Clang r450784e checkout
         uses: actions/cache@v4
         with:
-          path: ${{ runner.temp }}/android/toolchains/clang-r450784e-checkout
+          path: ~/android/toolchains/clang-r450784e-checkout
           key: clang-r450784e-android-13.0.0_r82-v1
 
       - name: Fetch AOSP Clang r450784e
         run: |
-          TOOLCHAIN_CHECKOUT="${{ runner.temp }}/android/toolchains/clang-r450784e-checkout"
-          mkdir -p "$(dirname "$TOOLCHAIN_CHECKOUT")"
+          TOOLCHAIN_DIR="$HOME/android/toolchains/clang-r450784e/bin"
+          TOOLCHAIN_CHECKOUT="$HOME/android/toolchains/clang-r450784e-checkout"
+          mkdir -p "$(dirname "$TOOLCHAIN_DIR")"
           if [ ! -x "$TOOLCHAIN_CHECKOUT/clang-r450784e/bin/clang" ] && \
              [ ! -x "$TOOLCHAIN_CHECKOUT/bin/clang" ]; then
             if [ ! -d "$TOOLCHAIN_CHECKOUT/.git" ]; then
@@ -84,18 +85,19 @@ jobs:
             git -C "$TOOLCHAIN_CHECKOUT" checkout --detach FETCH_HEAD
           fi
           if [ -x "$TOOLCHAIN_CHECKOUT/clang-r450784e/bin/clang" ]; then
-            ln -sfn "$TOOLCHAIN_CHECKOUT/clang-r450784e/bin" "$CLANG_BIN"
+            ln -sfn "$TOOLCHAIN_CHECKOUT/clang-r450784e/bin" "$TOOLCHAIN_DIR"
           elif [ -x "$TOOLCHAIN_CHECKOUT/bin/clang" ]; then
-            ln -sfn "$TOOLCHAIN_CHECKOUT/bin" "$CLANG_BIN"
+            ln -sfn "$TOOLCHAIN_CHECKOUT/bin" "$TOOLCHAIN_DIR"
           else
             echo "ERROR: clang layout differs from expected; inspect $TOOLCHAIN_CHECKOUT" >&2
             ls "$TOOLCHAIN_CHECKOUT" >&2 || true
             exit 1
           fi
-          "$CLANG_BIN/clang" --version | head -n 1
+          "$TOOLCHAIN_DIR/clang" --version | head -n 1
 
       - name: Fetch Motorola kernel source (pinned tag)
         run: |
+          KERNEL_SRC="$HOME/fogona-build/kernel-msm"
           mkdir -p "$(dirname "$KERNEL_SRC")"
           git clone --depth 1 --branch MMI-U1TFS34.100-35-14-1-2 \
             https://github.com/MotorolaMobilityLLC/kernel-msm.git "$KERNEL_SRC"
@@ -111,6 +113,7 @@ jobs:
 
       - name: Apply all NetHunter patches
         run: |
+          KERNEL_SRC="$HOME/fogona-build/kernel-msm"
           cd "$KERNEL_SRC/drivers/staging/qcacld-3.0"
           shopt -s nullglob
           patches=( "$GITHUB_WORKSPACE"/patches/*.patch )
@@ -127,6 +130,8 @@ jobs:
         env:
           JOBS_IN: ${{ inputs.jobs }}
         run: |
+          KERNEL_SRC="$HOME/fogona-build/kernel-msm"
+          export CLANG_BIN="$HOME/android/toolchains/clang-r450784e/bin"
           if [ -z "$JOBS_IN" ] || [ "$JOBS_IN" = "0" ]; then
             export JOBS="$(nproc)"
           else
