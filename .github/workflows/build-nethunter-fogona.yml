@@ -26,7 +26,7 @@ on:
       jobs:
         description: "Parallel build jobs (0 = auto-detect)"
         required: false
-        default: "0"
+        default: "1"
         type: string
   push:
     branches: [main]
@@ -41,7 +41,7 @@ permissions:
 
 concurrency:
   group: fogona-build-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -174,11 +174,11 @@ jobs:
           KERNEL_SRC="$HOME/fogona-build/kernel-msm"
           export CLANG_BIN="$HOME/android/toolchains/clang-r450784e/bin"
           if [ -z "$JOBS_IN" ] || [ "$JOBS_IN" = "0" ]; then
-            export JOBS=2
+            export JOBS=1
           else
             case "$JOBS_IN" in
               *[!0-9]*|'') export JOBS=2 ;;
-              *) export JOBS=$(( 10#$JOBS_IN > 2 ? 2 : 10#$JOBS_IN )) ;;
+              *) export JOBS=$(( 10#$JOBS_IN > 1 ? 1 : 10#$JOBS_IN )) ;;
             esac
           fi
           echo "Building with JOBS=$JOBS"
