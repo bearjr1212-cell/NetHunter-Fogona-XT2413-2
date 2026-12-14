@@ -1,0 +1,20 @@
+diff --git a/core/dp/htt/htt_t2h.c b/core/dp/htt/htt_t2h.c
+index 9280dc9c63..4e42e4889e 100644
+--- a/core/dp/htt/htt_t2h.c
++++ b/core/dp/htt/htt_t2h.c
+@@ -228,6 +228,15 @@ static void htt_t2h_lp_msg_handler(void *context, qdf_nbuf_t htt_t2h_msg,
+ 		htc_pm_runtime_put(pdev->htc_pdev);
+ 		pdev->tgt_ver.major = HTT_VER_CONF_MAJOR_GET(*msg_word);
+ 		pdev->tgt_ver.minor = HTT_VER_CONF_MINOR_GET(*msg_word);
++#ifdef CONFIG_HTT_VERSION_DIAGNOSTIC
++		/* Diagnostic build only: bypass QDF trace-level filtering. */
++		pr_info("WCN3990_HTT_VERSION_DIAG: target=%u.%u host=%u.%u msg=0x%08x\n",
++			(unsigned int)pdev->tgt_ver.major,
++			(unsigned int)pdev->tgt_ver.minor,
++			(unsigned int)HTT_CURRENT_VERSION_MAJOR,
++			(unsigned int)HTT_CURRENT_VERSION_MINOR,
++			(unsigned int)*msg_word);
++#endif
+ 		QDF_TRACE(QDF_MODULE_ID_HTT, QDF_TRACE_LEVEL_INFO_LOW,
+ 			  "target uses HTT version %d.%d; host uses %d.%d",
+ 			  pdev->tgt_ver.major, pdev->tgt_ver.minor,
