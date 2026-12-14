@@ -29,10 +29,10 @@ index ac011e0..f75655c 100644
  CONFIG_WLAN_FEATURE_BIG_DATA_STATS=y
 diff --git a/core/dp/txrx/ol_tx_raw.c b/core/dp/txrx/ol_tx_raw.c
 new file mode 100644
-index 0000000..dc2d720
+index 0000000..4f7463f
 --- /dev/null
 +++ b/core/dp/txrx/ol_tx_raw.c
-@@ -0,0 +1,437 @@
+@@ -0,0 +1,642 @@
 +/*
 + * Copyright (c) 2026 The Linux Foundation. All rights reserved.
 + *
@@ -165,7 +165,7 @@ index 0000000..dc2d720
 +	uint16_t fc;
 +	uint8_t type, subtype;
 +
-+	if (!data || len < WCN3990_RAW_TX_MIN_FRAME_SIZE)
++	if (!data || len < 14)
 +		return -EINVAL;
 +
 +	if (len > WCN3990_RAW_TX_MAX_FRAME_SIZE)
@@ -175,6 +175,11 @@ index 0000000..dc2d720
 +	fc = le16_to_cpu(hdr->frame_control);
 +	type = fc & WCN3990_RAW_FC_TYPE_MASK;
 +	subtype = fc & WCN3990_RAW_FC_SUBTYPE_MASK;
++
++	/* Control frames (CTS/ACK/RTS/PS-Poll) have no full MAC header */
++	if (type != WCN3990_RAW_FC_TYPE_CTRL &&
++	    len < WCN3990_RAW_TX_MIN_FRAME_SIZE)
++		return -EINVAL;
 +
 +	/* Reject reserved frame types */
 +	if (type != WCN3990_RAW_FC_TYPE_MGMT &&
@@ -189,16 +194,23 @@ index 0000000..dc2d720
 +			return -EINVAL;
 +	}
 +
-+	/* Management frames: only accept benign test subtypes */
++	/* Management frames: probe request, beacon, auth, disassoc, deauth
++	 * (kernel packet crafting / injection test frames) */
 +	if (type == WCN3990_RAW_FC_TYPE_MGMT) {
 +		if (subtype != WCN3990_RAW_FC_SUBTYPE_PROBE_REQ &&
-+		    subtype != WCN3990_RAW_FC_SUBTYPE_AUTH)
++		    subtype != IEEE80211_STYPE_BEACON &&
++		    subtype != WCN3990_RAW_FC_SUBTYPE_AUTH &&
++		    subtype != IEEE80211_STYPE_DISASSOC &&
++		    subtype != IEEE80211_STYPE_DEAUTH)
 +			return -EINVAL;
 +	}
 +
-+	/* Control frames: only accept PS-Poll and CF-ACK for now */
++	/* Control frames: PS-Poll, RTS, CTS, ACK, CF-ACK */
 +	if (type == WCN3990_RAW_FC_TYPE_CTRL) {
 +		if (subtype != IEEE80211_STYPE_PSPOLL &&
++		    subtype != IEEE80211_STYPE_RTS &&
++		    subtype != IEEE80211_STYPE_CTS &&
++		    subtype != IEEE80211_STYPE_ACK &&
 +		    subtype != IEEE80211_STYPE_CFACK)
 +			return -EINVAL;
 +	}
@@ -210,6 +222,198 @@ index 0000000..dc2d720
 +		return -EINVAL;
 +
 +	return 0;
++}
++
++/*
++ * Kernel packet crafting helpers. Frames are built without FCS (the
++ * firmware appends it on raw TX). seq is the 12-bit 802.11 sequence
++ * number; builders shift it into the sequence control field.
++ */
++
++static const uint8_t wcn3990_raw_tx_bcast[6] = {0xff, 0xff, 0xff, 0xff, 0xff, 0xff};
++/* 1, 2, 5.5, 11 Mbps (basic rates marked) */
++static const uint8_t wcn3990_raw_tx_rates[] = {0x82, 0x84, 0x8b, 0x96};
++/* 24, 36, 48, 54 Mbps */
++static const uint8_t wcn3990_raw_tx_ext_rates[] = {0xb0, 0xc8, 0xe0, 0xec};
++
++static void wcn3990_raw_tx_put_u16(uint8_t *p, uint16_t v)
++{
++	p[0] = (uint8_t)(v & 0xff);
++	p[1] = (uint8_t)(v >> 8);
++}
++
++static void wcn3990_raw_tx_fill_mgmt_hdr(uint8_t *buf, uint16_t fc,
++					 const uint8_t *addr1,
++					 const uint8_t *addr2,
++					 const uint8_t *addr3,
++					 uint16_t seq)
++{
++	wcn3990_raw_tx_put_u16(buf, fc);
++	wcn3990_raw_tx_put_u16(buf + 2, 0); /* duration */
++	memcpy(buf + 4, addr1, 6);
++	memcpy(buf + 10, addr2, 6);
++	memcpy(buf + 16, addr3, 6);
++	wcn3990_raw_tx_put_u16(buf + 22, (seq & 0x0fff) << 4);
++}
++
++int wcn3990_raw_tx_craft_deauth(uint8_t *buf, uint16_t buf_len,
++				const uint8_t *dst, const uint8_t *src,
++				const uint8_t *bssid, uint16_t reason,
++				uint16_t seq)
++{
++	if (!buf || !dst || !src || !bssid || buf_len < 26)
++		return -EINVAL;
++
++	memset(buf, 0, 26);
++	/* FC: type mgmt (0), subtype deauth (12) -> 0x00c0 */
++	wcn3990_raw_tx_fill_mgmt_hdr(buf, 0x00c0, dst, src, bssid, seq);
++	wcn3990_raw_tx_put_u16(buf + 24, reason);
++	return 26;
++}
++
++int wcn3990_raw_tx_craft_disassoc(uint8_t *buf, uint16_t buf_len,
++				  const uint8_t *dst, const uint8_t *src,
++				  const uint8_t *bssid, uint16_t reason,
++				  uint16_t seq)
++{
++	if (!buf || !dst || !src || !bssid || buf_len < 26)
++		return -EINVAL;
++
++	memset(buf, 0, 26);
++	/* FC: type mgmt (0), subtype disassoc (10) -> 0x00a0 */
++	wcn3990_raw_tx_fill_mgmt_hdr(buf, 0x00a0, dst, src, bssid, seq);
++	wcn3990_raw_tx_put_u16(buf + 24, reason);
++	return 26;
++}
++
++int wcn3990_raw_tx_craft_probe_req(uint8_t *buf, uint16_t buf_len,
++				   const uint8_t *dst, const uint8_t *src,
++				   const uint8_t *bssid, const uint8_t *ssid,
++				   uint8_t ssid_len, uint16_t seq)
++{
++	uint16_t len = 24 + 2 + ssid_len + 2 +
++		       (uint16_t)sizeof(wcn3990_raw_tx_rates);
++	uint8_t *p;
++
++	if (!buf || !dst || !src || !bssid || !ssid || ssid_len > 32 ||
++	    buf_len < len)
++		return -EINVAL;
++
++	memset(buf, 0, len);
++	/* FC: type mgmt (0), subtype probe request (4) -> 0x0040 */
++	wcn3990_raw_tx_fill_mgmt_hdr(buf, 0x0040, dst, src, bssid, seq);
++	p = buf + 24;
++	*p++ = 0; /* SSID IE */
++	*p++ = ssid_len;
++	memcpy(p, ssid, ssid_len);
++	p += ssid_len;
++	*p++ = 1; /* Supported Rates IE */
++	*p++ = (uint8_t)sizeof(wcn3990_raw_tx_rates);
++	memcpy(p, wcn3990_raw_tx_rates, sizeof(wcn3990_raw_tx_rates));
++	return len;
++}
++
++int wcn3990_raw_tx_craft_beacon(uint8_t *buf, uint16_t buf_len,
++				const uint8_t *bssid, const uint8_t *ssid,
++				uint8_t ssid_len, uint8_t channel,
++				uint16_t seq)
++{
++	uint16_t len = 24 + 12 + 2 + ssid_len + 2 +
++		       (uint16_t)sizeof(wcn3990_raw_tx_rates) + 3 + 2 +
++		       (uint16_t)sizeof(wcn3990_raw_tx_ext_rates);
++	uint8_t *p;
++
++	if (!buf || !bssid || !ssid || ssid_len > 32 || buf_len < len)
++		return -EINVAL;
++
++	memset(buf, 0, len);
++	/* FC: type mgmt (0), subtype beacon (8) -> 0x0080 */
++	wcn3990_raw_tx_fill_mgmt_hdr(buf, 0x0080, wcn3990_raw_tx_bcast,
++				     bssid, bssid, seq);
++	p = buf + 24;
++	/* timestamp (8 bytes) left zero by memset */
++	wcn3990_raw_tx_put_u16(p + 8, 100); /* beacon interval (TU) */
++	wcn3990_raw_tx_put_u16(p + 10, 0x0021); /* capability: ESS + short preamble */
++	p += 12;
++	*p++ = 0; /* SSID IE */
++	*p++ = ssid_len;
++	memcpy(p, ssid, ssid_len);
++	p += ssid_len;
++	*p++ = 1; /* Supported Rates IE */
++	*p++ = (uint8_t)sizeof(wcn3990_raw_tx_rates);
++	memcpy(p, wcn3990_raw_tx_rates, sizeof(wcn3990_raw_tx_rates));
++	p += sizeof(wcn3990_raw_tx_rates);
++	*p++ = 3; /* DS Parameter Set IE */
++	*p++ = 1;
++	*p++ = channel;
++	*p++ = 50; /* Extended Supported Rates IE */
++	*p++ = (uint8_t)sizeof(wcn3990_raw_tx_ext_rates);
++	memcpy(p, wcn3990_raw_tx_ext_rates, sizeof(wcn3990_raw_tx_ext_rates));
++	return len;
++}
++
++int wcn3990_raw_tx_craft_rts(uint8_t *buf, uint16_t buf_len,
++			     const uint8_t *ra, const uint8_t *ta)
++{
++	if (!buf || !ra || !ta || buf_len < 16)
++		return -EINVAL;
++
++	memset(buf, 0, 16);
++	/* FC: type control (1), subtype RTS (11) -> 0x00b4 */
++	wcn3990_raw_tx_put_u16(buf, 0x00b4);
++	memcpy(buf + 4, ra, 6);
++	memcpy(buf + 10, ta, 6);
++	return 16;
++}
++
++int wcn3990_raw_tx_craft_cts(uint8_t *buf, uint16_t buf_len,
++			     const uint8_t *ra)
++{
++	if (!buf || !ra || buf_len < 14)
++		return -EINVAL;
++
++	memset(buf, 0, 14);
++	/* FC: type control (1), subtype CTS (12) -> 0x00c4 */
++	wcn3990_raw_tx_put_u16(buf, 0x00c4);
++	memcpy(buf + 4, ra, 6);
++	return 14;
++}
++
++int wcn3990_raw_tx_craft_ack(uint8_t *buf, uint16_t buf_len,
++			     const uint8_t *ra)
++{
++	if (!buf || !ra || buf_len < 14)
++		return -EINVAL;
++
++	memset(buf, 0, 14);
++	/* FC: type control (1), subtype ACK (13) -> 0x00d4 */
++	wcn3990_raw_tx_put_u16(buf, 0x00d4);
++	memcpy(buf + 4, ra, 6);
++	return 14;
++}
++
++int wcn3990_raw_tx_craft_data(uint8_t *buf, uint16_t buf_len,
++			      const uint8_t *ap, const uint8_t *sta,
++			      const uint8_t *dst, const uint8_t *payload,
++			      uint16_t payload_len, uint16_t seq)
++{
++	uint16_t len = 24 + payload_len;
++
++	if (!buf || !ap || !sta || !dst || (!payload && payload_len) ||
++	    buf_len < len)
++		return -EINVAL;
++
++	memset(buf, 0, 24);
++	/* FC: type data (2), subtype data (0), ToDS=1 -> 0x0108.
++	 * Addr1 = AP/BSSID, Addr2 = source STA, Addr3 = destination. */
++	wcn3990_raw_tx_put_u16(buf, 0x0108);
++	memcpy(buf + 4, ap, 6);
++	memcpy(buf + 10, sta, 6);
++	memcpy(buf + 16, dst, 6);
++	wcn3990_raw_tx_put_u16(buf + 22, (seq & 0x0fff) << 4);
++	if (payload_len)
++		memcpy(buf + 24, payload, payload_len);
++	return len;
 +}
 +
 +/*
@@ -341,6 +545,7 @@ index 0000000..dc2d720
 +	qdf_spinlock_create(&adapter->lock);
 +	adapter->state = WCN3990_RAW_TX_DISABLED;
 +	atomic_set(&adapter->frame_count, 0);
++	atomic_set(&adapter->seq_counter, 0);
 +	atomic_set(&adapter->interval_start, jiffies);
 +	adapter->default_vdev_id = default_vdev_id;
 +	adapter->rate_limit_enabled = true;
@@ -472,10 +677,10 @@ index 0000000..dc2d720
 +}
 diff --git a/core/dp/txrx/ol_tx_raw.h b/core/dp/txrx/ol_tx_raw.h
 new file mode 100644
-index 0000000..75dff2d
+index 0000000..2c4817d
 --- /dev/null
 +++ b/core/dp/txrx/ol_tx_raw.h
-@@ -0,0 +1,140 @@
+@@ -0,0 +1,174 @@
 +/*
 + * Copyright (c) 2026 The Linux Foundation. All rights reserved.
 + *
@@ -548,6 +753,7 @@ index 0000000..75dff2d
 +	struct qdf_lock lock;
 +	qdf_atomic_t frame_count;
 +	qdf_atomic_t interval_start;
++	qdf_atomic_t seq_counter;
 +	struct wcn3990_raw_tx_stats stats;
 +	uint8_t default_vdev_id;
 +	bool rate_limit_enabled;
@@ -615,6 +821,39 @@ index 0000000..75dff2d
 + */
 +int wcn3990_raw_tx_validate_frame(const uint8_t *data, uint16_t len);
 +
++/*
++ * Kernel packet crafting helpers. Each builds a complete 802.11 MAC
++ * frame (no FCS; firmware appends it on raw TX) into buf and returns
++ * the frame length (> 0) or a negative errno. seq is the 12-bit
++ * sequence number (builders shift it into the sequence control field).
++ */
++int wcn3990_raw_tx_craft_deauth(uint8_t *buf, uint16_t buf_len,
++				const uint8_t *dst, const uint8_t *src,
++				const uint8_t *bssid, uint16_t reason,
++				uint16_t seq);
++int wcn3990_raw_tx_craft_disassoc(uint8_t *buf, uint16_t buf_len,
++				  const uint8_t *dst, const uint8_t *src,
++				  const uint8_t *bssid, uint16_t reason,
++				  uint16_t seq);
++int wcn3990_raw_tx_craft_probe_req(uint8_t *buf, uint16_t buf_len,
++				   const uint8_t *dst, const uint8_t *src,
++				   const uint8_t *bssid, const uint8_t *ssid,
++				   uint8_t ssid_len, uint16_t seq);
++int wcn3990_raw_tx_craft_beacon(uint8_t *buf, uint16_t buf_len,
++				const uint8_t *bssid, const uint8_t *ssid,
++				uint8_t ssid_len, uint8_t channel,
++				uint16_t seq);
++int wcn3990_raw_tx_craft_rts(uint8_t *buf, uint16_t buf_len,
++			     const uint8_t *ra, const uint8_t *ta);
++int wcn3990_raw_tx_craft_cts(uint8_t *buf, uint16_t buf_len,
++			     const uint8_t *ra);
++int wcn3990_raw_tx_craft_ack(uint8_t *buf, uint16_t buf_len,
++			     const uint8_t *ra);
++int wcn3990_raw_tx_craft_data(uint8_t *buf, uint16_t buf_len,
++			      const uint8_t *ap, const uint8_t *sta,
++			      const uint8_t *dst, const uint8_t *payload,
++			      uint16_t payload_len, uint16_t seq);
++
 +#endif /* _OL_TX_RAW__H_ */
 diff --git a/core/hdd/src/wlan_hdd_main.c b/core/hdd/src/wlan_hdd_main.c
 index db4d35f..9f41872 100644
@@ -654,7 +893,7 @@ index db4d35f..9f41872 100644
  
  #ifdef WLAN_LOGGING_SOCK_SVC_ENABLE
 diff --git a/core/hdd/src/wlan_hdd_rx_monitor.c b/core/hdd/src/wlan_hdd_rx_monitor.c
-index d64177f..96c3aa4 100644
+index d64177f..ee94dd1 100644
 --- a/core/hdd/src/wlan_hdd_rx_monitor.c
 +++ b/core/hdd/src/wlan_hdd_rx_monitor.c
 @@ -22,11 +22,14 @@
@@ -672,13 +911,207 @@ index d64177f..96c3aa4 100644
  
  void hdd_rx_monitor_callback(ol_osif_vdev_handle context,
  				qdf_nbuf_t rxbuf,
-@@ -116,3 +119,187 @@ int hdd_disable_monitor_mode(void)
+@@ -116,3 +119,389 @@ int hdd_disable_monitor_mode(void)
  
  	return cdp_reset_monitor_mode(soc, OL_TXRX_PDEV_ID, false);
  }
 +
 +#ifdef CONFIG_WCN3990_RAW_TX
 +static struct dentry *g_wcn3990_raw_tx_dentry;
++
++static char *hdd_wcn3990_next_token(char **cursor)
++{
++	if (!cursor || !*cursor)
++		return NULL;
++	return strsep(cursor, " \t\n");
++}
++
++static int hdd_wcn3990_parse_mac(const char *tok, uint8_t *mac)
++{
++	int i;
++
++	if (!tok || strlen(tok) != 12)
++		return -EINVAL;
++	for (i = 0; i < 6; i++) {
++		unsigned int byte;
++		char tmp[3];
++
++		if (!isxdigit((unsigned char)tok[2 * i]) ||
++		    !isxdigit((unsigned char)tok[2 * i + 1]))
++			return -EINVAL;
++		tmp[0] = tok[2 * i];
++		tmp[1] = tok[2 * i + 1];
++		tmp[2] = '\0';
++		if (kstrtouint(tmp, 16, &byte) != 0)
++			return -EINVAL;
++		mac[i] = (uint8_t)byte;
++	}
++	return 0;
++}
++
++static int hdd_wcn3990_parse_hexstr(const char *tok, uint8_t *out,
++				    uint16_t max_len, uint16_t *out_len)
++{
++	uint16_t len, i;
++
++	if (!tok || !out || !out_len)
++		return -EINVAL;
++	len = (uint16_t)strlen(tok);
++	if (len == 0 || (len & 1) || len / 2 > max_len)
++		return -EINVAL;
++	for (i = 0; i < len / 2; i++) {
++		unsigned int byte;
++		char tmp[3];
++
++		if (!isxdigit((unsigned char)tok[2 * i]) ||
++		    !isxdigit((unsigned char)tok[2 * i + 1]))
++			return -EINVAL;
++		tmp[0] = tok[2 * i];
++		tmp[1] = tok[2 * i + 1];
++		tmp[2] = '\0';
++		if (kstrtouint(tmp, 16, &byte) != 0)
++			return -EINVAL;
++		out[i] = (uint8_t)byte;
++	}
++	*out_len = len / 2;
++	return 0;
++}
++
++/*
++ * hdd_wcn3990_raw_tx_craft - kernel packet crafting (802.11 injection)
++ *
++ * Parses: craft <type> <vdev_id_hex> <type-specific args...>
++ *   deauth    <bssid12> <sta12> <reason_dec>
++ *   disassoc  <bssid12> <sta12> <reason_dec>
++ *   probe_req <bssid12> <sta12> <ssid_hex>
++ *   beacon    <bssid12> <channel_dec> <ssid_hex>
++ *   rts       <ra12> <ta12>
++ *   cts       <ra12>
++ *   ack       <ra12>
++ *   data      <ap12> <sta12> <dst12> <payload_hex>
++ *
++ * Crafted frames pass through the same validation, rate limiting and
++ * raw TX submission as hex frames (no_encrypt set).
++ *
++ * Return: 0 on success, negative errno on failure
++ */
++static int hdd_wcn3990_raw_tx_craft(struct wcn3990_raw_tx_adapter *adapter,
++				    char **cursor)
++{
++	uint8_t frame[WCN3990_RAW_TX_MAX_FRAME_SIZE];
++	uint8_t addr1[6], addr2[6], addr3[6];
++	uint8_t ssid[32];
++	uint8_t *payload = NULL;
++	uint16_t ssid_len = 0, payload_len = 0, reason = 0, seq;
++	uint8_t channel = 1, vdev_id = 0;
++	char *tok, *type;
++	int len;
++
++	type = hdd_wcn3990_next_token(cursor);
++	if (!type)
++		return -EINVAL;
++	tok = hdd_wcn3990_next_token(cursor);
++	if (!tok || kstrtou8(tok, 16, &vdev_id) != 0)
++		return -EINVAL;
++
++	seq = (uint16_t)(atomic_read(&adapter->seq_counter) & 0x0fff);
++	atomic_inc(&adapter->seq_counter);
++
++	if (!strcmp(type, "deauth") || !strcmp(type, "disassoc")) {
++		if (hdd_wcn3990_parse_mac(hdd_wcn3990_next_token(cursor),
++					  addr3) ||
++		    hdd_wcn3990_parse_mac(hdd_wcn3990_next_token(cursor),
++					  addr1))
++			return -EINVAL;
++		memcpy(addr2, addr3, 6);
++		tok = hdd_wcn3990_next_token(cursor);
++		if (!tok || kstrtou16(tok, 10, &reason) != 0)
++			return -EINVAL;
++		if (!strcmp(type, "deauth"))
++			len = wcn3990_raw_tx_craft_deauth(frame, sizeof(frame),
++							  addr1, addr2,
++							  addr3, reason, seq);
++		else
++			len = wcn3990_raw_tx_craft_disassoc(frame,
++							    sizeof(frame),
++							    addr1, addr2,
++							    addr3, reason,
++							    seq);
++	} else if (!strcmp(type, "probe_req")) {
++		if (hdd_wcn3990_parse_mac(hdd_wcn3990_next_token(cursor),
++					  addr3) ||
++		    hdd_wcn3990_parse_mac(hdd_wcn3990_next_token(cursor),
++					  addr1))
++			return -EINVAL;
++		memcpy(addr2, addr3, 6);
++		if (hdd_wcn3990_parse_hexstr(hdd_wcn3990_next_token(cursor),
++					     ssid, sizeof(ssid), &ssid_len))
++			return -EINVAL;
++		len = wcn3990_raw_tx_craft_probe_req(frame, sizeof(frame),
++						     addr1, addr2, addr3,
++						     ssid,
++						     (uint8_t)ssid_len, seq);
++	} else if (!strcmp(type, "beacon")) {
++		if (hdd_wcn3990_parse_mac(hdd_wcn3990_next_token(cursor),
++					  addr2))
++			return -EINVAL;
++		tok = hdd_wcn3990_next_token(cursor);
++		if (!tok || kstrtou8(tok, 10, &channel) != 0)
++			return -EINVAL;
++		if (hdd_wcn3990_parse_hexstr(hdd_wcn3990_next_token(cursor),
++					     ssid, sizeof(ssid), &ssid_len))
++			return -EINVAL;
++		len = wcn3990_raw_tx_craft_beacon(frame, sizeof(frame), addr2,
++						  ssid, (uint8_t)ssid_len,
++						  channel, seq);
++	} else if (!strcmp(type, "rts")) {
++		if (hdd_wcn3990_parse_mac(hdd_wcn3990_next_token(cursor),
++					  addr1) ||
++		    hdd_wcn3990_parse_mac(hdd_wcn3990_next_token(cursor),
++					  addr2))
++			return -EINVAL;
++		len = wcn3990_raw_tx_craft_rts(frame, sizeof(frame), addr1,
++					       addr2);
++	} else if (!strcmp(type, "cts")) {
++		if (hdd_wcn3990_parse_mac(hdd_wcn3990_next_token(cursor),
++					  addr1))
++			return -EINVAL;
++		len = wcn3990_raw_tx_craft_cts(frame, sizeof(frame), addr1);
++	} else if (!strcmp(type, "ack")) {
++		if (hdd_wcn3990_parse_mac(hdd_wcn3990_next_token(cursor),
++					  addr1))
++			return -EINVAL;
++		len = wcn3990_raw_tx_craft_ack(frame, sizeof(frame), addr1);
++	} else if (!strcmp(type, "data")) {
++		if (hdd_wcn3990_parse_mac(hdd_wcn3990_next_token(cursor),
++					  addr1) ||
++		    hdd_wcn3990_parse_mac(hdd_wcn3990_next_token(cursor),
++					  addr2) ||
++		    hdd_wcn3990_parse_mac(hdd_wcn3990_next_token(cursor),
++					  addr3))
++			return -EINVAL;
++		payload = kmalloc(WCN3990_RAW_TX_MAX_FRAME_SIZE, GFP_KERNEL);
++		if (!payload)
++			return -ENOMEM;
++		if (hdd_wcn3990_parse_hexstr(hdd_wcn3990_next_token(cursor),
++					     payload,
++					     WCN3990_RAW_TX_MAX_FRAME_SIZE,
++					     &payload_len)) {
++			kfree(payload);
++			return -EINVAL;
++		}
++		len = wcn3990_raw_tx_craft_data(frame, sizeof(frame), addr1,
++						addr2, addr3, payload,
++						payload_len, seq);
++		kfree(payload);
++	} else {
++		return -EINVAL;
++	}
++	if (len < 0)
++		return len;
++	return wcn3990_raw_tx_submit(adapter, vdev_id, frame, (uint16_t)len,
++				     true, false);
++}
 +
 +/*
 + * hdd_wcn3990_raw_tx_debugfs_write - debugfs write handler for raw TX
@@ -691,6 +1124,8 @@ index d64177f..96c3aa4 100644
 + * is stripped before submission.
 + *
 + * Example: echo "00 0 1 aabbccdd..." > /sys/kernel/debug/wcn3990_raw_tx
++ * Kernel crafting: echo "craft deauth 00 aabbccddeeff 112233445566 7" \
++ *                  > /sys/kernel/debug/wcn3990_raw_tx
 + *
 + * This is a debug/diagnostic interface only. Raw TX is gated behind the
 + * runtime enable switch (wcn3990_raw_tx_enable) and rate limiting.
@@ -700,7 +1135,7 @@ index d64177f..96c3aa4 100644
 +						size_t count, loff_t *ppos)
 +{
 +	struct wcn3990_raw_tx_adapter *adapter;
-+	char *buf, *cursor;
++	char *buf, *cursor, *tok;
 +	uint8_t vdev_id = 0;
 +	bool no_encrypt = false;
 +	bool no_aggr = false;
@@ -727,10 +1162,16 @@ index d64177f..96c3aa4 100644
 +	buf[count] = '\0';
 +
 +	/* Parse: vdev_id no_encrypt no_aggr <hex bytes...>
-+	 * strsep advances cursor; buf remains the kmalloc base. */
++	 * strsep advances cursor; buf remains the kmalloc base.
++	 * First token "craft" selects kernel packet crafting instead. */
 +	cursor = buf;
-+	cursor = strsep(&cursor, " \t\n");
-+	if (!cursor || kstrtou8(cursor, 16, &vdev_id) != 0) {
++	tok = strsep(&cursor, " \t\n");
++	if (tok && !strcmp(tok, "craft")) {
++		ret = hdd_wcn3990_raw_tx_craft(adapter, &cursor);
++		kfree(buf);
++		return ret ? ret : (ssize_t)count;
++	}
++	if (!tok || kstrtou8(tok, 16, &vdev_id) != 0) {
 +		kfree(buf);
 +		return -EINVAL;
 +	}
