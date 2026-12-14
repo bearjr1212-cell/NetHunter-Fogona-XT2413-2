@@ -1,0 +1,223 @@
+# NetHunter Fogona (XT2413-2) kernel CI build (THROTTLED variant).
+#
+# Same build as build-nethunter-fogona.yml, with compilation throttling:
+# - Manual dispatch only (no push trigger, so it never cancels a running
+#   main build).
+# - Shares the main workflow's concurrency group with
+#   cancel-in-progress: false, so runs queue (one pending) instead of
+#   cancelling in-progress builds.
+# - Make jobs hard-capped at 2 to limit CPU/RAM spikes during LTO links.
+#
+# Mirrors scripts/wsl-bootstrap-and-build.sh + scripts/build-nethunter-aosp-gki.sh:
+# clones the pinned Motorola kernel-msm source (MMI-U1TFS34.100-35-14-1-2),
+# fetches AOSP Clang r450784 (14.0.7), assembles the WLAN driver from the
+# Motorola vendor repos (qcacld-3.0 + qca-wifi-host-cmn + fw-api + platform)
+# under drivers/staging/, applies ALL NetHunter patches from patches/
+# (sorted), merges config/nethunter-fogona-aosp-gki.config.fragment
+# (USB/HID gadget, USB serial + usbmon, Bluetooth dongles, USB WiFi
+# adapters, SDR, CAN, CONFIG_QCA_CLD_WLAN=m), builds Image.gz/Image.lz4 +
+# modules with WLAN_PROFILE=blair_gki_wlan, and uploads
+# dist/fogona-nethunter-<release>.tar.gz as an artifact.
+#
+# Manual runs: Actions tab -> "Build NetHunter Fogona Kernel" -> Run workflow.
+# Pushes to main touching patches/, config/, the build script, or this file
+# also trigger it. No flashing/reboot is performed.
+#
+# NOTE: the `runner` context is not available in job-level `env:`, so paths
+# below use $HOME inside step shells instead of ${{ runner.temp }}.
+
+name: Build NetHunter Fogona Kernel (Throttled)
+
+on:
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: "Parallel build jobs (throttle cap: max 2; 0 or invalid = 2)"
+        required: false
+        default: "2"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fogona-build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Kernel 5.15.167 + modules (Fogona)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Free disk space (build requires >= 20 GiB)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
+                     /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
+          sudo apt-get clean || true
+          df -h .
+
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y bc bison build-essential ccache curl flex \
+            git libelf-dev libssl-dev lz4 pahole perl python3 rsync unzip zip zstd
+
+      - name: Cache AOSP Clang r450784 tarball
+        uses: actions/cache@v4
+        with:
+          path: ~/android/toolchains/clang-r450784d-android-13.0.0_r84.tar.gz
+          key: clang-r450784d-android-13.0.0_r84-v2
+
+      - name: Fetch AOSP Clang r450784 (14.0.7)
+        run: |
+          # Upstream publishes only the 'd' iteration of build 450784 at
+          # android-13.0.0_r82..r84 (no clang-r450784e dir exists there);
+          # d/e are packaging iterations of the same LLVM 14.0.7 build.
+          # Extract it and symlink it under the historical r450784e name
+          # so the build script paths stay unchanged.
+          TOOLCHAIN_ROOT="$HOME/android/toolchains"
+          TOOLCHAIN_DIR="$TOOLCHAIN_ROOT/clang-r450784e/bin"
+          TARBALL="$TOOLCHAIN_ROOT/clang-r450784d-android-13.0.0_r84.tar.gz"
+          mkdir -p "$TOOLCHAIN_ROOT/clang-r450784d"
+          if [ ! -x "$TOOLCHAIN_DIR/clang" ]; then
+            if [ ! -s "$TARBALL" ]; then
+              curl -fL --retry 3 -o "$TARBALL" \
+                "https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86/+archive/refs/tags/android-13.0.0_r84/clang-r450784d.tar.gz"
+            fi
+            tar -xzf "$TARBALL" -C "$TOOLCHAIN_ROOT/clang-r450784d"
+            ln -sfn "$TOOLCHAIN_ROOT/clang-r450784d" "$TOOLCHAIN_ROOT/clang-r450784e"
+          fi
+          "$TOOLCHAIN_DIR/clang" --version | head -n 1
+
+      - name: Fetch Motorola kernel source (pinned tag)
+        run: |
+          KERNEL_SRC="$HOME/fogona-build/kernel-msm"
+          mkdir -p "$(dirname "$KERNEL_SRC")"
+          git clone --depth 1 --branch MMI-U1TFS34.100-35-14-1-2 \
+            https://github.com/MotorolaMobilityLLC/kernel-msm.git "$KERNEL_SRC"
+          actual="$(git -C "$KERNEL_SRC" rev-parse HEAD)"
+          echo "kernel-msm commit: $actual"
+          [ "$actual" = "27137600953280abe97f7ee5632ae17ffbfdd7a7" ] || \
+            { echo "ERROR: wrong kernel source commit: $actual"; exit 1; }
+          test -f "$KERNEL_SRC/Makefile"
+          test -f "$KERNEL_SRC/arch/arm64/configs/vendor/bengal_GKI.config"
+          test -f "$KERNEL_SRC/arch/arm64/configs/vendor/ext_config/moto-bengal-fogona.config"
+
+      - name: Assemble WLAN driver (qcacld + cmn + fw-api + platform)
+        run: |
+          # kernel-msm does not carry qcacld in-tree; Motorola syncs these
+          # vendor repos into drivers/staging/ (see QCACLD Kbuild:
+          # WLAN_ROOT=drivers/staging/qcacld-3.0, WLAN_FW_API=../fw-api,
+          # WLAN_PLATFORM_INC=../platform/inc, cmn via in-tree symlink).
+          # qcacld/platform pinned at recorded U1TF commits; cmn/fw-api have
+          # no published u1tf branch (exact pin unresolved in audit), so the
+          # coherent android-14 u1tr pair is used - compiler is the arbiter.
+          KERNEL_SRC="$HOME/fogona-build/kernel-msm"
+          STAGING="$KERNEL_SRC/drivers/staging"
+          git clone --depth 1 --branch android-14-release-u1tf34.100-35-5-3-1 \
+            https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qcacld-3.0.git \
+            "$STAGING/qcacld-3.0"
+          qcacld_actual="$(git -C "$STAGING/qcacld-3.0" rev-parse HEAD)"
+          echo "qcacld commit: $qcacld_actual"
+          [ "$qcacld_actual" = "ec0b37417c4c10ca6ce4ab7da5b499623b821275" ] || \
+            { echo "ERROR: wrong qcacld commit: $qcacld_actual"; exit 1; }
+          git clone --depth 1 --branch android-14-release-u1tr34.8-19-11 \
+            https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qca-wifi-host-cmn.git \
+            "$STAGING/qca-wifi-host-cmn"
+          git clone --depth 1 --branch android-14-release-u1tr34.8-19-11 \
+            https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-fw-api.git \
+            "$STAGING/fw-api"
+          git clone --depth 1 --branch android-14-release-u1tf34.100-35-5-3-1 \
+            https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-platform.git \
+            "$STAGING/platform"
+          # In-tree shim: standalone Makefile targets external (M=) builds;
+          # kernel builds use Kbuild (it declares obj-$(CONFIG_QCA_CLD_WLAN)).
+          printf '%s\n' 'include $(src)/Kbuild' > "$STAGING/qcacld-3.0/Makefile"
+          # Staging hooks so CONFIG_QCA_CLD_WLAN exists and builds.
+          printf '\nsource "drivers/staging/qcacld-3.0/Kconfig"\n' >> "$STAGING/Kconfig"
+          printf 'obj-$(CONFIG_QCA_CLD_WLAN) += qcacld-3.0/\n' >> "$STAGING/Makefile"
+          test -d "$STAGING/qcacld-3.0/core/dp/txrx"
+          test -d "$STAGING/qca-wifi-host-cmn/umac"
+          test -d "$STAGING/fw-api"
+          ls "$STAGING"
+
+      - name: Apply all NetHunter patches
+        run: |
+          KERNEL_SRC="$HOME/fogona-build/kernel-msm"
+          cd "$KERNEL_SRC/drivers/staging/qcacld-3.0"
+          shopt -s nullglob
+          patches=( "$GITHUB_WORKSPACE"/patches/*.patch )
+          echo "Applying ${#patches[@]} NetHunter patches:"
+          printf '  %s\n' "${patches[@]##*/}"
+          for p in "${patches[@]}"; do
+            echo "== $(basename "$p") =="
+            patch -p1 --forward --batch < "$p" || { echo "ERROR: failed to apply $p" >&2; exit 1; }
+          done
+          git -C "$KERNEL_SRC" status --short -- drivers/staging/qcacld-3.0 | head -60
+          ls -l core/dp/txrx/ol_tx_raw.* || true
+
+      - name: Build kernel + modules
+        env:
+          JOBS_IN: ${{ inputs.jobs }}
+        run: |
+          set -o pipefail
+          KERNEL_SRC="$HOME/fogona-build/kernel-msm"
+          export CLANG_BIN="$HOME/android/toolchains/clang-r450784e/bin"
+          # Throttle: hard-cap parallel jobs at 2 (invalid/0 also -> 2).
+          case "$JOBS_IN" in
+            ''|0|*[!0-9]*) export JOBS=2 ;;
+            *) export JOBS=$(( JOBS_IN > 2 ? 2 : JOBS_IN )) ;;
+          esac
+          echo "Building with JOBS=$JOBS"
+          uname -a; free -h; df -h .
+          bash scripts/build-nethunter-aosp-gki.sh "$KERNEL_SRC" "$GITHUB_WORKSPACE/out-fogona-aosp-gki" 2>&1 | tee build.log
+
+      - name: Verify NetHunter features in resolved config
+        if: success()
+        run: |
+          CFG=out-fogona-aosp-gki/.config
+          for sym in CONFIG_QCA_CLD_WLAN CONFIG_USB_CONFIGFS_F_HID CONFIG_USB_F_HID \
+                     CONFIG_USB_MON CONFIG_BT_HCIBTUSB CONFIG_RT2800USB \
+                     CONFIG_ATH9K_HTC CONFIG_RTL8XXXU CONFIG_MT7601U \
+                     CONFIG_USB_SERIAL_FTDI_SIO CONFIG_WIREGUARD CONFIG_USB_HACKRF; do
+            if grep -q "^${sym}=[ym]" "$CFG"; then
+              echo "OK   $sym"
+            else
+              echo "::warning::$sym not enabled in resolved .config"
+            fi
+          done
+          if find out-fogona-aosp-gki -name 'ol_tx_raw.o' | grep -q .; then
+            echo "OK   ol_tx_raw.o built (WCN3990 raw TX)"
+          else
+            echo "::warning::ol_tx_raw.o not found - check WLAN profile/defconfig wiring"
+          fi
+
+      - name: Upload build artifacts
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fogona-nethunter-5.15.167-android13-8-throttled
+          path: dist/fogona-nethunter-*.tar.gz
+          retention-days: 14
+          if-no-files-found: error
+
+      - name: Upload build log + config (on failure)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fogona-build-log
+          path: |
+            build.log
+            out-fogona-aosp-gki/.config
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Summary
+        if: success()
+        run: |
+          ls -lh dist/
+          sha256sum dist/fogona-nethunter-*.tar.gz
