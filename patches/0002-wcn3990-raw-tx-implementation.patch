@@ -29,7 +29,7 @@ index ac011e0..f75655c 100644
  CONFIG_WLAN_FEATURE_BIG_DATA_STATS=y
 diff --git a/core/dp/txrx/ol_tx_raw.c b/core/dp/txrx/ol_tx_raw.c
 new file mode 100644
-index 0000000..2e557a9
+index 0000000..dc2d720
 --- /dev/null
 +++ b/core/dp/txrx/ol_tx_raw.c
 @@ -0,0 +1,437 @@
@@ -458,7 +458,7 @@ index 0000000..2e557a9
 + *
 + * Return: 0 on success
 + */
-+int __init wcn3990_raw_tx_early_init(void)
++int wcn3990_raw_tx_early_init(void)
 +{
 +	return wcn3990_raw_tx_init(&g_wcn3990_raw_tx_adapter, 0);
 +}
@@ -466,7 +466,7 @@ index 0000000..2e557a9
 +/*
 + * wcn3990_raw_tx_early_exit - early cleanup called at module unload
 + */
-+void __exit wcn3990_raw_tx_early_exit(void)
++void wcn3990_raw_tx_early_exit(void)
 +{
 +	wcn3990_raw_tx_deinit(&g_wcn3990_raw_tx_adapter);
 +}
@@ -616,8 +616,45 @@ index 0000000..75dff2d
 +int wcn3990_raw_tx_validate_frame(const uint8_t *data, uint16_t len);
 +
 +#endif /* _OL_TX_RAW__H_ */
+diff --git a/core/hdd/src/wlan_hdd_main.c b/core/hdd/src/wlan_hdd_main.c
+index db4d35f..9f41872 100644
+--- a/core/hdd/src/wlan_hdd_main.c
++++ b/core/hdd/src/wlan_hdd_main.c
+@@ -17629,6 +17629,9 @@ static void __hdd_op_unprotect_cb(void *sync, const char *func)
+ int hdd_init(void)
+ {
+ 	QDF_STATUS status;
++#ifdef CONFIG_WCN3990_RAW_TX
++	int ret;
++#endif
+ 
+ 	status = cds_init();
+ 	if (QDF_IS_STATUS_ERROR(status)) {
+@@ -17648,6 +17651,12 @@ int hdd_init(void)
+ 	hdd_register_debug_callback();
+ 	wlan_roam_debug_init();
+ 
++#ifdef CONFIG_WCN3990_RAW_TX
++	ret = hdd_wcn3990_raw_tx_init();
++	if (ret)
++		hdd_warn("WCN3990 raw TX init failed: %d", ret);
++#endif
++
+ 	return 0;
+ }
+ 
+@@ -17660,6 +17669,9 @@ int hdd_init(void)
+  */
+ void hdd_deinit(void)
+ {
++#ifdef CONFIG_WCN3990_RAW_TX
++	hdd_wcn3990_raw_tx_exit();
++#endif
+ 	wlan_roam_debug_deinit();
+ 
+ #ifdef WLAN_LOGGING_SOCK_SVC_ENABLE
 diff --git a/core/hdd/src/wlan_hdd_rx_monitor.c b/core/hdd/src/wlan_hdd_rx_monitor.c
-index d64177f..d584f87 100644
+index d64177f..96c3aa4 100644
 --- a/core/hdd/src/wlan_hdd_rx_monitor.c
 +++ b/core/hdd/src/wlan_hdd_rx_monitor.c
 @@ -22,11 +22,14 @@
@@ -635,11 +672,12 @@ index d64177f..d584f87 100644
  
  void hdd_rx_monitor_callback(ol_osif_vdev_handle context,
  				qdf_nbuf_t rxbuf,
-@@ -116,3 +119,156 @@ int hdd_disable_monitor_mode(void)
+@@ -116,3 +119,187 @@ int hdd_disable_monitor_mode(void)
  
  	return cdp_reset_monitor_mode(soc, OL_TXRX_PDEV_ID, false);
  }
 +
++#ifdef CONFIG_WCN3990_RAW_TX
 +static struct dentry *g_wcn3990_raw_tx_dentry;
 +
 +/*
@@ -648,6 +686,9 @@ index d64177f..d584f87 100644
 + * Accepts a hex-encoded 802.11 frame and submits it through the
 + * WCN3990 raw TX adapter. Format:
 + *   <vdev_id_hex> <no_encrypt:0|1> <no_aggr:0|1> <hex_frame_bytes>
++ * Hex bytes may be continuous (aabbcc...) or space separated
++ * (aa bb cc). A leading radiotap header (802.11 injection format)
++ * is stripped before submission.
 + *
 + * Example: echo "00 0 1 aabbccdd..." > /sys/kernel/debug/wcn3990_raw_tx
 + *
@@ -685,42 +726,67 @@ index d64177f..d584f87 100644
 +	}
 +	buf[count] = '\0';
 +
-+	/* Parse: vdev_id no_encrypt no_aggr <hex bytes...> */
-+	cursor = strsep(&buf, " \t\n");
++	/* Parse: vdev_id no_encrypt no_aggr <hex bytes...>
++	 * strsep advances cursor; buf remains the kmalloc base. */
++	cursor = buf;
++	cursor = strsep(&cursor, " \t\n");
 +	if (!cursor || kstrtou8(cursor, 16, &vdev_id) != 0) {
 +		kfree(buf);
 +		return -EINVAL;
 +	}
 +
-+	cursor = strsep(&buf, " \t\n");
++	cursor = strsep(&cursor, " \t\n");
 +	if (!cursor || kstrtobool(cursor, &no_encrypt) != 0) {
 +		kfree(buf);
 +		return -EINVAL;
 +	}
 +
-+	cursor = strsep(&buf, " \t\n");
++	cursor = strsep(&cursor, " \t\n");
 +	if (!cursor || kstrtobool(cursor, &no_aggr) != 0) {
 +		kfree(buf);
 +		return -EINVAL;
 +	}
 +
-+	/* Parse hex frame bytes */
-+	while ((cursor = strsep(&buf, " \t\n")) != NULL) {
++	/* Parse hex frame bytes: decode hex pairs from the remainder,
++	 * accepting both continuous hex and space-separated bytes. */
++	while (cursor && *cursor) {
 +		unsigned int byte;
-+		if (*cursor == '\0')
-+			continue;
-+		if (frame_len >= WCN3990_RAW_TX_MAX_FRAME_SIZE) {
++		char tmp[3];
++
++		while (*cursor == ' ' || *cursor == '\t' || *cursor == '\n' ||
++		       *cursor == '\r')
++			cursor++;
++		if (!*cursor)
++			break;
++		if (frame_len >= WCN3990_RAW_TX_MAX_FRAME_SIZE ||
++		    !isxdigit((unsigned char)cursor[0]) ||
++		    !isxdigit((unsigned char)cursor[1])) {
 +			kfree(buf);
 +			return -EINVAL;
 +		}
-+		if (kstrtouint(cursor, 16, &byte) != 0) {
++		tmp[0] = cursor[0];
++		tmp[1] = cursor[1];
++		tmp[2] = '\0';
++		if (kstrtouint(tmp, 16, &byte) != 0) {
 +			kfree(buf);
 +			return -EINVAL;
 +		}
 +		frame[frame_len++] = (uint8_t)byte;
++		cursor += 2;
 +	}
 +
 +	kfree(buf);
++
++	/* Strip a leading radiotap header (802.11 injection format):
++	 * version 0, pad 0, little-endian total header length. */
++	if (frame_len >= 8 && frame[0] == 0 && frame[1] == 0) {
++		uint16_t rt_len = frame[2] | (frame[3] << 8);
++
++		if (rt_len >= 8 && rt_len < frame_len) {
++			memmove(frame, frame + rt_len, frame_len - rt_len);
++			frame_len -= rt_len;
++		}
++	}
 +
 +	ret = wcn3990_raw_tx_submit(adapter, vdev_id, frame, frame_len,
 +				    no_encrypt, no_aggr);
@@ -792,17 +858,18 @@ index d64177f..d584f87 100644
 +
 +	wcn3990_raw_tx_disable(adapter);
 +}
++
++#endif /* CONFIG_WCN3990_RAW_TX */
 diff --git a/core/hdd/src/wlan_hdd_rx_monitor.h b/core/hdd/src/wlan_hdd_rx_monitor.h
-index d3b96d8..3d20ce6 100644
+index d3b96d8..9c6e2ed 100644
 --- a/core/hdd/src/wlan_hdd_rx_monitor.h
 +++ b/core/hdd/src/wlan_hdd_rx_monitor.h
-@@ -81,6 +81,9 @@ static inline int hdd_disable_monitor_mode(void)
- 	return 0;
- }
+@@ -83,5 +83,8 @@ static inline int hdd_disable_monitor_mode(void)
+ 
+ #endif /* FEATURE_MONITOR_MODE_SUPPORT */
  
 +int hdd_wcn3990_raw_tx_init(void);
 +void hdd_wcn3990_raw_tx_exit(void);
 +
- #endif /* FEATURE_MONITOR_MODE_SUPPORT */
- 
  #endif /* __WLAN_HDD_RX_MONITOR_H */
+ 
