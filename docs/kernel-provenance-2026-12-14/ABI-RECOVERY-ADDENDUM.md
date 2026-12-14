@@ -40,3 +40,9 @@ The live kheaders archive provides the generated headers and kernel source heade
 4. Matching FW-API and host-common revisions for any QCACLD diagnostic changes.
 
 No module was installed, unloaded, or reloaded. No kernel/firmware/radio setting was changed, and no RF transmission was performed.
+
+## Module-load acceptance anomaly
+
+The live config has `CONFIG_MODVERSIONS=y`, but `# CONFIG_MODULE_FORCE_LOAD is not set`. The currently loaded `wlan` and `cfg80211` modules both have 5.15.185 vermagic while the running kernel is 5.15.167. Both loaded module images match their installed files by GNU build ID. This confirms image identity but leaves the load-acceptance path unexplained. The captured dmesg window did not retain the original module insertion/verification messages, and no init script reference establishing a force-load flag was found in the checked locations. Do not assume forced loading, ignored version checks, or CRC compatibility without the original load-time evidence.
+
+The WLAN module's `__versions` section contains 447 imported symbol CRC records. Its `module_layout` CRC is `0x000000000222dd63`. The kernel's matching exported CRC is still unavailable, so the module's acceptance cannot be explained from current evidence. `CONFIG_MODULE_FORCE_LOAD` is disabled in the live config; this makes obtaining the original module-loader logs, vendor init/first-stage loader implementation, and exact module packaging/build metadata especially important.
