@@ -1,0 +1,21 @@
+MotorolaMobilityLLC/kernel-msm @ android-14-release-u1tfs34.100-35-14-1-2
+branch commit: 27137600953280abe97f7ee5632ae17ffbfdd7a7
+
+build.config.msm.bengal SHA: a3dd53612943f79edfe68e2ef6e42b5421dbd3e1
+build.config.msm.common SHA: 8b85ff7360f1d58efe9f21b1a5763161e8cd4b39
+build.config.msm.gki SHA: 1bfbcdfc59e5a40bdbc85e6bfbdee39d62ebc806
+build.config.moto SHA: 8b0c5724b8ba59ab989ac183ce80634221f0e244
+build.config.common SHA: 11d92f962b4c36967a1eec8f21f35a4ec1bdc01a
+build.config.aarch64 SHA: 8e20ee71afe9a1d48029715a074c7f7130b3888a
+arch/arm64/configs/gki_defconfig SHA: 96e682f59a84918152f6936bfbdee39d62ebc806
+vendor/bengal_GKI.config SHA: 02028e54a3f65500967ccbc19a454c27580f0f4c
+vendor/bengal_consolidate.config SHA: 85473474b154c33a4e4b08c24a23c076f0054efc
+vendor/ext_config/moto-bengal.config SHA: f7f67f1ed3705b122d8e2b044cafc71447897885
+vendor/ext_config/moto-bengal-fogona.config SHA: a9dc997944568cdc3852958f57fe864229f0452a
+vendor/ext_config/debug-bengal.config SHA: bcb15f5dc8acb9b4c1156089d4f7e2f312e313b5
+vendor/ext_config/moto-bengal-gki.config SHA: 02a857855afb9e4f9717f7cdf06a22e9d6278a39
+
+Separate ACK common checkout input (not in Motorola tree):
+common/arch/arm64/configs/consolidate.fragment
+ACK base commit known from kernel release: c45ba1d7a722df9b2fd64bd066ce3795245d725d
+Exact original multi-repo manifest/checkout not recovered.

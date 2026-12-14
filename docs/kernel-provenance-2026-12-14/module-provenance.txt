@@ -1,0 +1,29 @@
+loaded modules:
+wlan 12980224 0 - Live 0x0000000000000000 (OE)
+icnss2 200704 1 wlan, Live 0x0000000000000000 (OE)
+wlan_firmware_service 81920 1 icnss2,[permanent], Live 0x0000000000000000 (OE)
+cnss_prealloc 20480 2 wlan,icnss2, Live 0x0000000000000000 (OE)
+cnss_nl 20480 1 wlan, Live 0x0000000000000000 (OE)
+cnss_utils 32768 2 wlan,btpower, Live 0x0000000000000000 (OE)
+cfg80211 1466368 1 wlan, Live 0x0000000000000000 (E)
+wlan loaded build-id:
+ 04 00 00 00 14 00 00 00 03 00 00 00 47 4e 55 00
+ fd 9e 1b 6b 53 f1 90 50 e9 e4 c3 62 b5 fa 88 1d
+ 66 3e be 7d
+kernel build-id:
+ 06 00 00 00 01 00 00 00 00 01 00 00 4c 69 6e 75
+ 78 00 00 00 00 00 00 00 06 00 00 00 04 00 00 00
+ 01 01 00 00 4c 69 6e 75 78 00 00 00 01 00 00 00
+ 04 00 00 00 14 00 00 00 03 00 00 00 47 4e 55 00
+ 8d df 9b 35 4b ca 5c 62 88 37 a0 78 ef 62 dc bc
+ 1c 0f 0c 35
+disk module metadata:
+depends:        icnss2,cfg80211,cnss_prealloc,cnss_nl,cnss_utils
+name:           wlan
+vermagic:       5.15.185-12424-gae34a7a07628 SMP preempt mod_unload modversions aarch64
+disk module sha256:
+5b32ce0cad16707eab744993f0b61971272bed5d6697930fe88c875b9bd42320  /vendor_dlkm/lib/modules/qca_cld3_wlan.ko
+module load-list entry:
+138:cfg80211.ko
+223:qca_cld3_wlan.ko
+228:icnss2.ko
