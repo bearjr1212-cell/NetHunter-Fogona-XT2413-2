@@ -1,0 +1,12 @@
+0e2e340189fc7c1757b630661b7603336ffa7db636a172ff3c5ce38e894a3d96  ./DEVICE-PULL-STATUS.md
+80704710d734366aa128c5cfb21e347b82f6ae436eec35887c2712cef8739659  ./kernel-evidence/build-target.env
+7dc280a84b639d7c0b2788b4ca043bc1049a91e58395fb4ac9eb9d664d76de19  ./kernel-evidence/kernel-source-match-audit-2026-12-13.md
+ecb59df62ec292d7ab405a2ab481eeb6ce496db473d00edc4ee1f8d6d1e7cc73  ./kernel-evidence/live-device.config
+e07193073f2e0a08170c2413747047b4502c174b130c780f9437217b3f6a9324  ./kernel-evidence/live-vs-candidate-diff.txt
+34b97f29aa0325ed4bc36d26207d5f2c0ac654a228db6667013d55e4f6b9e230  ./kernel-evidence/toolchain-audit.md
+e0688667db0ace82ab56df2e03f3660048c9cfbbad3993aaf6d94a083af60403  ./wlan-evidence/htt-version-diagnostic.patch
+852fa7366f984c9e463dd09f06b39d7361f3e92779064f55e5da5d2b4a119893  ./wlan-evidence/injection-research-update-2026-12-13-r4.md
+14a9a6a7a106afbe35e0911f5c1d308bc7aa1a64d1495e1a5619ffbc7f2fa855  ./wlan-evidence/wcn3990-driver-audit.md
+ad34a76f6cceba43195c60fd4bc3e45b45c8c1a40f7147cca8cfed2d81ecdd6c  ./wlan-evidence/wcn3990-monitor-validation.md
+3eb1086b35eda6ac05b09da3bfe6921001fc71f5f7766c118f82d001cddd0016  ./wlan-evidence/wcn3990-patch-readiness.md
+89bfef1f534fccdbd980244492429f1b0db431d01202c0566b8999abc065f9a4  ./wlan-evidence/wcn3990-runtime-state.md
