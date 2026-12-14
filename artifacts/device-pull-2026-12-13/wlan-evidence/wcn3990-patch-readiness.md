@@ -19,3 +19,14 @@ Runtime evidence:
 - Binary strings confirm monitor-mode entry/exit code and WMI management-frame injection code.
 - The same module reports that adding a monitor interface is unsupported and that its injection path supports management frames only. Full raw data injection is not established.
 - No runtime test was run because `iw`/aircrack-ng tools are absent, and the Wi-Fi interface was not reconfigured.
+
+## Checklist status — 2026-12-14
+
+1. **Matching WLAN source revisions — unresolved.** The public QCACLD (`ec0b37417c4c10ca6ce4ab7da5b499623b821275`) and WLAN-platform (`35b04fa7f9772b243c379ea6aa1b53c08d4be3b3`) U1TF branch heads are nearby candidates, not proven U1TFS `-1-14` pins. The installed `cmn:` Change-ID occurs on at least two public host-common commits, `3e62b8084b54069be7d208fa7638d1114cebce55` and `63afef9dbc71b180eddc3fc1349f639fdb8aceee`; the matching FW-API revision is unavailable.
+2. **Kernel/KMI comparison — partial.** The available `-1-2` kernel candidate shares Linux `5.15.167` with the device, but no exact `-1-14` build output, `Module.symvers`, or pinned source manifest is available. Existing comparisons show 191 matching `cfg80211.ko` GKI CRCs and 366 matching `qca_cld3_wlan.ko` GKI CRCs, with no mismatches in those listed symbols; 81 WLAN imports remain outside the compared GKI ABI set.
+3. **GKI export/protected-symbol and signing validation — partial.** The available source only supports a reconstructed 2,799-symbol whitelist, not the exact generated `-1-14` list. The captured live config has `CONFIG_MODULE_SIG_PROTECT=y`, `CONFIG_MODULE_SIG_ALL=y`, and `CONFIG_MODULE_SIG_FORCE` unset; the candidate config differs (`CONFIG_MODULE_SIG_ALL=n`). Exact protected/export lists and target signing inputs are not available.
+4. **Separate source branch and isolated module package — not performed.** No driver changes or module build were made; exact dependencies, build output, and pinned Clang r450784e are missing. No raw-frame injection module is being built or packaged.
+5. **New-versus-loaded module comparison — blocked.** There is no new module to compare. The inspected on-disk WLAN module reports vermagic `5.15.185-12424-gae34a7a07628`, unlike the running `5.15.167` kernel; its byte identity with the loaded module is not proven. The runtime HTT negotiation values are also unavailable.
+6. **Rollback preservation — partially evidenced.** Device-local hashes are recorded for boot partitions and WLAN firmware/board data, and no active files were changed. Those binary backups are not present in this checkout; a separate rollback copy of the vendor WLAN module was not independently verified here.
+
+**Disposition:** static provenance and compatibility evidence only. Do not build, package, replace, or load a WLAN module until the exact source/dependency and kernel ABI inputs are recovered.

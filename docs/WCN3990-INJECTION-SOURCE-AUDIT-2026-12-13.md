@@ -5,7 +5,7 @@
 This is a source-level audit only. It does not transmit frames, load a module, change firmware, or alter device partitions.
 
 - QCACLD: `MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qcacld-3.0`, branch `android-14-release-u1tf34.100-35-5-3-1`, commit `ec0b37417c4c10ca6ce4ab7da5b499623b821275`.
-- Host-common: `MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qca-wifi-host-cmn`, fingerprint-matched commit `63afef9dbc71b180eddc3fc1349f639fdb8aceee`, Change-Id `Ic393d699a208bb54ff645bd8d2424b84becf5543`.
+- Host-common: `MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qca-wifi-host-cmn`; Change-Id `Ic393d699a208bb54ff645bd8d2424b84becf5543` occurs on at least two public commit variants (`3e62b8084b54069be7d208fa7638d1114cebce55` and `63afef9dbc71b180eddc3fc1349f639fdb8aceee`). Neither is proven to be the U1TFS manifest pin.
 - Firmware API checkout remains unresolved; exact U1TFS dependency lock not recovered.
 
 ## Confirmed raw TX machinery in the legacy OL datapath

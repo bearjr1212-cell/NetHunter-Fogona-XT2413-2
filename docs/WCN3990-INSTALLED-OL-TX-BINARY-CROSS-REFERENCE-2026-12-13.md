@@ -4,7 +4,7 @@ Date: 2026-12-13
 
 ## Scope and confidence
 
-This report examines the on-device file `/vendor_dlkm/lib/modules/qca_cld3_wlan.ko` and compares its AArch64 disassembly with the recovered QCACLD source checkout at `/data/local/tmp/wlan-src/qcacld` (device-family branch `android-14-release-u1tf34.100-35-5-3-1`, commit `ec0b37417c4c10ca6ce4ab7da5b499623b821275`). The matching host-common fingerprint checkout is at `/data/local/tmp/wlan-src/host-cmn`, commit `63afef9dbc71b180eddc3fc1349f639fdb8aceee`.
+This report examines the on-device file `/vendor_dlkm/lib/modules/qca_cld3_wlan.ko` and compares its AArch64 disassembly with the recovered QCACLD source checkout at `/data/local/tmp/wlan-src/qcacld` (device-family branch `android-14-release-u1tf34.100-35-5-3-1`, commit `ec0b37417c4c10ca6ce4ab7da5b499623b821275`). The host-common checkout at `/data/local/tmp/wlan-src/host-cmn`, commit `63afef9dbc71b180eddc3fc1349f639fdb8aceee`, is one public commit carrying the module's `cmn:` Change-ID; a second public commit carries the same Change-ID, so this checkout is not proven to be the exact U1TFS dependency.
 
 This is a binary/source cross-reference, not a proof that the loaded module is byte-identical to the on-disk file, nor a proof of successful over-the-air transmission. The module's on-disk vermagic is `5.15.185-12424-gae34a7a07628`; the running kernel is `5.15.167-android13-8-00004-gc45ba1d7a722-ab13116688`. The live module's `/sys/module/wlan/scmversion` matches the on-disk module's `g1cf1a5c7cecc`, but this alone does not establish byte identity.
 

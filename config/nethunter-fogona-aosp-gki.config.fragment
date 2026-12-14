@@ -47,7 +47,8 @@ CONFIG_BT_HCIBPA10X=y
 CONFIG_BT_HCIUART_3WIRE=y
 
 # =============================================================================
-# 5. Wi-Fi: external USB adapters (monitor mode / injection)
+# 5. Wi-Fi: external USB adapters (monitor-mode receive; driver dependent)
+# These options select drivers; they do not add raw 802.11 TX support.
 # =============================================================================
 CONFIG_WLAN_VENDOR_RALINK=y
 CONFIG_RT2X00=m

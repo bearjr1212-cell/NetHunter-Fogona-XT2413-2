@@ -140,6 +140,33 @@ Both Fogona board-data variants are present. This inspection did not establish w
 
 The firmware build string is useful for identifying the payload generation, but it does not expose the source revision of the host's `fw-api` headers. The firmware's internal HTT/WMI version negotiation values still need a boot-time log or a supported runtime diagnostic.
 
+## Public -1-21 archive comparison — 2026-12-14
+
+The Lolinet RETUS mirror lists the XT2413-2 factory archive `XT2413-2_FOGONA_RETUS_14_U1TFS34.100-35-14-1-21_subsidy-DEFAULT_regulatory-DEFAULT_cid50_CFC.xml.zip` (4,752,464,682 bytes). VioletOS documents its archive SHA-256 as `4526020e38b50bf4d4916c290b28fd38518c57c25cfe6d52ee28c1cedfc5d99f` and provides an extractor for its WLAN firmware:
+
+- Mirror directory: https://mirrors.lolinet.com/firmware/lenomola/2024/fogona/official/RETUS/
+- Extraction source: https://github.com/Immortal-Protocols/VioletOS/blob/main/targets/moto-g-play-2024/extract_wlan.py
+- Archive details: https://github.com/Immortal-Protocols/VioletOS/blob/main/targets/moto-g-play-2024/README.md
+
+Rather than downloading the full archive, the `radio.img` ZIP member was fetched with HTTP range requests. Its extracted 98,363,136-byte image matched the extractor's pinned SHA-256 `0030f0def1307c2b9c831f6ad907b2ed79269341aca48dba2d9cd9fb35218e5f`. Read-only extraction of its modem filesystem found:
+
+| File | Candidate -1-21 size | Candidate SHA-256 | Comparison with recorded device -1-14 |
+|---|---:|---|---|
+| `wlanmdsp.mbn` | 3,820,116 bytes | `8b0c00b5c14725c8a51f737dc0bdbdae221b4ab040baf12f2d9f0ba275a7910e` | Different from 3,820,064-byte device file (`5f4144b03741c7b2d06af47e4de458feaea732c43220576c38c8b945efb537df`); candidate build string is `WLAN.HL.3.2.4-01161-QCAHLSWMTPLZ-1.82754.6`, versus device `.5`. |
+| `bdwlan_fogona_ipa.bin` | 26,328 bytes | `962b5a6829190ba8b64c84d41c29248571e8bf7ec778d5f162cc5cfaba86a686` | Hash matches the recorded device file. |
+| `bdwlan_fogona_epa.bin` | 26,328 bytes | `411677bd19a34eb9baba36ee5a70ac4b2192cad422defeb912bfae5422c87b8d` | Hash matches the recorded device file. |
+| `regdb.bin` | 19,348 bytes | `cb0eb41653dea5dd3766bc6766e666dfd3c15653ab596b8a5324056b36327b8e` | Hash matches the recorded device file. |
+
+This confirms the online package contains exact copies of the recorded board-data and regulatory files, but its WLAN DSP firmware is a newer/different build and is not a substitute for the installed -1-14 firmware. The mirror listing did not include the exact installed `U1TFS34.100-35-14-1-14` archive. The online -1-21 candidate still does not identify the host `fw-api` commit or establish raw-TX support. The archive was not downloaded in full; extracted files were temporary and no device or repository firmware binaries were changed.
+
+## Public vendor-source extract search — 2026-12-14
+
+The public Motorola QCACLD source branch is also mirrored at https://github.com/thecapibara/vendor-qcom-opensource-wlan-qcacld-3.0/tree/android-14-release-u1tf34.100-35-5-3-1, commit `ec0b37417c4c10ca6ce4ab7da5b499623b821275`. Its `api` and `cmn` entries are symbolic links to sibling `../fw-api` and `../qca-wifi-host-cmn` repositories; those dependencies are not included in that source extract.
+
+A community SM6225 modules aggregate contains a FW-API tree at https://github.com/naf419/android_kernel_motorola_sm6225-5.15-modules/tree/lineage-24.0/qcom/opensource/wlan/fw-api. The `fw/htt.h` history identifies its API source as Qualcomm CodeLinaro KAILUA imports, including merge commit `f347b319f0e646edb2c52c0502644937e7f88e4f` (`LA.VENDOR.13.2.0.r1-27000-KAILUA.QSSI16.0`). This is a comparative source extract, not a Motorola U1TFS dependency pin.
+
+The public Motorola FW-API repository has no U1TF/U1TFS/Fogona branch or tag, and public searches found no U1TFS manifest entry pinning another FW-API commit. Thus, these source extracts provide inspectable API candidates but do not recover the exact host FW-API revision for the installed module.
+
 ## What is still required to call the contract exact
 
 1. Recover the original U1TFS `.repo/manifest.xml`, `repo manifest -r`, CI dependency lock, or build workspace pin for `vendor-qcom-opensource-wlan-fw-api`.

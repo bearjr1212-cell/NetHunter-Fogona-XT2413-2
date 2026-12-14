@@ -48,9 +48,11 @@ Use the exact kernel output tree/config, matching FW-API headers, host-common ch
 
 The patch was applied to the phone's source checkout and `git diff --check` passed. It has **not** been compiled or installed, and no target HTT version has yet been read.
 
-The current QCACLD checkout's `api` symlink resolves to `/data/local/tmp/wlan-src/fw-api`, which is absent. The exact U1TFS FW-API revision remains unrecovered. No kernel source/output tree or `Module.symvers` is present in the phone workspace. The available Termux compiler is Clang 21.1.8, not the Motorola-pinned Clang 14 toolchain. The known host-common checkout is commit `63afef9dbc71b180eddc3fc1349f639fdb8aceee`, whose branch identity is U1TGN rather than a proven U1TFS manifest pin.
+On 2026-12-14, the same guarded logging block was applied to the repository's archived QCACLD research tree at `artifacts/device-work-2026-12-13/wcn3990-research/motorola-qcacld-u1tf/tree/core/dp/htt/htt_t2h.c`. The repository `git diff --check` passes. This copy also remains unbuilt; no device module or live radio state was changed.
 
-Consequently, building now would not be an ABI-matched diagnostic build. Do not install this module on the live device. Once the matching build inputs are recovered, build the diagnostic module in an isolated output directory, verify its vermagic/config and symbol versions against the target kernel, then load it only in a controlled test setup. Retrieve the kernel log with:
+The current QCACLD checkout's `api` symlink resolves to `/data/local/tmp/wlan-src/fw-api`, which is absent. The exact U1TFS FW-API revision remains unrecovered. No kernel source/output tree or `Module.symvers` is present in the phone workspace. The available Termux compiler is Clang 21.1.8, not the Motorola-pinned Clang 14 toolchain. The available host-common checkout `63afef9dbc71b180eddc3fc1349f639fdb8aceee` is one of two public commits carrying the same Change-ID; neither is proven to be the U1TFS manifest pin.
+
+Consequently, building now would not be an ABI-matched diagnostic build. The host-common Change-ID also appears on two different public commits, so the recorded `63afef9dbc71b180eddc3fc1349f639fdb8aceee` checkout is only one candidate, not an exact manifest match. Do not install this module on the live device. Retrieve the kernel log with:
 
 ```sh
 su -c 'dmesg | grep WCN3990_HTT_VERSION_DIAG'
