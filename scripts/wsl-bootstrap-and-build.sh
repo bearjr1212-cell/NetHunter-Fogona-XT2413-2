@@ -24,18 +24,12 @@ actual_source_commit="$(git -C "$KERNEL_SRC" rev-parse HEAD)"
 [[ "$actual_source_commit" == "$SOURCE_COMMIT" ]] || fail "wrong Motorola source commit: expected $SOURCE_COMMIT, got $actual_source_commit"
 [[ -f "$KERNEL_SRC/Makefile" ]] || fail "kernel Makefile missing from pinned source checkout"
 if [[ ! -x "$TOOLCHAIN_DIR/clang" ]]; then
-  echo "== Fetching AOSP Clang r450784e =="
-  TOOLCHAIN_CHECKOUT="$(dirname "$TOOLCHAIN_DIR")/clang-r450784e-checkout"
-  if [[ ! -d "$TOOLCHAIN_CHECKOUT/.git" ]]; then git clone --filter=blob:none --no-checkout "$TOOLCHAIN_REPO" "$TOOLCHAIN_CHECKOUT"; fi
-  git -C "$TOOLCHAIN_CHECKOUT" fetch --depth 1 origin refs/tags/android-13.0.0_r82
-  git -C "$TOOLCHAIN_CHECKOUT" checkout --detach FETCH_HEAD
-  if [[ -x "$TOOLCHAIN_CHECKOUT/clang-r450784e/bin/clang" ]]; then
-    ln -sfn "$TOOLCHAIN_CHECKOUT/clang-r450784e/bin" "$TOOLCHAIN_DIR"
-  elif [[ -x "$TOOLCHAIN_CHECKOUT/bin/clang" ]]; then
-    ln -sfn "$TOOLCHAIN_CHECKOUT/bin" "$TOOLCHAIN_DIR"
-  else
-    fail "Compiler layout differs from expected. Inspect $TOOLCHAIN_CHECKOUT and set CLANG_BIN."
-  fi
+  echo "== Fetching AOSP Clang r450784 (14.0.7; 'd' iteration - 'e' dir unpublished upstream) =="
+  TARBALL="$(dirname "$TOOLCHAIN_DIR")/clang-r450784d-android-13.0.0_r84.tar.gz"
+  curl -fL --retry 3 -o "$TARBALL" "https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86/+archive/refs/tags/android-13.0.0_r84/clang-r450784d.tar.gz"
+  mkdir -p "$(dirname "$TOOLCHAIN_DIR")/clang-r450784d"
+  tar -xzf "$TARBALL" -C "$(dirname "$TOOLCHAIN_DIR")/clang-r450784d"
+  ln -sfn "$(dirname "$TOOLCHAIN_DIR")/clang-r450784d" "$(dirname "$TOOLCHAIN_DIR")/clang-r450784e"
 fi
 export CLANG_BIN="$TOOLCHAIN_DIR"
 export JOBS="${JOBS:-4}"

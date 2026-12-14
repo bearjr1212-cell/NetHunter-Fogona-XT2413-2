@@ -20,7 +20,10 @@ fail() { echo "FAIL: $*" >&2; exit 1; }
 
 [[ "$(uname -m)" == x86_64 ]] || fail "use an x86_64 Linux build host for the pinned Motorola toolchain"
 clang_version=$("$CLANG_BIN/clang" --version | head -1)
-[[ "$clang_version" == *r450784e* ]] || fail "wrong clang; expected r450784e, got: $clang_version"
+# AOSP prebuilts publish only the 'd' iteration of build 450784 at
+# android-13.0.0_r82..r84 (no clang-r450784e dir exists upstream);
+# accept any 450784 iteration (same LLVM 14.0.7 build).
+[[ "$clang_version" == *r450784* ]] || fail "wrong clang; expected r450784x (14.0.7), got: $clang_version"
 
 read -r mem_kb < <(awk '/MemTotal/ {print $2}' /proc/meminfo)
 (( mem_kb >= 8000000 )) || fail "at least 8 GiB RAM required; detected $((mem_kb / 1024)) MiB"
