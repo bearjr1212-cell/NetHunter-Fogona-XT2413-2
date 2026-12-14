@@ -6,7 +6,7 @@
 # - Shares the main workflow's concurrency group with
 #   cancel-in-progress: false, so runs queue (one pending) instead of
 #   cancelling in-progress builds.
-# - Make jobs hard-capped at 2 to limit CPU/RAM spikes during LTO links.
+# - Make jobs hard-capped at 1 to limit CPU/RAM spikes during LTO links.
 #
 # Mirrors scripts/wsl-bootstrap-and-build.sh + scripts/build-nethunter-aosp-gki.sh:
 # clones the pinned Motorola kernel-msm source (MMI-U1TFS34.100-35-14-1-2),
@@ -32,9 +32,9 @@ on:
   workflow_dispatch:
     inputs:
       jobs:
-        description: "Parallel build jobs (throttle cap: max 2; 0 or invalid = 2)"
+        description: "Parallel build jobs (throttle cap: max 1; 0 or invalid = 1)"
         required: false
-        default: "2"
+        default: "1"
         type: string
 
 permissions:
@@ -176,8 +176,8 @@ jobs:
           export CLANG_BIN="$HOME/android/toolchains/clang-r450784e/bin"
           # Throttle: hard-cap parallel jobs at 2 (invalid/0 also -> 2).
           case "$JOBS_IN" in
-            ''|0|*[!0-9]*) export JOBS=2 ;;
-            *) export JOBS=$(( 10#$JOBS_IN > 2 ? 2 : 10#$JOBS_IN )) ;;
+            ''|0|*[!0-9]*) export JOBS=1 ;;
+            *) export JOBS=$(( 10#$JOBS_IN > 1 ? 1 : 10#$JOBS_IN )) ;;
           esac
           echo "Building with JOBS=$JOBS"
           uname -a; free -h; df -h .
