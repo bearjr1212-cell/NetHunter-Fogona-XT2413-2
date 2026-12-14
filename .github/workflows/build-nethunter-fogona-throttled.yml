@@ -58,7 +58,14 @@ jobs:
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc \
                      /opt/hostedtoolcache/CodeQL /usr/local/share/boost || true
           sudo apt-get clean || true
+          if [ -z "$(swapon --show=NAME --noheadings)" ]; then
+            sudo fallocate -l 8G /swapfile
+            sudo chmod 600 /swapfile
+            sudo mkswap /swapfile
+            sudo swapon /swapfile
+          fi
           df -h .
+          free -h
 
       - name: Install build dependencies
         run: |
@@ -170,7 +177,7 @@ jobs:
           # Throttle: hard-cap parallel jobs at 2 (invalid/0 also -> 2).
           case "$JOBS_IN" in
             ''|0|*[!0-9]*) export JOBS=2 ;;
-            *) export JOBS=$(( JOBS_IN > 2 ? 2 : JOBS_IN )) ;;
+            *) export JOBS=$(( 10#$JOBS_IN > 2 ? 2 : 10#$JOBS_IN )) ;;
           esac
           echo "Building with JOBS=$JOBS"
           uname -a; free -h; df -h .

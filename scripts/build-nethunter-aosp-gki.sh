@@ -41,6 +41,7 @@ export CC="$CLANG_BIN/clang"
 export LOCALVERSION="$DEVICE_LOCALVERSION"
 export KBUILD_BUILD_USER=nethunter
 export KBUILD_BUILD_HOST=fogona-build
+export KCFLAGS="${KCFLAGS:+$KCFLAGS }-pipe"
 
 cp "$ROOT/config/stock-fogona-running.config" "$OUT/.config"
 (
