@@ -78,15 +78,20 @@ make -C "$KERNEL_SRC" O="$OUT" ARCH=arm64 LLVM=1 LLVM_IAS=1 CC="$CC" \
 cp "$OUT/arch/arm64/boot/Image.gz" "$ROOT/dist/"
 cp "$OUT/arch/arm64/boot/Image.lz4" "$ROOT/dist/"
 cp "$OUT/.config" "$ROOT/dist/fogona-nethunter.config"
+python3 "$ROOT/scripts/package-fogona-flash-image.py" \
+  "$OUT/arch/arm64/boot/Image.gz" \
+  "$ROOT/boot-nethunter-v0.img" \
+  "$ROOT/dist/boot-nethunter-${release}.img"
 mkdir -p "$ROOT/dist/modules/lib/modules"
 cp -a "$OUT/modules/lib/modules/$release" "$ROOT/dist/modules/lib/modules/"
 cp "$KERNEL_SRC/Makefile" "$OUT/source-Makefile.snapshot"
 (
   cd "$ROOT/dist"
   sha256sum Image.gz Image.lz4 fogona-nethunter.config > SHA256SUMS
+  sha256sum boot-nethunter-"${release}".img >> SHA256SUMS
   find modules -type f -print0 | sort -z | xargs -0 sha256sum >> SHA256SUMS
   tar -czf "fogona-nethunter-${release}.tar.gz" \
-    Image.gz Image.lz4 fogona-nethunter.config modules SHA256SUMS
+    Image.gz Image.lz4 fogona-nethunter.config boot-nethunter-"${release}".img modules SHA256SUMS
 )
 
 echo "BUILD COMPLETE: $release"

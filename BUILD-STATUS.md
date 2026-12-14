@@ -42,7 +42,7 @@
 - `scripts/build-nethunter-aosp-gki.sh` is a prepared Linux-host build script.
 - It enforces x86_64 Linux, Clang r450784e, at least 8 GiB RAM, 20 GiB free disk, and exact device kernelrelease.
 - It preserves CFI/LTO and MODVERSIONS, builds compressed kernel images plus modules, and creates a checksummed archive.
-- It does not package a boot image, write partitions, flash, or reboot. Boot-image assembly still requires validation of the device's v4 boot/vendor_boot/init_boot layout.
+- It packages a candidate `boot-nethunter-<release>.img` by replacing the kernel in the existing Fogona boot template. It does not write partitions or reboot; the boot/vendor_boot/init_boot layout and candidate kernel still require device validation.
 
 ## Exact live-config validation
 - Compared the repository's downloaded stock config against the phone's `/proc/config.gz` export: 12 symbol differences across approximately 5,550 symbols.

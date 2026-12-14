@@ -202,6 +202,10 @@ jobs:
           else
             echo "::warning::ol_tx_raw.o not found - check WLAN profile/defconfig wiring"
           fi
+          BOOT_IMG=$(find dist -maxdepth 1 -name 'boot-nethunter-*.img' -print -quit)
+          test -n "$BOOT_IMG"
+          test "$(od -An -t x1 -N 8 "$BOOT_IMG" | tr -d ' \n')" = "414e44524f494421"
+          ls -lh "$BOOT_IMG"
 
       - name: Upload build artifacts
         if: success()
