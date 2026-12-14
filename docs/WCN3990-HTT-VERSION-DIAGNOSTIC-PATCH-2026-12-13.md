@@ -67,3 +67,25 @@ The `target=M.m` values are the requested negotiated values, read directly from 
 ## Safety boundary
 
 This is logging-only instrumentation. It does not alter the VERSION_REQ/VERSION_CONF exchange, descriptor layout, TX path, firmware, BDF, or RF behavior. No module reload, firmware write, flash, or RF transmission was performed.
+
+## Follow-up dependency recovery check
+
+A direct `git ls-remote --heads --tags` inventory was run against Motorola's public FW-API and host-common repositories. Neither repository publishes a U1TFS/U1TF-named branch or tag matching this build family. The kernel tag itself is published as `MMI-U1TFS34.100-35-14-1-2` at `7da1520cc94600228fe45edf6cacf5a44436308b`, but the FW-API repository does not expose a corresponding ref.
+
+Three nearby Android 14 FW-API branches were cloned for comparison:
+
+| Branch | Commit | `fw/htt.h` SHA-256 | Host HTT version |
+|---|---|---|---|
+| `android-14-release-u1rd34.80-40` | `46e2fa2d6d946266ae4a9eacc76f5b56ccba3363` | `0dbf03f3fd666799b5fc7a488cbf0e93c4ceb0bdbd6dbb24bf3073f788657f1b` | 3.129 |
+| `android-14-release-u1tr34.8-19-11` | `65f022dc4d90ef4360886175fdf87a3b38ae9acb` | `b91ea6aea7ba4f54c76ed0975556402d6038139d430160be9dc4dc81a79d237e` | 3.126 |
+| `android-14-release-u1sq34.52-21-1` | `6462d09260b09d9d145c29c8997be5d3a2c5645d` | `e1ed923dbf5e7c9efb3c5c77a7745e0e5aa3dfaf19792c4c4c38cf9a1f338a0b` | 3.128 |
+
+All three candidate headers define the VERSION_CONF major field in bits 23:16 and minor field in bits 15:8, using the same masks/shifts. However, their `HTT_CURRENT_VERSION_MINOR` values differ (126, 128, 129). This demonstrates why selecting a nearby header by Android version or device family would not establish the host-side HTT version compiled into the U1TFS driver. None of these candidates is adopted as the U1TFS dependency.
+
+The host-common repository likewise has no U1TFS/U1TF-named public ref. Its previously identified exact SCM Change-ID match remains the U1TGN branch commit, not proof of the U1TFS manifest pin.
+
+A GitHub contents lookup for `drivers/staging/fw-api/fw/htt.h` at the U1TFS kernel tag returned 404, so the FW-API source is not vendored at that path in the kernel repository.
+
+## Current conclusion
+
+The diagnostic insertion is ready, but compiling it correctly still requires the matching FW-API source, kernel build output/config and pinned Clang toolchain. The actual runtime target HTT version remains unknown. Do not substitute 3.126, 3.128 or 3.129 as the target value; those are candidate **host compile-time** versions from unrelated branches, not runtime measurements.
