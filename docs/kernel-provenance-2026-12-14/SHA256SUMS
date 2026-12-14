@@ -1,5 +1,9 @@
-53a31205cf1964d71aa125411c82689eaca5534a8535556b1b8eca7e8592a9ba  /data/local/tmp/nethunter-sync/artifacts/device-work-2026-12-14/kernel-provenance/BUILD-INPUT-PROVENANCE-2026-12-14.md
-333dc7058a546ae976496b7683f9430b570cdbc17392f24badd220279c6ed95d  /data/local/tmp/nethunter-sync/artifacts/device-work-2026-12-14/kernel-provenance/SOURCE-FRAGMENTS.txt
+eba86b2d98abd8593f0a835fa1fc5cce0023bf39ddfe81a7166d5d77f3c9fc0c  /data/local/tmp/nethunter-sync/artifacts/device-work-2026-12-14/kernel-provenance/proc-config.gz
 2020eb9fa730530571d31292bacce34869936d27caf75b0284f793d042e77ea4  /data/local/tmp/nethunter-sync/artifacts/device-work-2026-12-14/kernel-provenance/kernel-identity.txt
 db8047294e87454077939650fcce0a0c58d76a919c4299d03cdcc5cf689454f4  /data/local/tmp/nethunter-sync/artifacts/device-work-2026-12-14/kernel-provenance/module-provenance.txt
-eba86b2d98abd8593f0a835fa1fc5cce0023bf39ddfe81a7166d5d77f3c9fc0c  /data/local/tmp/nethunter-sync/artifacts/device-work-2026-12-14/kernel-provenance/proc-config.gz
+24e7ba2ec477ea1a3aff56558256f94cbda3181b1bd5e04c8d962189a100f7be  /data/local/tmp/nethunter-sync/artifacts/device-work-2026-12-14/kernel-provenance/kheaders.tar.xz
+62f22973e21326f8c6baf037c5d8954eaf373fff247e0a5f9d5adfc46ad8e353  /data/local/tmp/nethunter-sync/artifacts/device-work-2026-12-14/kernel-provenance/vmlinux.btf
+868767fc23d8d288e1e4507a616a2401931ad6766b57649286cd22f1ee17c567  /data/local/tmp/nethunter-sync/artifacts/device-work-2026-12-14/kernel-provenance/generated/autoconf.h
+d47833f0b15b222e0c380278688df7f121fedbbdffb506ce4408e7e052625da1  /data/local/tmp/nethunter-sync/artifacts/device-work-2026-12-14/kernel-provenance/generated/compile.h
+0a86c7ede75aa2e436c2404d9305e25d332c3ae55b74d081e91eb3b3f2d0bfc4  /data/local/tmp/nethunter-sync/artifacts/device-work-2026-12-14/kernel-provenance/generated/utsrelease.h
+d5c3af5164038c0c874d0f30df85d1a86fdac2c78e2400e44ed8a6949af0fc0f  /data/local/tmp/nethunter-sync/artifacts/device-work-2026-12-14/kernel-provenance/wlan-module-versions.tsv

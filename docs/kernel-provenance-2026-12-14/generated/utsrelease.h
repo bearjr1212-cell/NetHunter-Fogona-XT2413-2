@@ -1,0 +1,1 @@
+#define UTS_RELEASE "5.15.167-android13-8-00004-gc45ba1d7a722-ab13116688"
