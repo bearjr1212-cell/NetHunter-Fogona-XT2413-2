@@ -131,10 +131,10 @@ On-device files inspected:
 
 | File | Size | SHA-256 |
 |---|---:|---|
-| `/vendor/firmware_mnt/image/wlanmdsp.mbn` | not recorded in this inspection | `5f4144b03741c7b2d06af47e4de458feaea732c43220576c38c8b945efb537df` |
+| `/vendor/firmware_mnt/image/wlanmdsp.mbn` | 3,820,064 bytes | `5f4144b03741c7b2d06af47e4de458feaea732c43220576c38c8b945efb537df` |
 | `/vendor/firmware_mnt/image/bdwlan_fogona_ipa.bin` | 26,328 bytes | `962b5a6829190ba8b64c84d41c29248571e8bf7ec778d5f162cc5cfaba86a686` |
 | `/vendor/firmware_mnt/image/bdwlan_fogona_epa.bin` | 26,328 bytes | `411677bd19a34eb9baba36ee5a70ac4b2192cad422defeb912bfae5422c87b8d` |
-| `/vendor/firmware_mnt/image/regdb.bin` | not recorded in this inspection | `cb0eb41653dea5dd3766bc6766e666dfd3c15653ab596b8a5324056b36327b8e` |
+| `/vendor/firmware_mnt/image/regdb.bin` | 19,348 bytes | `cb0eb41653dea5dd3766bc6766e666dfd3c15653ab596b8a5324056b36327b8e` |
 
 Both Fogona board-data variants are present. This inspection did not establish which BDF was selected at runtime. The module's `fwpath` parameter is blank; no retained boot log line identified the negotiated firmware API/HTT version or active BDF.
 
