@@ -1,5 +1,5 @@
 diff --git a/configs/blair_gki_wlan_defconfig b/configs/blair_gki_wlan_defconfig
-index f75655c..84ab294 100644
+index ac011e0..0000000 100644
 --- a/configs/blair_gki_wlan_defconfig
 +++ b/configs/blair_gki_wlan_defconfig
 @@ -159,6 +159,8 @@ CONFIG_WLAN_CONV_SPECTRAL_ENABLE=y
@@ -8,6 +8,5 @@ index f75655c..84ab294 100644
  CONFIG_FEATURE_MONITOR_MODE_SUPPORT=y
 +# NetHunter: enable Qualcomm packet-capture v1 for WCN3990 monitor RX.
 +CONFIG_WLAN_FEATURE_PKT_CAPTURE=y
- CONFIG_WCN3990_RAW_TX=y
  CONFIG_WLAN_FEATURE_TWT=y
  CONFIG_FW_THERMAL_THROTTLE=y

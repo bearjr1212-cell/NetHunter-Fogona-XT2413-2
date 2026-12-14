@@ -157,8 +157,11 @@ jobs:
           KERNEL_SRC="$HOME/fogona-build/kernel-msm"
           cd "$KERNEL_SRC/drivers/staging/qcacld-3.0"
           shopt -s nullglob
-          patches=( "$GITHUB_WORKSPACE"/patches/*.patch )
-          echo "Applying ${#patches[@]} NetHunter patches:"
+          # Only apply diagnostic + monitor-RX patches. The experimental raw-TX
+          # patch is intentionally excluded: it has not been validated on WCN3990.
+          patches=( "$GITHUB_WORKSPACE"/patches/0001-htt-version-confirmation-diagnostic.patch \
+                    "$GITHUB_WORKSPACE"/patches/0003-fogona-enable-pkt-capture-v1.patch )
+          echo "Applying ${#patches[@]} supported NetHunter patches:"
           printf '  %s\n' "${patches[@]##*/}"
           for p in "${patches[@]}"; do
             echo "== $(basename "$p") =="
@@ -203,6 +206,29 @@ jobs:
           cat "$BUILD_LOG"
           exit "$BUILD_STATUS"
 
+      - name: Package ABI-matched WLAN module bundle
+        if: success()
+        run: |
+          set -euo pipefail
+          RELEASE="5.15.167-android13-8-00004-gc45ba1d7a722-ab13116688"
+          MODROOT="out-fogona-aosp-gki/modules/lib/modules/$RELEASE"
+          test -d "$MODROOT"
+          WLAN="$(find "$MODROOT" -type f -name 'qca_cld3_wlan.ko' -print -quit)"
+          test -n "$WLAN" || { echo "qca_cld3_wlan.ko missing from modules_install output"; exit 1; }
+          mkdir -p dist/wlan-module-bundle/lib/modules
+          cp -a "$MODROOT" "dist/wlan-module-bundle/lib/modules/"
+          {
+            echo "device=fogona"
+            echo "kernel_release=$RELEASE"
+            echo "driver=qca_cld3_wlan.ko"
+            echo "feature=Qualcomm packet capture / monitor RX"
+            echo "raw_tx=excluded-unvalidated"
+            sha256sum "$WLAN"
+          } > dist/wlan-module-bundle/BUILD-MANIFEST.txt
+          (cd dist/wlan-module-bundle && zip -qr9 ../fogona-wcn3990-wlan-rx-modules.zip .)
+          unzip -t dist/fogona-wcn3990-wlan-rx-modules.zip >/dev/null
+          ls -lh dist/fogona-wcn3990-wlan-rx-modules.zip "$WLAN"
+
       - name: Package AnyKernel3 installer
         if: success()
         run: |
@@ -236,6 +262,7 @@ jobs:
           path: |
             dist/fogona-nethunter-*.tar.gz
             dist/fogona-nethunter-*-anykernel3.zip
+            dist/fogona-wcn3990-wlan-rx-modules.zip
           retention-days: 14
           if-no-files-found: error
 
