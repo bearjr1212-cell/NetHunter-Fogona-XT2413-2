@@ -24,7 +24,7 @@ This repository contains a reproducible **kernel candidate build** for the Motor
 
 - AOSP Clang `r450784e` (expected Clang 14.0.7)
 - Prebuilt repository: `https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86`
-- Bootstrap fetches tag `android-13.0.0_r82` and checks the resulting compiler version string for `r450784e` before building.
+- Bootstrap/CI fetch the `clang-r450784d` tarball from AOSP tag `android-13.0.0_r84` (the `e` iteration was never published upstream; same LLVM 14.0.7 build 450784) and check the version string for `r450784` before building. The WLAN driver repos (qcacld-3.0/cmn/fw-api/platform) are assembled under `drivers/staging/` by the CI workflow and bootstrap script, since kernel-msm does not carry qcacld in-tree.
 - Host: x86_64 Ubuntu 22.04 under WSL2
 - Minimum build resources enforced by the build script: 8 GiB RAM and 20 GiB free disk
 

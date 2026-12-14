@@ -61,7 +61,10 @@ grep -q '^CONFIG_MODULES=y$' "$OUT/.config" || fail "CONFIG_MODULES must remain 
 grep -q '^CONFIG_CFI_CLANG=y$' "$OUT/.config" || fail "CFI hardening unexpectedly disabled"
 grep -q '^CONFIG_LTO_CLANG=y$' "$OUT/.config" || fail "LTO unexpectedly disabled"
 
+# WLAN_PROFILE selects the QCACLD defconfig (blair_gki for Fogona/Bengal);
+# make command-line vars override the Kbuild default (default profile).
 make -C "$KERNEL_SRC" O="$OUT" ARCH=arm64 LLVM=1 LLVM_IAS=1 CC="$CC" \
+  WLAN_PROFILE=blair_gki \
   -j"$JOBS" Image.gz Image.lz4 modules
 make -C "$KERNEL_SRC" O="$OUT" ARCH=arm64 LLVM=1 LLVM_IAS=1 CC="$CC" \
   INSTALL_MOD_PATH="$OUT/modules" modules_install

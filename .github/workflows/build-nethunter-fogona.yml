@@ -2,11 +2,13 @@
 #
 # Mirrors scripts/wsl-bootstrap-and-build.sh + scripts/build-nethunter-aosp-gki.sh:
 # clones the pinned Motorola kernel-msm source (MMI-U1TFS34.100-35-14-1-2),
-# fetches AOSP Clang r450784e, applies ALL NetHunter patches from patches/
-# (sorted) to the in-tree QCACLD 3.0 driver (drivers/staging/qcacld-3.0),
-# merges config/nethunter-fogona-aosp-gki.config.fragment (USB/HID gadget,
-# USB serial + usbmon, Bluetooth dongles, USB WiFi adapters, SDR, CAN),
-# builds Image.gz/Image.lz4 + modules, and uploads
+# fetches AOSP Clang r450784 (14.0.7), assembles the WLAN driver from the
+# Motorola vendor repos (qcacld-3.0 + qca-wifi-host-cmn + fw-api + platform)
+# under drivers/staging/, applies ALL NetHunter patches from patches/
+# (sorted), merges config/nethunter-fogona-aosp-gki.config.fragment
+# (USB/HID gadget, USB serial + usbmon, Bluetooth dongles, USB WiFi
+# adapters, SDR, CAN, CONFIG_QCA_CLD_WLAN=m), builds Image.gz/Image.lz4 +
+# modules with WLAN_PROFILE=blair_gki, and uploads
 # dist/fogona-nethunter-<release>.tar.gz as an artifact.
 #
 # Manual runs: Actions tab -> "Build NetHunter Fogona Kernel" -> Run workflow.
@@ -103,8 +105,44 @@ jobs:
           test -f "$KERNEL_SRC/Makefile"
           test -f "$KERNEL_SRC/arch/arm64/configs/vendor/bengal_GKI.config"
           test -f "$KERNEL_SRC/arch/arm64/configs/vendor/ext_config/moto-bengal-fogona.config"
-          echo "WLAN driver: $KERNEL_SRC/drivers/staging/qcacld-3.0"
-          test -d "$KERNEL_SRC/drivers/staging/qcacld-3.0/core/dp/txrx"
+
+      - name: Assemble WLAN driver (qcacld + cmn + fw-api + platform)
+        run: |
+          # kernel-msm does not carry qcacld in-tree; Motorola syncs these
+          # vendor repos into drivers/staging/ (see QCACLD Kbuild:
+          # WLAN_ROOT=drivers/staging/qcacld-3.0, WLAN_FW_API=../fw-api,
+          # WLAN_PLATFORM_INC=../platform/inc, cmn via in-tree symlink).
+          # qcacld/platform pinned at recorded U1TF commits; cmn/fw-api have
+          # no published u1tf branch (exact pin unresolved in audit), so the
+          # coherent android-14 u1tr pair is used - compiler is the arbiter.
+          KERNEL_SRC="$HOME/fogona-build/kernel-msm"
+          STAGING="$KERNEL_SRC/drivers/staging"
+          git clone --depth 1 --branch android-14-release-u1tf34.100-35-5-3-1 \
+            https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qcacld-3.0.git \
+            "$STAGING/qcacld-3.0"
+          qcacld_actual="$(git -C "$STAGING/qcacld-3.0" rev-parse HEAD)"
+          echo "qcacld commit: $qcacld_actual"
+          [ "$qcacld_actual" = "ec0b37417c4c10ca6ce4ab7da5b499623b821275" ] || \
+            { echo "ERROR: wrong qcacld commit: $qcacld_actual"; exit 1; }
+          git clone --depth 1 --branch android-14-release-u1tr34.8-19-11 \
+            https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-qca-wifi-host-cmn.git \
+            "$STAGING/qca-wifi-host-cmn"
+          git clone --depth 1 --branch android-14-release-u1tr34.8-19-11 \
+            https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-fw-api.git \
+            "$STAGING/fw-api"
+          git clone --depth 1 --branch android-14-release-u1tf34.100-35-5-3-1 \
+            https://github.com/MotorolaMobilityLLC/vendor-qcom-opensource-wlan-platform.git \
+            "$STAGING/platform"
+          # In-tree shim: standalone Makefile targets external (M=) builds;
+          # kernel builds use Kbuild (it declares obj-$(CONFIG_QCA_CLD_WLAN)).
+          printf '%s\n' 'include $(src)/Kbuild' > "$STAGING/qcacld-3.0/Makefile"
+          # Staging hooks so CONFIG_QCA_CLD_WLAN exists and builds.
+          printf '\nsource "drivers/staging/qcacld-3.0/Kconfig"\n' >> "$STAGING/Kconfig"
+          printf 'obj-$(CONFIG_QCA_CLD_WLAN) += qcacld-3.0/\n' >> "$STAGING/Makefile"
+          test -d "$STAGING/qcacld-3.0/core/dp/txrx"
+          test -d "$STAGING/qca-wifi-host-cmn/umac"
+          test -d "$STAGING/fw-api"
+          ls "$STAGING"
 
       - name: Apply all NetHunter patches
         run: |
@@ -140,10 +178,10 @@ jobs:
         if: success()
         run: |
           CFG=out-fogona-aosp-gki/.config
-          for sym in CONFIG_USB_CONFIGFS_F_HID CONFIG_USB_F_HID CONFIG_USB_MON \
-                     CONFIG_BT_HCIBTUSB CONFIG_RT2800USB CONFIG_ATH9K_HTC \
-                     CONFIG_RTL8XXXU CONFIG_MT7601U CONFIG_USB_SERIAL_FTDI_SIO \
-                     CONFIG_WIREGUARD CONFIG_USB_HACKRF; do
+          for sym in CONFIG_QCA_CLD_WLAN CONFIG_USB_CONFIGFS_F_HID CONFIG_USB_F_HID \
+                     CONFIG_USB_MON CONFIG_BT_HCIBTUSB CONFIG_RT2800USB \
+                     CONFIG_ATH9K_HTC CONFIG_RTL8XXXU CONFIG_MT7601U \
+                     CONFIG_USB_SERIAL_FTDI_SIO CONFIG_WIREGUARD CONFIG_USB_HACKRF; do
             if grep -q "^${sym}=[ym]" "$CFG"; then
               echo "OK   $sym"
             else
@@ -153,7 +191,7 @@ jobs:
           if find out-fogona-aosp-gki -name 'ol_tx_raw.o' | grep -q .; then
             echo "OK   ol_tx_raw.o built (WCN3990 raw TX)"
           else
-            echo "::warning::ol_tx_raw.o not found - check WLAN profile/defconfig wiring in kernel-msm"
+            echo "::warning::ol_tx_raw.o not found - check WLAN profile/defconfig wiring"
           fi
 
       - name: Upload build artifacts
