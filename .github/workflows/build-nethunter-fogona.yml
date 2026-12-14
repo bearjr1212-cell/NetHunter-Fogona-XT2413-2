@@ -2,9 +2,12 @@
 #
 # Mirrors scripts/wsl-bootstrap-and-build.sh + scripts/build-nethunter-aosp-gki.sh:
 # clones the pinned Motorola kernel-msm source (MMI-U1TFS34.100-35-14-1-2),
-# fetches AOSP Clang r450784e, applies the WCN3990 patches to the in-tree
-# QCACLD 3.0 driver (drivers/staging/qcacld-3.0), builds Image.gz/Image.lz4 +
-# modules, and uploads dist/fogona-nethunter-<release>.tar.gz as an artifact.
+# fetches AOSP Clang r450784e, applies ALL NetHunter patches from patches/
+# (sorted) to the in-tree QCACLD 3.0 driver (drivers/staging/qcacld-3.0),
+# merges config/nethunter-fogona-aosp-gki.config.fragment (USB/HID gadget,
+# USB serial + usbmon, Bluetooth dongles, USB WiFi adapters, SDR, CAN),
+# builds Image.gz/Image.lz4 + modules, and uploads
+# dist/fogona-nethunter-<release>.tar.gz as an artifact.
 #
 # Manual runs: Actions tab -> "Build NetHunter Fogona Kernel" -> Run workflow.
 # Pushes to main touching patches/, config/, the build script, or this file
@@ -20,14 +23,6 @@ on:
         required: false
         default: "0"
         type: string
-      apply_htt_diag:
-        description: "Apply patch 0001 (HTT version diagnostic)"
-        type: boolean
-        default: true
-      apply_raw_tx:
-        description: "Apply patch 0002 (WCN3990 raw TX injection)"
-        type: boolean
-        default: true
   push:
     branches: [main]
     paths:
@@ -46,7 +41,7 @@ concurrency:
 jobs:
   build:
     name: Kernel 5.15.167 + modules (Fogona)
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     timeout-minutes: 330
     env:
       KERNEL_SRC: ${{ runner.temp }}/fogona-build/kernel-msm
@@ -114,21 +109,18 @@ jobs:
           echo "WLAN driver: $KERNEL_SRC/drivers/staging/qcacld-3.0"
           test -d "$KERNEL_SRC/drivers/staging/qcacld-3.0/core/dp/txrx"
 
-      - name: Apply patches to WLAN driver
-        env:
-          APPLY_HTT_DIAG: ${{ inputs.apply_htt_diag }}
-          APPLY_RAW_TX: ${{ inputs.apply_raw_tx }}
+      - name: Apply all NetHunter patches
         run: |
           cd "$KERNEL_SRC/drivers/staging/qcacld-3.0"
-          if [ "$APPLY_HTT_DIAG" != "false" ]; then
-            echo "== Applying 0001 HTT diagnostic =="
-            patch -p1 --forward --batch < "$GITHUB_WORKSPACE/patches/0001-htt-version-confirmation-diagnostic.patch"
-          fi
-          if [ "$APPLY_RAW_TX" != "false" ]; then
-            echo "== Applying 0002 WCN3990 raw TX =="
-            patch -p1 --forward --batch < "$GITHUB_WORKSPACE/patches/0002-wcn3990-raw-tx-implementation.patch"
-          fi
-          git -C "$KERNEL_SRC" status --short -- drivers/staging/qcacld-3.0 | head -50
+          shopt -s nullglob
+          patches=( "$GITHUB_WORKSPACE"/patches/*.patch )
+          echo "Applying ${#patches[@]} NetHunter patches:"
+          printf '  %s\n' "${patches[@]##*/}"
+          for p in "${patches[@]}"; do
+            echo "== $(basename "$p") =="
+            patch -p1 --forward --batch < "$p" || { echo "ERROR: failed to apply $p" >&2; exit 1; }
+          done
+          git -C "$KERNEL_SRC" status --short -- drivers/staging/qcacld-3.0 | head -60
           ls -l core/dp/txrx/ol_tx_raw.* || true
 
       - name: Build kernel + modules
@@ -144,15 +136,24 @@ jobs:
           uname -a; free -h; df -h .
           bash scripts/build-nethunter-aosp-gki.sh "$KERNEL_SRC" "$GITHUB_WORKSPACE/out-fogona-aosp-gki" 2>&1 | tee build.log
 
-      - name: Verify raw TX object (if enabled)
+      - name: Verify NetHunter features in resolved config
         if: success()
-        env:
-          APPLY_RAW_TX: ${{ inputs.apply_raw_tx }}
         run: |
-          if [ "$APPLY_RAW_TX" != "false" ]; then
-            find out-fogona-aosp-gki -name 'ol_tx_raw.o' -print
-            find out-fogona-aosp-gki -name 'ol_tx_raw.o' | grep -q . || \
-              echo "::warning::ol_tx_raw.o not found - check WLAN profile/defconfig wiring in kernel-msm"
+          CFG=out-fogona-aosp-gki/.config
+          for sym in CONFIG_USB_CONFIGFS_F_HID CONFIG_USB_F_HID CONFIG_USB_MON \
+                     CONFIG_BT_HCIBTUSB CONFIG_RT2800USB CONFIG_ATH9K_HTC \
+                     CONFIG_RTL8XXXU CONFIG_MT7601U CONFIG_USB_SERIAL_FTDI_SIO \
+                     CONFIG_WIREGUARD CONFIG_USB_HACKRF; do
+            if grep -q "^${sym}=[ym]" "$CFG"; then
+              echo "OK   $sym"
+            else
+              echo "::warning::$sym not enabled in resolved .config"
+            fi
+          done
+          if find out-fogona-aosp-gki -name 'ol_tx_raw.o' | grep -q .; then
+            echo "OK   ol_tx_raw.o built (WCN3990 raw TX)"
+          else
+            echo "::warning::ol_tx_raw.o not found - check WLAN profile/defconfig wiring in kernel-msm"
           fi
 
       - name: Upload build artifacts
