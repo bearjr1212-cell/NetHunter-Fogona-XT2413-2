@@ -181,7 +181,24 @@ jobs:
           esac
           echo "Building with JOBS=$JOBS"
           uname -a; free -h; df -h .
-          bash scripts/build-nethunter-aosp-gki.sh "$KERNEL_SRC" "$GITHUB_WORKSPACE/out-fogona-aosp-gki" 2>&1 | tee build.log
+          # Keep Actions logs active during long, quiet LTO links.
+          BUILD_LOG="$GITHUB_WORKSPACE/build.log"
+          bash scripts/build-nethunter-aosp-gki.sh "$KERNEL_SRC" "$GITHUB_WORKSPACE/out-fogona-aosp-gki" >"$BUILD_LOG" 2>&1 &
+          BUILD_PID=$!
+          while ps -p "$BUILD_PID" -o stat= 2>/dev/null | grep -qv '^Z'; do
+            sleep 60
+            if ps -p "$BUILD_PID" -o stat= 2>/dev/null | grep -qv '^Z'; then
+              echo "::notice::Kernel build still active (PID $BUILD_PID); latest output:"
+              tail -n 3 "$BUILD_LOG" || true
+              free -h
+            fi
+          done
+          set +e
+          wait "$BUILD_PID"
+          BUILD_STATUS=$?
+          set -e
+          cat "$BUILD_LOG"
+          exit "$BUILD_STATUS"
 
       - name: Verify NetHunter features in resolved config
         if: success()
