@@ -274,3 +274,11 @@ CONFIG_WIREGUARD=y
 # =============================================================================
 # CONFIG_DEBUG_INFO_BTF is not set
 # CONFIG_DEBUG_INFO_BTF_MODULES is not set
+
+# =============================================================================
+# 17. Disable TRIM_UNUSED_KSYMS (stock whitelist path is a Motorola
+#     build-server absolute path that does not exist in CI; disabling
+#     TRIM skips gen_autoksyms.sh and keeps all exports, which also
+#     maximizes compatibility with stock vendor modules)
+# =============================================================================
+# CONFIG_TRIM_UNUSED_KSYMS is not set

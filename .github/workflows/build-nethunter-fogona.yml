@@ -163,6 +163,7 @@ jobs:
         env:
           JOBS_IN: ${{ inputs.jobs }}
         run: |
+          set -o pipefail
           KERNEL_SRC="$HOME/fogona-build/kernel-msm"
           export CLANG_BIN="$HOME/android/toolchains/clang-r450784e/bin"
           if [ -z "$JOBS_IN" ] || [ "$JOBS_IN" = "0" ]; then
